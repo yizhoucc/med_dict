@@ -17,7 +17,7 @@ SOURCE = Path(
     "20261123_ manuscript.docx"
 )
 ROOT = Path(__file__).resolve().parent
-OUTPUT = ROOT / "WORKSHOP_PAPER_20261123_REVISED.docx"
+OUTPUT = ROOT / "WORKSHOP_PAPER_20261123_REVISED_1207_yc.docx"
 SOURCE_SHA256 = "67ecac45a104af0d418f24f678ccffffb796d8bd74b7c5600fe684d98d310dce"
 
 NS = {
