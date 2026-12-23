@@ -408,4 +408,5 @@ window.addEventListener("DOMContentLoaded",applySaved);
     print("wrote", outp, f"({len(htmldoc)//1024} KB), samples: breast {len(plb)} + pdac {len(plp)}, total questions:", total_q)
 
 
-main()
+if __name__ == "__main__":
+    main()

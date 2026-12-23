@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""BLIND scoring HTML: same samples/questions as the main scoring page, but the two
-extractions are shown only as System A (left) and System B (right) — the rater cannot tell
-which is which. A = PL (our method), B = BL (baseline), fixed left/right (not randomized),
-but this mapping is NOT shown anywhere in the page.
+"""BLIND scoring HTML: the same samples as the main scoring page, using the current
+physician-analysis question set. The two extractions are shown only as System A (left) and
+System B (right), so the rater cannot tell which is which. A = PL (our method), B = BL
+(baseline), fixed left/right (not randomized), but this mapping is NOT shown anywhere in
+the page.
 
 Identity labels removed vs the normal page (the *content* is shown verbatim):
 - column labels PL/BL -> A/B; option labels -> "A better / B better"
@@ -15,10 +16,15 @@ difference the rater sees.
 Scores are stored as A/B; map back with A=PL, B=BL when analyzing.
 """
 import html, os
-from build_scoring_html import (parse_pl, parse_bl, get_val, attr_for, emph, QUESTIONS,
+from build_scoring_html import (parse_pl, parse_bl, get_val, attr_for, emph,
                                 PER_CANCER, qset_for, TIER_CLASS, TIER_LABEL)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+
+# The current physician analysis excludes the regional/overall metastasis rating while
+# retaining the distinct distant-metastasis rating. Keep the extraction source schema
+# unchanged; this filter applies only to the current blind scoring interface.
+EXCLUDED_RATING_FIELDS = frozenset({"metastasis"})
 
 # Neutral reminders (no PL/BL wording).
 RULE_FULL = ('We are grading <b>extraction</b>, not summary. A system that lists the raw '
@@ -28,9 +34,14 @@ RULE_FULL = ('We are grading <b>extraction</b>, not summary. A system that lists
 RULE_SHORT = 'We are grading <b>extraction</b> here, not summary.'
 
 
+def scoring_qset_for(cancer):
+    """Return the current rating questions in their displayed order."""
+    return [q for q in qset_for(cancer) if q[0] not in EXCLUDED_RATING_FIELDS]
+
+
 def build(cancer, pl, bl):
     blocks, toc = [], []
-    qset = qset_for(cancer)
+    qset = scoring_qset_for(cancer)
     nq = sum(1 for q in qset if q[2] != "basic")  # required = deep + med (progress denominator)
     for row in sorted(pl):
         rid = f"{cancer}{row}"
@@ -67,12 +78,14 @@ def build(cancer, pl, bl):
     <div class="qcol a"><div class="qtag">A</div><div class="qval">{html.escape(av) or "<em>(empty)</em>"}</div>{evhtml}</div>
     <div class="qcol b"><div class="qtag">B</div><div class="qval">{html.escape(bv) or "<em>(empty)</em>"}</div></div>
   </div>
-  <div class="score" role="radiogroup">
-    <label class="opt o-a"><input type="radio" name="{name}" value="A"> A better</label>
-    <label class="opt o-tie"><input type="radio" name="{name}" value="TIE"> Tie</label>
-    <label class="opt o-b"><input type="radio" name="{name}" value="B"> B better</label>
-    <input class="cmt" type="text" name="{name}__c" placeholder="Note (optional)">
-  </div>
+  <fieldset class="score">
+    <legend class="visually-hidden">Choose the better extraction for Q{qi}, {html.escape(label)}</legend>
+    <label class="opt o-a" for="{name}__A"><input id="{name}__A" type="radio" name="{name}" value="A"> A better</label>
+    <label class="opt o-tie" for="{name}__TIE"><input id="{name}__TIE" type="radio" name="{name}" value="TIE"> Tie</label>
+    <label class="opt o-b" for="{name}__B"><input id="{name}__B" type="radio" name="{name}" value="B"> B better</label>
+    <label class="visually-hidden" for="{name}__c">Optional note for Q{qi}, {html.escape(label)}</label>
+    <input class="cmt" id="{name}__c" type="text" name="{name}__c" placeholder="Note (optional)">
+  </fieldset>
 </div>'''
             (opt_html if optional else req_html).append(q_html)
         qs = ''.join(req_html)
@@ -101,8 +114,8 @@ def main():
     blp = parse_bl(os.path.join(HERE, "baseline_extract_pdac_json.txt"))
     tb, bb = build("b", plb, blb)
     tp, bp = build("p", plp, blp)
-    NQ_B = sum(1 for q in qset_for("b") if q[2] != "basic")  # required (deep+med)
-    NQ_P = sum(1 for q in qset_for("p") if q[2] != "basic")
+    NQ_B = sum(1 for q in scoring_qset_for("b") if q[2] != "basic")  # required (deep+med)
+    NQ_P = sum(1 for q in scoring_qset_for("p") if q[2] != "basic")
     total_q = len(plb) * NQ_B + len(plp) * NQ_P
 
     css = '''
@@ -159,7 +172,7 @@ pre.note{white-space:pre-wrap;word-break:break-word;background:#f7f7f7;border:1p
 .evsrc{color:#8a8f95;font-style:italic}
 .qhint{color:#9a7b2a;font-style:italic}
 .qhint b{color:#7a5b00;font-style:normal}
-.score{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.score{display:flex;align-items:center;gap:6px;flex-wrap:wrap;border:0;padding:0;margin:0;min-inline-size:0}
 .opt{font-size:12.5px;font-weight:600;padding:5px 11px;border:1.5px solid #ccd;border-radius:18px;cursor:pointer;user-select:none}
 .opt input{margin-right:4px;vertical-align:middle}
 .o-a.sel{background:#3b6ea5;color:#fff;border-color:#3b6ea5}
@@ -172,6 +185,7 @@ pre.note{white-space:pre-wrap;word-break:break-word;background:#f7f7f7;border:1p
 .optbody{padding:4px 10px 8px}
 .opttag{display:inline-block;font-size:10px;font-weight:700;color:#7a8089;background:#eef1f4;border:1px solid #d7dde3;border-radius:9px;padding:1px 7px;text-transform:uppercase;letter-spacing:.3px}
 .top{display:inline-block;margin-top:8px;font-size:12px;color:#0b3d63;text-decoration:none}
+.visually-hidden:where(:not(:focus-within,:active)){position:absolute!important;clip-path:inset(50%)!important;overflow:hidden!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;border:0!important;white-space:nowrap!important}
 @media print{.bar,.toc,.top,.score{display:none}.sample{break-inside:avoid;box-shadow:none}body{background:#fff}}
 '''
     js = '''
@@ -180,6 +194,16 @@ const OPT=new Set(["lab_summary","findings"]);  // optional (basic-tier) questio
 function load(){try{return JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){return{}}}
 function save(d){localStorage.setItem(KEY,JSON.stringify(d))}
 let data=load();
+function activeQuestionKeys(){return Array.from(document.querySelectorAll('.q[data-q]'),q=>q.dataset.q)}
+function currentSchemaData(){
+  const filtered={};
+  for(const base of activeQuestionKeys()){
+    if(Object.prototype.hasOwnProperty.call(data,base))filtered[base]=data[base];
+    const comment=base+"__c";
+    if(Object.prototype.hasOwnProperty.call(data,comment))filtered[comment]=data[comment];
+  }
+  return filtered;
+}
 function applySaved(){
   for(const [k,v] of Object.entries(data)){
     if(k.endsWith("__c")){const el=document.querySelector(`input[name="${CSS.escape(k)}"]`);if(el)el.value=v;continue;}
@@ -197,8 +221,9 @@ function markSel(el){
 function recount(){
   let c={A:0,TIE:0,B:0};
   const rowReq={}; let reqDone=0;
-  for(const [k,v] of Object.entries(data)){
-    if(k.endsWith("__c"))continue;
+  for(const k of activeQuestionKeys()){
+    const v=data[k];
+    if(v===undefined)continue;
     if(c[v]!==undefined)c[v]++;            // tally counts all answers (incl optional)
     const fid=k.split("__")[1];
     if(OPT.has(fid))continue;              // optional questions do not count toward progress
@@ -227,9 +252,8 @@ document.addEventListener("change",e=>{
 });
 function exportCSV(){
   let rows=[["sample","field","score","comment"]];
-  const seen=new Set();
-  for(const k of Object.keys(data)){
-    const base=k.replace(/__c$/,"");if(seen.has(base))continue;seen.add(base);
+  for(const base of activeQuestionKeys()){
+    if(data[base]===undefined&&data[base+"__c"]===undefined)continue;
     const [rid,fid]=base.split("__");
     rows.push([rid,fid,data[base]||"",data[base+"__c"]||""]);
   }
@@ -239,7 +263,7 @@ function exportCSV(){
   a.download="blind_scores.csv";a.click();
 }
 function exportJSON(){
-  const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
+  const blob=new Blob([JSON.stringify(currentSchemaData(),null,2)],{type:"application/json"});
   const a=document.createElement("a");a.href=URL.createObjectURL(blob);
   a.download="blind_scores.json";a.click();
 }
@@ -254,16 +278,16 @@ window.addEventListener("DOMContentLoaded",applySaved);
 <header>
   <h1>Oncology Note Structured Extraction · Blind Scoring (A vs B)</h1>
   <p>Two automated systems, <b>A</b> and <b>B</b>, each extracted structured fields from the same clinical note. They are shown side by side without revealing which system is which. Please judge, for each field, which extraction is better.</p>
-  <p>There are 40 de-identified samples (20 breast and 20 PDAC, from UCSF CORAL, with ***** redacted). For each question choose <b>A better, Tie, or B better</b>. The required questions are the clinically important ones (<b>14 for breast, 13 for PDAC</b>); a couple of low-value questions (lab summary, findings) are folded into a collapsed "Optional" block at the end of each sample and do not count toward progress. Your scores save in the browser as you go, and you can export them anytime.</p>
+  <p>There are 40 de-identified samples (20 breast and 20 PDAC, from UCSF CORAL, with ***** redacted). For each question choose <b>A better, Tie, or B better</b>. The required questions are the clinically important ones (<b>13 for breast, 12 for PDAC</b>); a couple of low-value questions (lab summary, findings) are folded into a collapsed "Optional" block at the end of each sample and do not count toward progress. Your scores save in the browser as you go, and you can export them anytime.</p>
 </header>
 <div class="bar">
   <span class="stat">Progress<span class="s-done" id="c_done">0/{total_q}</span></span>
   <span class="stat">A<span class="s-a" id="c_a">0</span></span>
   <span class="stat">Tie<span class="s-tie" id="c_tie">0</span></span>
   <span class="stat">B<span class="s-b" id="c_b">0</span></span>
-  <button onclick="exportCSV()">Export CSV</button>
-  <button class="ghost" onclick="exportJSON()">Export JSON</button>
-  <button class="ghost" onclick="resetAll()">Reset</button>
+  <button type="button" onclick="exportCSV()">Export CSV</button>
+  <button class="ghost" type="button" onclick="exportJSON()">Export JSON</button>
+  <button class="ghost" type="button" onclick="resetAll()">Reset</button>
   <span class="barrule">⚑ We are grading <b>extraction</b>, not summary. A vague summary that happens to read as correct still skipped the job, so it does not win.</span>
 </div>
 <div class="legend">
@@ -296,4 +320,5 @@ window.addEventListener("DOMContentLoaded",applySaved);
     print("wrote", outp, f"({len(htmldoc)//1024} KB), samples: breast {len(plb)} + pdac {len(plp)}, total questions:", total_q)
 
 
-main()
+if __name__ == "__main__":
+    main()
