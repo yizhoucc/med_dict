@@ -24,6 +24,22 @@ FIGURE_COMMIT = "a57451ecd9502e8eaa9e6180d519e2ef75e219e6"
 DATA_ROOT = "results/extraction_comparison/clinician_ratings/filtered_metastasis_20261223"
 FIGURE_ROOT = "results/extraction_comparison/clinician_ratings/draft_figures"
 
+SUPPLEMENTARY_TABLE_S1_NUMBER = 6
+SUPPLEMENTARY_TABLE_S1_REGIONAL_ROW = [
+    "Regional or overall metastasis",
+    "Breast cancer and PDAC",
+    "Cancer_Diagnosis.Metastasis",
+    "Regional nodal and distant involvement, with the site and certainty of each supported finding.",
+]
+SUPPLEMENTARY_TABLE_S1_RETAINED_FIELDS = [
+    "Active anticancer medications",
+    "Stage",
+    "Distant metastasis",
+    "Treatment response",
+    "Breast cancer type and receptors",
+    "Completed molecular or genetic results",
+]
+
 NS = {
     "w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
     "a": "http://schemas.openxmlformats.org/drawingml/2006/main",
@@ -294,7 +310,27 @@ def table_rows(table: etree._Element) -> list[list[str]]:
     ]
 
 
-def patch_document_xml(data: bytes) -> tuple[bytes, list[str]]:
+def remove_supplementary_table_s1_regional_row(root: etree._Element) -> str:
+    tables = root.xpath(".//w:tbl", namespaces=NS)
+    if len(tables) != 10:
+        raise ValueError(f"Expected 10 tables; found {len(tables)}")
+    table = tables[SUPPLEMENTARY_TABLE_S1_NUMBER - 1]
+    matches = [
+        row
+        for row in table.xpath("./w:tr", namespaces=NS)
+        if [cell_text(cell) for cell in row.xpath("./w:tc", namespaces=NS)]
+        == SUPPLEMENTARY_TABLE_S1_REGIONAL_ROW
+    ]
+    if len(matches) != 1:
+        raise ValueError(
+            "Expected exactly one Supplementary Table S1 regional-metastasis row; "
+            f"found {len(matches)}"
+        )
+    table.remove(matches[0])
+    return "TABLE 6: removed " + " | ".join(SUPPLEMENTARY_TABLE_S1_REGIONAL_ROW)
+
+
+def patch_document_xml(data: bytes, *, remove_s1_regional_row: bool = True) -> tuple[bytes, list[str]]:
     root = etree.fromstring(data)
     changes: list[str] = []
     for needle, replacements in PARAGRAPH_PATCHES:
@@ -321,6 +357,9 @@ def patch_document_xml(data: bytes) -> tuple[bytes, list[str]]:
                 if old != new:
                     patch_visible_text(cells[column], old, new, 1)
                     changes.append(f"TABLE {table_number} R{row_number}C{column}: {old} => {new}")
+
+    if remove_s1_regional_row:
+        changes.append(remove_supplementary_table_s1_regional_row(root))
 
     return (
         etree.tostring(root, xml_declaration=True, encoding="UTF-8", standalone=True),
@@ -442,15 +481,29 @@ def validate() -> list[tuple[str, str, str]]:
         if changed_parts != expected_parts:
             raise AssertionError(f"Unexpected changed package parts: {changed_parts}")
 
-        source_root = etree.fromstring(source_zip.read("word/document.xml"))
+        source_document_xml = source_zip.read("word/document.xml")
+        source_root = etree.fromstring(source_document_xml)
         output_root = etree.fromstring(output_zip.read("word/document.xml"))
+
+        previous_document_xml, _ = patch_document_xml(
+            source_document_xml,
+            remove_s1_regional_row=False,
+        )
+        previous_root = etree.fromstring(previous_document_xml)
+        expected_output_root = etree.fromstring(previous_document_xml)
+        remove_supplementary_table_s1_regional_row(expected_output_root)
+        if etree.tostring(expected_output_root, method="c14n") != etree.tostring(output_root, method="c14n"):
+            raise AssertionError(
+                "Output differs from the previous numeric-only manuscript by more than the authorized S1 row removal"
+            )
+
         source_units = visible_units(source_root)
-        output_units = visible_units(output_root)
-        if [name for name, _ in source_units] != [name for name, _ in output_units]:
-            raise AssertionError("Visible structure changed")
+        previous_units = visible_units(previous_root)
+        if [name for name, _ in source_units] != [name for name, _ in previous_units]:
+            raise AssertionError("Numeric-only baseline visible structure changed")
         diffs = [
             (name, old, new)
-            for (name, old), (_, new) in zip(source_units, output_units)
+            for (name, old), (_, new) in zip(source_units, previous_units)
             if old != new
         ]
         if not diffs:
@@ -476,10 +529,23 @@ def validate() -> list[tuple[str, str, str]]:
             if sha256_bytes(output_zip.read(name)) != expected_sha:
                 raise AssertionError(f"Replacement figure hash mismatch: {name}")
 
-        # The historical interface material is intentionally unchanged.
-        for phrase in ("Regional or overall metastasis", "Q4  Metastasis (incl. regional)", "All 14 required fields"):
+        # The S1 regional row is removed; the historical S2 interface remains unchanged.
+        if text(source_root).count("Regional or overall metastasis") != text(output_root).count("Regional or overall metastasis") + 1:
+            raise AssertionError("Supplementary Table S1 regional-metastasis row was not removed exactly once")
+        if text(source_root).count("Cancer_Diagnosis.Metastasis") != text(output_root).count("Cancer_Diagnosis.Metastasis") + 1:
+            raise AssertionError("Supplementary Table S1 regional-metastasis rating field was not removed exactly once")
+        for phrase in ("Q4  Metastasis (incl. regional)", "All 14 required fields"):
             if text(source_root).count(phrase) != text(output_root).count(phrase):
                 raise AssertionError(f"Historical interface text changed: {phrase}")
+
+        s1_rows = table_rows(output_root.xpath(".//w:tbl", namespaces=NS)[SUPPLEMENTARY_TABLE_S1_NUMBER - 1])
+        if len(s1_rows) != 7:
+            raise AssertionError(f"Supplementary Table S1 should contain one header plus six fields; found {len(s1_rows)} rows")
+        retained_fields = [row[0] for row in s1_rows[1:]]
+        if retained_fields != SUPPLEMENTARY_TABLE_S1_RETAINED_FIELDS:
+            raise AssertionError(f"Unexpected Supplementary Table S1 fields: {retained_fields!r}")
+        if "Distant metastasis" not in retained_fields:
+            raise AssertionError("Distant metastasis was not retained in Supplementary Table S1")
 
         source_insertions = len(source_root.xpath(".//w:ins", namespaces=NS))
         output_insertions = len(output_root.xpath(".//w:ins", namespaces=NS))
@@ -489,7 +555,13 @@ def validate() -> list[tuple[str, str, str]]:
             raise AssertionError("Tracked-change structure changed")
 
         validate_authoritative_data(output_root)
-        return diffs
+        return [
+            (
+                "T6R4",
+                " | ".join(SUPPLEMENTARY_TABLE_S1_REGIONAL_ROW),
+                "<REMOVED>",
+            )
+        ]
 
 
 def main() -> None:
