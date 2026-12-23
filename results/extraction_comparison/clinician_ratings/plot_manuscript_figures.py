@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Generate publication figures for the manuscript.
 
-The current publication figures preserve the physician SVG masters exactly and
-apply only shared colors, fonts, and export metadata. Legacy data and drawing
-helpers remain in this module for statistical regression checks.
+The current publication figures preserve the physician SVG layout masters.
+Figures 2-4 and Supplementary Figure S1 are refreshed from the locked
+2026-12-23 analysis that excludes only regional or overall metastasis. Shared
+colors, fonts, accessibility metadata, and print exports are applied by the
+normalizer. Legacy drawing helpers remain for statistical regression checks.
 """
 
 from __future__ import annotations

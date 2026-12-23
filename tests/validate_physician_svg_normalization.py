@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check that v2.3.0 preserves the six physician SVG layouts exactly."""
+"""Check physician-layout preservation and the filtered figure data refresh."""
 
 from __future__ import annotations
 
@@ -51,6 +51,15 @@ def text_nodes(data: bytes) -> list[str]:
     return [
         node.text or ""
         for node in root.iter()
+        if normalizer.local_name(node.tag) in {"text", "tspan"}
+        if (node.text or "").strip()
+    ]
+
+
+def text_nodes_from_tree(tree: ET.ElementTree) -> list[str]:
+    return [
+        node.text or ""
+        for node in tree.getroot().iter()
         if normalizer.local_name(node.tag) in {"text", "tspan"}
         if (node.text or "").strip()
     ]
@@ -123,8 +132,10 @@ def main() -> None:
         output_svgs.append(svg_data)
         assert sha256(svg_data) == manifest[svg_path.name]
         assert (MIRROR / asset.mirror_name).read_bytes() == svg_data
-        assert normalizer.geometry_dom_hash(master_data) == normalizer.geometry_dom_hash(svg_data)
-        assert text_nodes(master_data) == text_nodes(svg_data)
+        expected_tree = normalizer.parse_svg(master_data)
+        normalizer.apply_filtered_data(asset, expected_tree)
+        assert normalizer.geometry_dom_hash_from_tree(expected_tree) == normalizer.geometry_dom_hash(svg_data)
+        assert text_nodes_from_tree(expected_tree) == text_nodes(svg_data)
 
         master_root = normalizer.parse_svg(master_data).getroot()
         root = normalizer.parse_svg(svg_data).getroot()
@@ -189,6 +200,14 @@ def main() -> None:
     assert len(f2_root.findall(f".//{namespace}circle")) == 8
     assert "diamond" not in output_svgs[1].decode("utf-8").lower()
     assert "lollipop" not in output_svgs[1].decode("utf-8").lower()
+    f2_text = " ".join(text_nodes(output_svgs[1]))
+    for label in [
+        "n = 2,000", "n = 1,040", "n = 960",
+        "Pooled: 314/389 (80.7%)", "Pooled: 311/381 (81.6%)",
+        "75/96 (78.1%)", "65/73 (89.0%)", "103/125 (82.4%)", "71/95 (74.7%)",
+        "66/78 (84.6%)", "74/83 (89.2%)", "100/121 (82.6%)", "71/99 (71.7%)",
+    ]:
+        assert label in f2_text, label
 
     f3_root = ET.fromstring(output_svgs[2])
     f3_description = f3_root.find(f"{namespace}desc")
@@ -215,6 +234,70 @@ def main() -> None:
     figure3_visible_svg = output_svgs[2].decode("utf-8").split("</defs>", 1)[1]
     assert normalizer.PHYSICIAN not in figure3_visible_svg
     assert "#EDF5F1" not in figure3_visible_svg
+    f3_text = " ".join(text_nodes(output_svgs[2]))
+    for label in [
+        "n=260 shared field judgments per pair", "n=240 shared field judgments per pair",
+        "83.5%", "κ 0.65", "82.7%", "κ 0.69", "81.5%", "κ 0.64",
+        "74.2%", "κ 0.51", "77.3%", "κ 0.52", "75.0%", "κ 0.55",
+        "79.6%", "κ 0.57", "78.3%", "κ 0.60", "77.1%", "κ 0.56",
+        "77.9%", "κ 0.59", "76.7%", "75.8%", "κ 0.58",
+    ]:
+        assert label in f3_text, label
+
+    f4_root = ET.fromstring(output_svgs[3])
+    f4_text = " ".join(text_nodes(output_svgs[3]))
+    assert len(f4_root.findall(f".//{namespace}circle")) == 6
+    assert "Regional / overall metastasis" not in f4_text
+    assert "Distant metastasis" in f4_text
+    for label in ["344", "485", "51", "880", "Breast cancer type and", "receptor status"]:
+        assert label in f4_text, label
+    core_rows = {
+        row["field"]: row
+        for row in normalizer.load_filtered_csv("core_field_adjusted_gee.csv")
+    }
+    for field, center in {
+        "current_meds": 198.0, "stage": 245.0, "response": 292.0,
+        "distant_met": 339.0, "genetic_results": 386.0, "type_receptor": 433.0,
+    }.items():
+        row = core_rows[field]
+        expected_x = lambda value: 1179 + (100 * float(value) - 30) * 5.46
+        point = next(
+            element for element in f4_root.findall(f".//{namespace}circle")
+            if float(element.attrib["cy"]) == center
+        )
+        interval = next(
+            element for element in f4_root.findall(f".//{namespace}line")
+            if element.attrib.get("y1") == f"{center:g}"
+            and element.attrib.get("y2") == f"{center:g}"
+        )
+        assert abs(float(point.attrib["cx"]) - expected_x(row["adjusted_probability"])) < 1e-5
+        assert abs(float(interval.attrib["x1"]) - expected_x(row["probability_ci_low"])) < 1e-5
+        assert abs(float(interval.attrib["x2"]) - expected_x(row["probability_ci_high"])) < 1e-5
+
+    s1_root = ET.fromstring(output_svgs[4])
+    s1_text = " ".join(text_nodes(output_svgs[4]))
+    assert len(s1_root.findall(f".//{namespace}circle")) == 40
+    assert "19/20 positive; 1 tie" in s1_text
+    assert "19/20 positive; 1 negative" in s1_text
+    margin_rows = [
+        row for row in normalizer.load_filtered_csv("note_level_margins.csv")
+        if row["level"] == "pooled_by_note"
+    ]
+    for cancer, upper_half in [("Breast cancer", True), ("PDAC", False)]:
+        expected = sorted(
+            474 + int(row["preference_margin"]) / int(row["judgments"]) * 1145
+            for row in margin_rows if row["cancer"] == cancer
+        )
+        observed = sorted(
+            float(point.attrib["cx"])
+            for point in s1_root.findall(f".//{namespace}circle")
+            if (float(point.attrib["cy"]) < 160) == upper_half
+        )
+        assert len(observed) == len(expected) == 20
+        assert all(abs(left - right) <= 0.05 for left, right in zip(observed, expected))
+
+    assert sha256(output_svgs[0]) == "9155ce9746dd65699d6f093a5fb65facf0a33ea2e0b84c612d4c33f2c19001c8"
+    assert sha256(output_svgs[5]) == "06ee8cc429fa5f65c8f0a924700ed5e199ceb63b231050e2c97777c287a0b018"
     for figure_index in (1, 3):
         assert normalizer.PHYSICIAN not in output_svgs[figure_index].decode("utf-8")
 
@@ -241,8 +324,8 @@ def main() -> None:
     assert len(embedded) == 6
     assert [base64.b64decode(item) for item in embedded] == output_svgs
     print(
-        "PHYSICIAN_SVG_NORMALIZATION_OK masters=6 geometry=exact palette=clinical "
-        "svg=6 png=6 width=2250 dpi=300 embedded=6 borders=clear"
+        "PHYSICIAN_SVG_NORMALIZATION_OK masters=6 layout=preserved filtered_data=4 "
+        "palette=clinical svg=6 png=6 width=2250 dpi=300 embedded=6 borders=clear"
     )
 
 

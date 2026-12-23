@@ -65,16 +65,16 @@ PRINT_FIGURE_DIMENSIONS = {
 }
 EXPECTED_FIGURE_SHA256 = {
     "figure1_development_pathway_rough.svg": "9155ce9746dd65699d6f093a5fb65facf0a33ea2e0b84c612d4c33f2c19001c8",
-    "figure2_evaluator_distribution_rough.svg": "cf8f02ad7af70170d61b51f0aea5e4481c145f429e8bb3937f40fc8e6dd25e71",
-    "figure3_interrater_matrix_rough.svg": "c5f847ebc8f048b4ca06fd968d92734e3b7f3eb7b0604571d456789418450ca1",
-    "figure4_effect_profile.svg": "475fc2aeb12aa035fea5c9ab390366beb1ede54e16e7d78db70b516eaac6bb8b",
-    "supplementary_figure_s1_note_margins.svg": "fca5c1e2e97f0f7e76343dcb41921874d7071827fee78bb7afe813c4ef986027",
+    "figure2_evaluator_distribution_rough.svg": "5f8f2dcbae8f0af4779325222dac32e587149863599364823961fbb031d87f72",
+    "figure3_interrater_matrix_rough.svg": "bf1cf3ce3774714815b034d3237d9302d8a10c82a48dfcda96f0188cfd6e9acd",
+    "figure4_effect_profile.svg": "c4b5ac5e3c0925d734702195f91ef1ea2a70feb8ccd0d54fccc6c8e28db6b61d",
+    "supplementary_figure_s1_note_margins.svg": "208c2c1aa1425339e85b84e6e5821526230e4f75d3219f1be5f8479402b1ab63",
     "supplementary_figure_s2_staged_ablation.svg": "06ee8cc429fa5f65c8f0a924700ed5e199ceb63b231050e2c97777c287a0b018",
     "figure1_development_pathway_print.png": "5d8ec15eb17b48509bc5e47354c95f10da39b98cafe7862f9e99851d4fd89b29",
-    "figure2_evaluator_distribution_print.png": "58bca171cfb0ebebd946f79b1186f33d6a64f969e9b460675c9e8b25218f00d9",
-    "figure3_interrater_matrix_print.png": "853196f34e89c0cc4b2195679f8d472e7281679f56e19ff9ff9cadab8534e28d",
-    "figure4_effect_profile_print.png": "fc66459b772e0e9c6d03bd0a8c5ee4082ae5b80966d8a24e7fe23edf13303d60",
-    "supplementary_figure_s1_note_margins_print.png": "7e462713687de225aa22831d6f9b58146b5dfdd5fcab61a3555e4d6b16aa4043",
+    "figure2_evaluator_distribution_print.png": "fa6bc27472b490c67ac9dc1afe35bb420e98d4cc7dc39eaf639266141f3b6374",
+    "figure3_interrater_matrix_print.png": "c2961cdf8d1c5ba93c4c08b495b791d2d27794bf6f7ada2f63f59a8e45c0f18d",
+    "figure4_effect_profile_print.png": "a0edf106dffc1c40e85f33ab791f6d3a28c2203571bfe1e43b98d99898dbbad7",
+    "supplementary_figure_s1_note_margins_print.png": "1a0bb7c2ee3b36d92f0e3a52b530ead7e6304b7d8bd3295c6fccf6d21f87a10e",
     "supplementary_figure_s2_staged_ablation_print.png": "eff28a2eee8ffab41a78b278ba620f28af059d1a5c0845d091ed051521b17e61",
 }
 
@@ -292,7 +292,7 @@ EXPECTED_V180_SUPPLEMENT_SHA256 = "13492a199535133aacb87d878627d78653f454eac04c3
 EXPECTED_V180_P109_TEXT_SHA256 = "ef2a49bc6b7e82351ce18b84d7474fe1f537822b17aa3ee9996b05dafe7030f3"
 EXPECTED_V181_VISIBLE_MANUSCRIPT_TEXT_SHA256 = "1233212fc75362d570651f4beee1c3d139d6533da95584c41dfd3d3139ecf2da"
 EXPECTED_V181_P109_TEXT_SHA256 = "6713da1cfc322cc59d62e8e625c5321b0adc21ec0c2c19b778100ae5672cc0df"
-EXPECTED_V200_MANUSCRIPT_BLOCK_TEXT_SHA256 = "481c3601f916e269cca7cd1027053b965a8438a84ca2b956e4d710e1ee7fbd58"
+EXPECTED_V200_MANUSCRIPT_BLOCK_TEXT_SHA256 = "91822e77d1c2987e94fa30bc7e234f4345447ca4241410d0ca5d73d7f3592ade"
 EXPECTED_CANONICAL_SHA256 = "8b9a152d06791ca4e073ca42fa8641789229e287f7b2518b5d0661fa7f08cbf5"
 
 
@@ -1653,8 +1653,8 @@ def technical_inserts_after(block_id: str) -> str:
         "P074": table_3() + table_4(),
         "P082": figure("2", "Physician preferences across all judgments", "Physician preferences across all judgments. Panel A shows harness preferred, tied, and baseline preferred judgments overall and by cancer type. Panel B shows pooled harness preference in blue text and individual physician values as circles among judgments without ties. Panel B values are unadjusted."),
         "P084": table_5(),
-        "P092": figure("3", "Agreement among physicians", "Pairwise exact agreement and Cohen's kappa among four physicians in breast cancer and PDAC. Each breast cancer pair shared 280 judgments, and each PDAC pair shared 260 judgments. The blue scale encodes kappa, and each populated cell reports exact agreement."),
-        "P096": figure("4", "Physician preference by core oncology field", "Physician preference by core oncology field. Panel A reports the raw harness, tie, and baseline counts overall and for seven fields. Panel B shows the complete preference distribution for each field. Panel C shows adjusted probabilities of harness preference with 95% confidence intervals from one joint exploratory GEE fitted to 495 directional judgments. The model included field, physician, and cancer fixed effects, clustered repeated judgments by note with an exchangeable working correlation, and standardized each field over its observed physician and cancer distribution. Breast cancer type and receptor status applied only to breast cancer notes. Ties were excluded from Panel C. The estimates report preference, not accuracy. The analysis did not perform pairwise field tests or make multiplicity adjusted claims."),
+        "P092": figure("3", "Agreement among physicians", "Pairwise exact agreement and Cohen's kappa among four physicians in breast cancer and PDAC. Each breast cancer pair shared 260 judgments, and each PDAC pair shared 240 judgments. The blue scale encodes kappa, and each populated cell reports exact agreement."),
+        "P096": figure("4", "Physician preference by core oncology field", "Physician preference by core oncology field. Panel A reports the raw harness, tie, and baseline counts overall and for six fields. Panel B shows the complete preference distribution for each field. Panel C shows adjusted probabilities of harness preference with 95% confidence intervals from one joint exploratory GEE fitted to 395 directional judgments. The model included field, physician, and cancer fixed effects, clustered repeated judgments by note with an exchangeable working correlation, and standardized each field over its observed physician and cancer distribution. Breast cancer type and receptor status applied only to breast cancer notes. Ties were excluded from Panel C. The estimates report preference, not accuracy. The analysis did not perform pairwise field tests or make multiplicity adjusted claims."),
     }
     return inserts.get(block_id, "")
 
@@ -1816,7 +1816,7 @@ def build_supplement() -> str:
         + supplementary_methods()
         + supplementary_table_1()
         + supplementary_table_2()
-        + figure("S1", "Distribution of preference margins by note", "Note level preference margins after pooling all four physicians within each cancer type. The margin is the difference between harness and baseline preferences divided by completed judgments for that note. All 20 breast cancer notes and 19 of 20 PDAC notes had positive margins. One PDAC note had a negative margin. This is a preference sensitivity analysis, not an accuracy estimate.", supplementary=True)
+        + figure("S1", "Distribution of preference margins by note", "Note level preference margins after pooling all four physicians within each cancer type. The margin is the difference between harness and baseline preferences divided by completed judgments for that note. Nineteen of 20 breast cancer notes had positive margins and one was tied; 19 of 20 PDAC notes had positive margins and one had a negative margin. This is a preference sensitivity analysis, not an accuracy estimate.", supplementary=True)
         + figure(
             "S2",
             "Ablation study",

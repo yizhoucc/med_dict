@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Normalize the physician SVG masters without changing their layout.
+"""Normalize and data-refresh the physician SVG masters.
 
-The archived physician files are read-only masters. This module changes only
-semantic paint, font-family declarations, and root accessibility or export
-metadata. It preserves the source DOM order, text, and geometry.
+The archived physician files are read-only layout masters. Figure 1 and
+Supplementary Figure S2 change only semantic paint, font-family declarations,
+and root accessibility or export metadata. Figures 2-4 and Supplementary
+Figure S1 additionally receive the verified 2026-12-23 filtered analysis data,
+while retaining the physician panel structure and spatial design.
 """
 
 from __future__ import annotations
@@ -13,7 +15,10 @@ import io
 import os
 import re
 import sys
+import csv
+from collections import Counter
 from dataclasses import dataclass
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
@@ -35,6 +40,7 @@ ROOT = HERE.parents[2]
 MASTER_DIR = ROOT / "manuscript/physician_figures/2026-11-17"
 OUTPUT_DIR = HERE / "draft_figures"
 MIRROR_DIR = ROOT / "manuscript/figures_svg"
+FILTERED_RESULTS_DIR = HERE / "filtered_metastasis_20261223"
 
 SVG_NS = "http://www.w3.org/2000/svg"
 INKSCAPE_NS = "http://www.inkscape.org/namespaces/inkscape"
@@ -100,7 +106,7 @@ ASSETS = (
         "supplementary_figure_s1_note_margins_print.png",
         "Supplementary_Figure_S1.svg",
         "Note level preference margin distribution",
-        "The pooled note level margins are positive for all 20 breast cancer notes and 19 of 20 PDAC notes. One PDAC note has a negative margin.",
+        "The pooled note level margins are positive for 19 of 20 breast cancer notes, with one tie, and positive for 19 of 20 PDAC notes, with one negative margin.",
         "ac9998447b8fb77c9bf6a53cbfbc459542fe07a6f10d53e3041d40648dad84d0",
     ),
     FigureAsset(
@@ -113,6 +119,13 @@ ASSETS = (
         "0a158b8c130567658b21a8704df065f59a8957c818b2794b830e8c6682c52eef",
     ),
 )
+
+FILTERED_DATA_ASSETS = {
+    "Figure_2.svg",
+    "Figure_3.svg",
+    "Figure_4.svg",
+    "Supplementary_Figure_S1.svg",
+}
 
 
 def mix_with_white(color: str, white_fraction: float) -> str:
@@ -342,6 +355,352 @@ def normalize_inline_style(asset: FigureAsset, style: str) -> str:
     return normalize_css(asset, style)
 
 
+def load_filtered_csv(name: str) -> list[dict[str, str]]:
+    path = FILTERED_RESULTS_DIR / name
+    with path.open(newline="", encoding="utf-8") as handle:
+        return [dict(row) for row in csv.DictReader(handle)]
+
+
+def _local_elements(root: ET.Element, name: str) -> list[ET.Element]:
+    return [element for element in root.iter() if local_name(element.tag) == name]
+
+
+def _node_text(element: ET.Element) -> str:
+    return "".join(element.itertext()).strip()
+
+
+def _find_text_at(root: ET.Element, x: str, y: str) -> ET.Element:
+    matches = [
+        element
+        for element in _local_elements(root, "text")
+        if element.attrib.get("x") == x and element.attrib.get("y") == y
+    ]
+    if len(matches) != 1:
+        raise AssertionError(f"Expected one text node at ({x}, {y}), found {len(matches)}")
+    return matches[0]
+
+
+def _set_text_at(root: ET.Element, x: str, y: str, value: str) -> None:
+    element = _find_text_at(root, x, y)
+    if list(element):
+        raise AssertionError(f"Unexpected nested text node at ({x}, {y})")
+    element.text = value
+
+
+def _find_shape(root: ET.Element, name: str, **attributes: str) -> ET.Element:
+    matches = [
+        element
+        for element in _local_elements(root, name)
+        if all(element.attrib.get(key) == value for key, value in attributes.items())
+    ]
+    if len(matches) != 1:
+        raise AssertionError(
+            f"Expected one {name} with {attributes}, found {len(matches)}"
+        )
+    return matches[0]
+
+
+def _one_decimal(value: float) -> str:
+    rounded = Decimal(str(value)).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP)
+    return f"{rounded:.1f}"
+
+
+def _patch_figure2(root: ET.Element) -> None:
+    summaries = {
+        row["scope"]: row for row in load_filtered_csv("descriptive_summary.csv")
+    }
+    rows = [
+        ("Overall", summaries["Overall"], "98", "122", "133"),
+        ("Breast cancer", summaries["Breast cancer"], "155", "179", "190"),
+        ("PDAC", summaries["PDAC"], "212", "236", "247"),
+    ]
+    bar_left = 219.0
+    bar_width = 670.0
+    source_colors = ("#006da7", "#dce1e5", "#af480b")
+    for label, row, bar_y, label_y, n_y in rows:
+        counts = [
+            int(row["harness_preferences"]),
+            int(row["ties"]),
+            int(row["baseline_preferences"]),
+        ]
+        total = int(row["total_judgments"])
+        cursor = bar_left
+        for count, color in zip(counts, source_colors):
+            rectangle = _find_shape(root, "rect", y=bar_y, fill=color)
+            width = bar_width * count / total
+            rectangle.set("x", f"{cursor:.4f}".rstrip("0").rstrip("."))
+            rectangle.set("width", f"{width:.4f}".rstrip("0").rstrip("."))
+            cursor += width
+        text_nodes = [
+            element
+            for element in _local_elements(root, "text")
+            if element.attrib.get("y") == label_y and element.attrib.get("text-anchor") == "middle"
+        ]
+        if len(text_nodes) != 3:
+            raise AssertionError(f"Figure 2 {label} percentage labels changed")
+        cursor = bar_left
+        for element, count in zip(text_nodes, counts):
+            width = bar_width * count / total
+            element.set("x", f"{cursor + width / 2:.2f}".rstrip("0").rstrip("."))
+            element.text = f"{_one_decimal(100 * count / total)}%"
+            cursor += width
+        _set_text_at(root, "32", n_y, f"n = {total:,}")
+
+    by_cancer = {
+        (row["evaluator"], row["cancer"]): row
+        for row in load_filtered_csv("physician_by_cancer_summary.csv")
+    }
+    for cancer, pooled_y, physician_ys, circle_ys in [
+        ("Breast cancer", "402", ["435", "467", "499", "531"], ["430", "462", "494", "526"]),
+        ("PDAC", "571", ["604", "636", "668", "700"], ["599", "631", "663", "695"]),
+    ]:
+        ordered = [by_cancer[(f"Physician 0{index}", cancer)] for index in range(1, 5)]
+        harness = sum(int(row["harness_preferences"]) for row in ordered)
+        directional = sum(int(row["directional_judgments"]) for row in ordered)
+        pooled = 100 * harness / directional
+        _set_text_at(
+            root,
+            "640",
+            pooled_y,
+            f"Pooled: {harness}/{directional} ({_one_decimal(pooled)}%)",
+        )
+        for row, text_y, circle_y in zip(ordered, physician_ys, circle_ys):
+            numerator = int(row["harness_preferences"])
+            denominator = int(row["directional_judgments"])
+            percentage = 100 * numerator / denominator
+            _set_text_at(
+                root,
+                "640",
+                text_y,
+                f"{numerator}/{denominator} ({_one_decimal(percentage)}%)",
+            )
+            circle = _find_shape(root, "circle", cy=circle_y)
+            circle.set("cx", f"{222 + (percentage - 50) * 7.6:.4f}".rstrip("0").rstrip("."))
+
+
+def _figure3_cell_color(kappa: float) -> str:
+    position = min(1.0, max(0.0, (kappa + 0.10) / 0.80))
+    return interpolate_color(HEATMAP_LIGHT, HEATMAP_DARK, position)
+
+
+def _patch_figure3(root: ET.Element) -> None:
+    rows = load_filtered_csv("interrater_agreement.csv")
+    by_key = {
+        (row["cancer"], row["physician_1"], row["physician_2"]): row
+        for row in rows
+    }
+    panels = {
+        "Breast cancer": {
+            "n": ("385.0", "125.0"),
+            "pairs": [
+                ("Physician 01", "Physician 02", "338.0", "231.0", "282", "185"),
+                ("Physician 01", "Physician 03", "450.0", "231.0", "394", "185"),
+                ("Physician 01", "Physician 04", "562.0", "231.0", "506", "185"),
+                ("Physician 02", "Physician 03", "450.0", "343.0", "394", "297"),
+                ("Physician 02", "Physician 04", "562.0", "343.0", "506", "297"),
+                ("Physician 03", "Physician 04", "562.0", "455.0", "506", "409"),
+            ],
+        },
+        "PDAC": {
+            "n": ("1125.0", "125.0"),
+            "pairs": [
+                ("Physician 01", "Physician 02", "1078.0", "231.0", "1022", "185"),
+                ("Physician 01", "Physician 03", "1190.0", "231.0", "1134", "185"),
+                ("Physician 01", "Physician 04", "1302.0", "231.0", "1246", "185"),
+                ("Physician 02", "Physician 03", "1190.0", "343.0", "1134", "297"),
+                ("Physician 02", "Physician 04", "1302.0", "343.0", "1246", "297"),
+                ("Physician 03", "Physician 04", "1302.0", "455.0", "1246", "409"),
+            ],
+        },
+    }
+    for cancer, panel in panels.items():
+        panel_rows = [row for row in rows if row["cancer"] == cancer]
+        shared = {int(row["shared_judgments"]) for row in panel_rows}
+        if len(shared) != 1:
+            raise AssertionError(f"Figure 3 shared counts disagree for {cancer}")
+        _set_text_at(root, *panel["n"], f"n={shared.pop()} shared field judgments per pair")
+        for physician_1, physician_2, text_x, text_y, rect_x, rect_y in panel["pairs"]:
+            row = by_key[(cancer, physician_1, physician_2)]
+            agreement = float(row["exact_agreement"])
+            kappa = float(row["cohen_kappa"])
+            _set_text_at(root, text_x, text_y, f"{_one_decimal(100 * agreement)}%")
+            _set_text_at(root, text_x, f"{float(text_y) + 26:.1f}", f"κ {kappa:.2f}")
+            cell = _find_shape(root, "rect", x=rect_x, y=rect_y)
+            cell.set("fill", _figure3_cell_color(kappa))
+
+
+def _remove_elements(root: ET.Element, predicate) -> None:
+    for parent in root.iter():
+        for child in list(parent):
+            if predicate(child):
+                parent.remove(child)
+
+
+def _patch_figure4(root: ET.Element) -> None:
+    results = {
+        row["field"]: row for row in load_filtered_csv("core_field_adjusted_gee.csv")
+    }
+    expected_fields = {
+        "current_meds", "stage", "response", "distant_met", "genetic_results", "type_receptor"
+    }
+    if set(results) != expected_fields:
+        raise AssertionError(f"Unexpected Figure 4 fields: {sorted(results)}")
+
+    overall = Counter()
+    for row in results.values():
+        overall["A"] += int(row["harness_preferences"])
+        overall["TIE"] += int(row["ties"])
+        overall["B"] += int(row["baseline_preferences"])
+    if overall != Counter({"TIE": 485, "A": 344, "B": 51}):
+        raise AssertionError(f"Unexpected Figure 4 totals: {overall}")
+    for x, value in [("300", overall["A"]), ("390", overall["TIE"]), ("474", overall["B"]), ("554", sum(overall.values()))]:
+        _set_text_at(root, x, "157", f"{value:,}")
+    bar_left = 636.0
+    bar_width = 481.0
+    cursor = bar_left
+    for color, value in [("#0072B2", overall["A"]), ("#CDD3D7", overall["TIE"]), ("#AD4809", overall["B"])]:
+        rectangle = _find_shape(root, "rect", y="139.0", fill=color)
+        width = bar_width * value / sum(overall.values())
+        rectangle.set("x", f"{cursor:.6f}".rstrip("0").rstrip("."))
+        rectangle.set("width", f"{width:.6f}".rstrip("0").rstrip("."))
+        cursor += width
+
+    def is_regional_row(element: ET.Element) -> bool:
+        name = local_name(element.tag)
+        if name == "text" and element.attrib.get("y") == "439":
+            return True
+        if name == "rect" and element.attrib.get("y") == "421.0":
+            return True
+        if name == "circle" and element.attrib.get("cy") == "433":
+            return True
+        if name == "line":
+            return (
+                (element.attrib.get("y1"), element.attrib.get("y2"))
+                in {("410", "457"), ("433", "433"), ("428", "438")}
+            )
+        return False
+
+    _remove_elements(root, is_regional_row)
+
+    for element in root.iter():
+        name = local_name(element.tag)
+        if name == "text" and element.attrib.get("y") in {"479", "499", "486"}:
+            element.set("y", str(float(element.attrib["y"]) - 47).rstrip("0").rstrip("."))
+        elif name == "rect" and element.attrib.get("y") == "468.0":
+            element.set("y", "421.0")
+        elif name == "circle" and element.attrib.get("cy") == "480":
+            element.set("cy", "433")
+        elif name == "line":
+            y1, y2 = element.attrib.get("y1"), element.attrib.get("y2")
+            if (y1, y2) == ("457", "504"):
+                element.set("y1", "410")
+                element.set("y2", "457")
+            elif (y1, y2) == ("480", "480"):
+                element.set("y1", "433")
+                element.set("y2", "433")
+            elif (y1, y2) == ("475", "485"):
+                element.set("y1", "428")
+                element.set("y2", "438")
+
+    row_centers = {
+        "current_meds": 198.0,
+        "stage": 245.0,
+        "response": 292.0,
+        "distant_met": 339.0,
+        "genetic_results": 386.0,
+        "type_receptor": 433.0,
+    }
+    axis_left = 1179.0
+    units_per_probability_point = 5.46
+    xpos = lambda probability: axis_left + (100 * probability - 30) * units_per_probability_point
+    for field, center in row_centers.items():
+        row = results[field]
+        estimate = float(row["adjusted_probability"])
+        low = float(row["probability_ci_low"])
+        high = float(row["probability_ci_high"])
+        horizontal = _find_shape(root, "line", y1=f"{center:g}", y2=f"{center:g}")
+        horizontal.set("x1", f"{xpos(low):.6f}".rstrip("0").rstrip("."))
+        horizontal.set("x2", f"{xpos(high):.6f}".rstrip("0").rstrip("."))
+        caps = [
+            element
+            for element in _local_elements(root, "line")
+            if element.attrib.get("y1") == f"{center - 5:g}"
+            and element.attrib.get("y2") == f"{center + 5:g}"
+        ]
+        if len(caps) != 2:
+            raise AssertionError(f"Figure 4 CI caps changed for {field}: {len(caps)}")
+        for cap, value in zip(caps, (low, high)):
+            position = f"{xpos(value):.6f}".rstrip("0").rstrip(".")
+            cap.set("x1", position)
+            cap.set("x2", position)
+        point = _find_shape(root, "circle", cy=f"{center:g}")
+        point.set("cx", f"{xpos(estimate):.6f}".rstrip("0").rstrip("."))
+
+
+def _patch_supplementary_figure_s1(root: ET.Element) -> None:
+    rows = [
+        row for row in load_filtered_csv("note_level_margins.csv")
+        if row["level"] == "pooled_by_note"
+    ]
+    by_cancer = {
+        cancer: sorted(
+            [row for row in rows if row["cancer"] == cancer],
+            key=lambda row: int(row["sample"][1:]),
+        )
+        for cancer in ("Breast cancer", "PDAC")
+    }
+    for cancer, cancer_rows in by_cancer.items():
+        if len(cancer_rows) != 20:
+            raise AssertionError(f"Expected 20 pooled notes for {cancer}")
+
+    _remove_elements(
+        root,
+        lambda element: local_name(element.tag) == "circle"
+        and element.attrib.get("cy") in {"122.0", "126.0", "130.0", "134.0", "138.0", "196.0", "200.0", "204.0"},
+    )
+    _set_text_at(root, "1390.0", "106.0", "19/20 positive; 1 tie")
+    _set_text_at(root, "1390.0", "176.0", "19/20 positive; 1 negative")
+
+    for cancer, base_y in [("Breast cancer", 130.0), ("PDAC", 200.0)]:
+        values = [
+            int(row["preference_margin"]) / int(row["judgments"])
+            for row in by_cancer[cancer]
+        ]
+        frequency = Counter(values)
+        used: Counter[float] = Counter()
+        for value in sorted(values):
+            rank = used[value]
+            used[value] += 1
+            y = base_y + (rank - (frequency[value] - 1) / 2) * 8
+            x = 474 + value * 1145
+            fill = HARNESS if value > 0 else BASELINE if value < 0 else TIE
+            ET.SubElement(
+                root,
+                f"{{{SVG_NS}}}circle",
+                {
+                    "cx": f"{x:.1f}",
+                    "cy": f"{y:.1f}",
+                    "r": "5.5",
+                    "fill": fill,
+                    "stroke": WHITE,
+                    "stroke-width": "1",
+                },
+            )
+
+
+def apply_filtered_data(asset: FigureAsset, tree: ET.ElementTree) -> None:
+    root = tree.getroot()
+    patchers = {
+        "Figure_2.svg": _patch_figure2,
+        "Figure_3.svg": _patch_figure3,
+        "Figure_4.svg": _patch_figure4,
+        "Supplementary_Figure_S1.svg": _patch_supplementary_figure_s1,
+    }
+    patcher = patchers.get(asset.master_name)
+    if patcher:
+        patcher(root)
+
+
 def apply_semantic_overrides(asset: FigureAsset, element: ET.Element) -> None:
     """Resolve source colors that represented two different concepts."""
 
@@ -379,6 +738,8 @@ def normalize_svg(asset: FigureAsset) -> bytes:
         )
 
     tree = parse_svg(source_data)
+    apply_filtered_data(asset, tree)
+    patched_geometry_dom_hash = geometry_dom_hash_from_tree(tree)
     root = tree.getroot()
     if local_name(root.tag) != "svg":
         raise AssertionError(f"Not an SVG root: {asset.master_name}")
@@ -420,8 +781,8 @@ def normalize_svg(asset: FigureAsset) -> bytes:
             )
         apply_semantic_overrides(asset, element)
 
-    if geometry_dom_hash(source_data) != geometry_dom_hash_from_tree(tree):
-        raise AssertionError(f"Normalization changed DOM or geometry: {asset.master_name}")
+    if patched_geometry_dom_hash != geometry_dom_hash_from_tree(tree):
+        raise AssertionError(f"Normalization changed patched data or geometry: {asset.master_name}")
 
     ET.indent(tree, space="  ")
     buffer = io.BytesIO()

@@ -1,28 +1,39 @@
 # Workshop manuscript figures
 
-These are the canonical generated figures for manuscript version 2.2.1. The November 17 physician SVGs are the authoritative visual masters. `plot_manuscript_figures.py` invokes `physician_svg_normalizer.py`, which preserves their DOM order, text, geometry, markers, line styles, rounded nodes, arrows, and spatial layout. It changes only shared semantic colors, font-family declarations, and root accessibility or export metadata. The archived physician SVGs remain read-only.
+These are the canonical generated manuscript figures. The November 17
+physician SVGs remain the authoritative layout masters and are read-only.
+`plot_manuscript_figures.py` invokes `physician_svg_normalizer.py`. Figure 1
+and Supplementary Figure S2 retain the source text and geometry exactly.
+Figures 2-4 and Supplementary Figure S1 retain the physician panel structures
+and spatial design while replacing the affected counts, percentages,
+agreement values, confidence intervals, and note margins with the verified
+2026-12-23 filtered analysis.
 
-Figures 2-4 use the four physician datasets. Supplementary Figure S2 reads the locked counts in `../../../staged_ablation_annotated_20261001_093433/JUDGE_CODEX_DECODED_ANALYSIS.md`.
+Figures 2-4 and Supplementary Figure S1 read
+`../filtered_metastasis_20261223/`, which excludes only `metastasis`
+(`Regional or overall metastasis`) and retains `distant_met` (`Distant
+metastasis`). Supplementary Figure S2 reads the locked counts in
+`../../../staged_ablation_annotated_20261001_093433/JUDGE_CODEX_DECODED_ANALYSIS.md`.
 
 Generate the physician-derived figures with:
 
 ```bash
-.venv/bin/python results/extraction_comparison/clinician_ratings/analyze_clinician_ratings.py
+.venv/bin/python results/extraction_comparison/clinician_ratings/analyze_filtered_clinician_ratings.py --exclude-field metastasis
 .venv/bin/python results/extraction_comparison/clinician_ratings/plot_manuscript_figures.py
 ```
 
-The analysis command also writes `adjusted_gee_results.csv`,
-`leave_one_physician_out_gee.csv`, `core_field_adjusted_gee.csv`, and
-`ADJUSTED_ANALYSIS.md`. The core-field CSV contains the standardized estimates
-from the joint exploratory GEE used in Figure 4C. The leave-one-physician-out
-CSV supplies Supplementary Table S3.
+The filtered analysis command writes `adjusted_gee_results.csv`,
+`interrater_agreement.csv`, `core_field_adjusted_gee.csv`,
+`note_level_margins.csv`, and the supporting audit files under
+`filtered_metastasis_20261223/`. The core-field CSV contains the six retained
+joint exploratory GEE estimates used in Figure 4C.
 
 Files:
 
 - `figure1_development_pathway_rough.svg`: the physician four-panel study datasets, breast development, PDAC adaptation, and cumulative technical ablation schematic.
 - `figure2_evaluator_distribution_rough.svg`: physician solid stacked distributions plus pooled blue text and individual physician circles.
 - `figure3_interrater_matrix_rough.svg`: paired exact agreement and Cohen's kappa for all four physicians, shown separately for breast cancer and PDAC.
-- `figure4_effect_profile.svg`: raw count table, complete field distributions, and seven field-specific adjusted probabilities from one joint exploratory GEE.
+- `figure4_effect_profile.svg`: raw count table, complete field distributions, and six field-specific adjusted probabilities from one joint exploratory GEE.
 - `supplementary_figure_s1_note_margins.svg`: compact note-level harness minus baseline margins with redundant position, marker, and color encodings.
 - `supplementary_figure_s2_staged_ablation.svg`: cumulative A through D configurations and the three pooled adjacent comparisons across the same 40 notes.
 

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="7.5in" height="1.8in" viewBox="0 0 1500 360" role="img" aria-labelledby="figure-title figure-description">
   <title id="figure-title">Note level preference margin distribution</title>
-  <desc id="figure-description">The pooled note level margins are positive for all 20 breast cancer notes and 19 of 20 PDAC notes. One PDAC note has a negative margin.</desc>
+  <desc id="figure-description">The pooled note level margins are positive for 19 of 20 breast cancer notes, with one tie, and positive for 19 of 20 PDAC notes, with one negative margin.</desc>
   <rect x="0" y="0" width="1500" height="360" fill="#FFFFFF" />
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -37,51 +37,51 @@
     <line x1="1390.0" y1="95" x2="1390.0" y2="230" stroke="#E7EAEC" stroke-dasharray="0" />
     <text x="1390.0" y="258.0" text-anchor="middle" font-size="16" font-weight="400" fill="#788692">80%</text>
     <text x="225.0" y="135.0" text-anchor="end" font-size="16" font-weight="700" fill="#293741">Breast cancer</text>
-    <text x="1390.0" y="106.0" text-anchor="end" font-size="16" font-weight="700" fill="#2F6690">20/20 positive</text>
+    <text x="1390.0" y="106.0" text-anchor="end" font-size="16" font-weight="700" fill="#2F6690">19/20 positive; 1 tie</text>
     <line x1="245" y1="130" x2="1390" y2="130" stroke="#788692" />
-    <circle cx="555.8" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="576.2" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="596.7" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="617.1" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="637.6" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="678.5" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="698.9" cy="122.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="698.9" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="698.9" cy="138.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="719.4" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="739.8" cy="126.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="739.8" cy="134.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="801.1" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="862.5" cy="122.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="862.5" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="862.5" cy="138.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="903.4" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="964.7" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="1005.6" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="1046.5" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
     <text x="225.0" y="205.0" text-anchor="end" font-size="16" font-weight="700" fill="#293741">PDAC</text>
     <text x="1390.0" y="176.0" text-anchor="end" font-size="16" font-weight="700" fill="#2F6690">19/20 positive; 1 negative</text>
     <line x1="245" y1="200" x2="1390" y2="200" stroke="#788692" />
-    <circle cx="452.0" cy="200.0" r="5.5" fill="#B85C45" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="496.0" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="584.1" cy="196.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="584.1" cy="204.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="628.1" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="650.2" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="694.2" cy="196.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="694.2" cy="204.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="716.2" cy="196.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="716.2" cy="204.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="738.2" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="760.2" cy="196.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="760.2" cy="204.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="804.3" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="826.3" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="848.3" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="892.4" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="958.4" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="980.4" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
-    <circle cx="1090.5" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
     <text x="750.0" y="288.0" text-anchor="middle" font-size="16" font-weight="400" fill="#788692">Normalized note margin</text>
   </g>
+  <circle cx="474.0" cy="130.0" r="5.5" fill="#C2C5C9" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="518.0" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="584.1" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="606.1" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="628.1" cy="122.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="628.1" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="628.1" cy="138.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="672.2" cy="126.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="672.2" cy="134.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="716.2" cy="126.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="716.2" cy="134.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="760.2" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="782.3" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="848.3" cy="122.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="848.3" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="848.3" cy="138.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="870.3" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="914.4" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="1002.5" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="1024.5" cy="130.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="450.1" cy="200.0" r="5.5" fill="#B85C45" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="521.7" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="593.3" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="617.1" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="664.8" cy="196.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="664.8" cy="204.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="712.5" cy="192.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="712.5" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="712.5" cy="208.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="760.2" cy="192.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="760.2" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="760.2" cy="208.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="784.1" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="831.8" cy="196.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="831.8" cy="204.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="879.5" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="903.4" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="974.9" cy="200.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="1046.5" cy="196.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
+  <circle cx="1046.5" cy="204.0" r="5.5" fill="#2F6690" stroke="#FFFFFF" stroke-width="1" />
 </svg>
