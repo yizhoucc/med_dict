@@ -204,6 +204,27 @@ PARAGRAPH_PATCHES: list[tuple[str, list[tuple[str, str, int]]]] = [
     ),
 ]
 
+# These are the only authorized non-numeric wording updates after the locked
+# numeric analysis patch and Supplementary Table S1 row removal.
+WORDING_PATCHES: list[tuple[str, list[tuple[str, str, int]]]] = [
+    (
+        "In this comparative study of 40 breast cancer and pancreatic cancer notes",
+        [("31.3% of notes", "31.3% of all judgments", 1)],
+    ),
+    (
+        "For breast cancer notes, all four physicians independently favored the harness",
+        [("all 19 notes", "19 of 20 notes", 2)],
+    ),
+    (
+        "After combining physician ratings for each note",
+        [("all 19 breast cancer notes", "19 of 20 breast cancer notes", 1)],
+    ),
+    (
+        "Supplementary Figure S1. Note level preference margins",
+        [("All 19 breast cancer notes", "19 of 20 breast cancer notes", 1)],
+    ),
+]
+
 TABLE_REPLACEMENTS: dict[int, list[tuple[list[str], list[str]]]] = {
     3: [
         (["01", "280", "84", "22", "174", "79.2%"], ["01", "260", "75", "21", "164", "78.1%"]),
@@ -330,7 +351,23 @@ def remove_supplementary_table_s1_regional_row(root: etree._Element) -> str:
     return "TABLE 6: removed " + " | ".join(SUPPLEMENTARY_TABLE_S1_REGIONAL_ROW)
 
 
-def patch_document_xml(data: bytes, *, remove_s1_regional_row: bool = True) -> tuple[bytes, list[str]]:
+def apply_authorized_wording_updates(root: etree._Element) -> list[str]:
+    changes: list[str] = []
+    for needle, replacements in WORDING_PATCHES:
+        paragraph = find_paragraph(root, needle)
+        before = text(paragraph)
+        for old, new, count in replacements:
+            patch_visible_text(paragraph, old, new, count)
+        changes.append(f"WORDING: {before} => {text(paragraph)}")
+    return changes
+
+
+def patch_document_xml(
+    data: bytes,
+    *,
+    remove_s1_regional_row: bool = True,
+    apply_wording_updates: bool = True,
+) -> tuple[bytes, list[str]]:
     root = etree.fromstring(data)
     changes: list[str] = []
     for needle, replacements in PARAGRAPH_PATCHES:
@@ -360,6 +397,9 @@ def patch_document_xml(data: bytes, *, remove_s1_regional_row: bool = True) -> t
 
     if remove_s1_regional_row:
         changes.append(remove_supplementary_table_s1_regional_row(root))
+
+    if apply_wording_updates:
+        changes.extend(apply_authorized_wording_updates(root))
 
     return (
         etree.tostring(root, xml_declaration=True, encoding="UTF-8", standalone=True),
@@ -485,32 +525,47 @@ def validate() -> list[tuple[str, str, str]]:
         source_root = etree.fromstring(source_document_xml)
         output_root = etree.fromstring(output_zip.read("word/document.xml"))
 
-        previous_document_xml, _ = patch_document_xml(
+        numeric_document_xml, _ = patch_document_xml(
             source_document_xml,
             remove_s1_regional_row=False,
+            apply_wording_updates=False,
         )
-        previous_root = etree.fromstring(previous_document_xml)
-        expected_output_root = etree.fromstring(previous_document_xml)
-        remove_supplementary_table_s1_regional_row(expected_output_root)
+        numeric_root = etree.fromstring(numeric_document_xml)
+        previous_root = etree.fromstring(numeric_document_xml)
+        remove_supplementary_table_s1_regional_row(previous_root)
+        expected_output_root = etree.fromstring(etree.tostring(previous_root))
+        apply_authorized_wording_updates(expected_output_root)
         if etree.tostring(expected_output_root, method="c14n") != etree.tostring(output_root, method="c14n"):
             raise AssertionError(
-                "Output differs from the previous numeric-only manuscript by more than the authorized S1 row removal"
+                "Output differs from the previous manuscript by more than the authorized wording updates"
             )
 
         source_units = visible_units(source_root)
-        previous_units = visible_units(previous_root)
-        if [name for name, _ in source_units] != [name for name, _ in previous_units]:
+        numeric_units = visible_units(numeric_root)
+        if [name for name, _ in source_units] != [name for name, _ in numeric_units]:
             raise AssertionError("Numeric-only baseline visible structure changed")
-        diffs = [
+        numeric_diffs = [
             (name, old, new)
-            for (name, old), (_, new) in zip(source_units, previous_units)
+            for (name, old), (_, new) in zip(source_units, numeric_units)
             if old != new
         ]
-        if not diffs:
+        if not numeric_diffs:
             raise AssertionError("No visible text changes found")
-        for name, old, new in diffs:
+        for name, old, new in numeric_diffs:
             if nonnumeric_words(old) != nonnumeric_words(new):
                 raise AssertionError(f"Non-numeric word sequence changed in {name}: {old!r} => {new!r}")
+
+        previous_units = visible_units(previous_root)
+        output_units = visible_units(output_root)
+        if [name for name, _ in previous_units] != [name for name, _ in output_units]:
+            raise AssertionError("Authorized wording update changed visible structure")
+        wording_diffs = [
+            (name, old, new)
+            for (name, old), (_, new) in zip(previous_units, output_units)
+            if old != new
+        ]
+        if len(wording_diffs) != 4:
+            raise AssertionError(f"Expected four changed paragraphs; found {len(wording_diffs)}")
 
         source_drawings = source_root.xpath(".//w:drawing", namespaces=NS)
         output_drawings = output_root.xpath(".//w:drawing", namespaces=NS)
@@ -538,6 +593,23 @@ def validate() -> list[tuple[str, str, str]]:
             if text(source_root).count(phrase) != text(output_root).count(phrase):
                 raise AssertionError(f"Historical interface text changed: {phrase}")
 
+        output_text = text(output_root)
+        phrase_counts = {
+            "31.3% of notes": 0,
+            "31.3% of all judgments": 1,
+            "all 19 notes": 0,
+            "19 of 20 notes": 2,
+            "all 19 breast cancer notes": 0,
+            "All 19 breast cancer notes": 0,
+            "19 of 20 breast cancer notes": 2,
+        }
+        for phrase, expected_count in phrase_counts.items():
+            actual_count = output_text.count(phrase)
+            if actual_count != expected_count:
+                raise AssertionError(
+                    f"Unexpected count for {phrase!r}: expected {expected_count}, found {actual_count}"
+                )
+
         s1_rows = table_rows(output_root.xpath(".//w:tbl", namespaces=NS)[SUPPLEMENTARY_TABLE_S1_NUMBER - 1])
         if len(s1_rows) != 7:
             raise AssertionError(f"Supplementary Table S1 should contain one header plus six fields; found {len(s1_rows)} rows")
@@ -555,13 +627,7 @@ def validate() -> list[tuple[str, str, str]]:
             raise AssertionError("Tracked-change structure changed")
 
         validate_authoritative_data(output_root)
-        return [
-            (
-                "T6R4",
-                " | ".join(SUPPLEMENTARY_TABLE_S1_REGIONAL_ROW),
-                "<REMOVED>",
-            )
-        ]
+        return wording_diffs
 
 
 def main() -> None:
