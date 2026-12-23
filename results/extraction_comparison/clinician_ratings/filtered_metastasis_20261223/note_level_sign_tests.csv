@@ -1,0 +1,12 @@
+evaluation,positive,negative,tied,p_value
+"Physician 01, Breast cancer",18,2,0,0.0004024505615234375
+"Physician 01, PDAC",18,1,1,7.62939453125e-05
+"Physician 02, Breast cancer",19,0,1,3.814697265625e-06
+"Physician 02, PDAC",18,0,2,7.62939453125e-06
+"Physician 03, Breast cancer",19,0,1,3.814697265625e-06
+"Physician 03, PDAC",18,0,2,7.62939453125e-06
+"Physician 04, Breast cancer",13,2,5,0.00738525390625
+"Physician 04, PDAC",13,3,4,0.021270751953125
+"All physicians pooled, Breast cancer",19,0,1,3.814697265625e-06
+"All physicians pooled, PDAC",19,1,0,4.00543212890625e-05
+"All physicians pooled, both cancers",38,1,1,1.4551915228366852e-10

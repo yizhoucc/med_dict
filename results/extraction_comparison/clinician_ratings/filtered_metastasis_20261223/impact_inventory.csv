@@ -1,0 +1,942 @@
+category,analysis_unit,metric,old_value,new_value,status
+adjusted_gee,Breast cancer,adjusted_probability,0.816575754534,0.803091604019,changed
+adjusted_gee,Breast cancer,baseline_preferences,80,75,changed
+adjusted_gee,Breast cancer,ci_high,6.25317997097,5.9354208044,changed
+adjusted_gee,Breast cancer,ci_low,3.16941092852,2.80252946707,changed
+adjusted_gee,Breast cancer,difference_ci_high,0.362129437846,0.355812642347,changed
+adjusted_gee,Breast cancer,difference_ci_low,0.260157965443,0.237017159588,changed
+adjusted_gee,Breast cancer,difference_from_50,0.316575754534,0.303091604019,changed
+adjusted_gee,Breast cancer,directional_judgments,443,389,changed
+adjusted_gee,Breast cancer,harness_preferences,363,314,changed
+adjusted_gee,Breast cancer,odds_ratio,4.45184197137,4.07850361086,changed
+adjusted_gee,Breast cancer,p_value,7.03637859557e-18,2.08523993684e-13,changed
+adjusted_gee,Breast cancer,probability_ci_high,0.862129437846,0.855812642347,changed
+adjusted_gee,Breast cancer,probability_ci_low,0.760157965443,0.737017159588,changed
+adjusted_gee,Overall,adjusted_probability,0.799806517037,0.806884926812,changed
+adjusted_gee,Overall,baseline_preferences,171,145,changed
+adjusted_gee,Overall,ci_high,5.10980121875,5.49110211044,changed
+adjusted_gee,Overall,ci_low,3.12367614231,3.17929875065,changed
+adjusted_gee,Overall,difference_ci_high,0.33632855404,0.345942956529,changed
+adjusted_gee,Overall,difference_ci_low,0.257497930126,0.260725408816,changed
+adjusted_gee,Overall,difference_from_50,0.299806517037,0.306884926812,changed
+adjusted_gee,Overall,directional_judgments,870,770,changed
+adjusted_gee,Overall,harness_preferences,699,625,changed
+adjusted_gee,Overall,odds_ratio,3.99516760086,4.17825969507,changed
+adjusted_gee,Overall,p_value,2.67012890252e-28,1.09944078925e-24,changed
+adjusted_gee,Overall,probability_ci_high,0.83632855404,0.845942956529,changed
+adjusted_gee,Overall,probability_ci_low,0.757497930126,0.760725408816,changed
+adjusted_gee,PDAC,adjusted_probability,0.781457962795,0.810535384375,changed
+adjusted_gee,PDAC,baseline_preferences,91,70,changed
+adjusted_gee,PDAC,ci_high,5.10489714956,6.36925682323,changed
+adjusted_gee,PDAC,ci_low,2.50469166622,2.87341907644,changed
+adjusted_gee,PDAC,difference_ci_high,0.336197076625,0.36430110607,changed
+adjusted_gee,PDAC,difference_ci_low,0.214668194741,0.241830155667,changed
+adjusted_gee,PDAC,difference_from_50,0.281457962795,0.310535384375,changed
+adjusted_gee,PDAC,directional_judgments,427,381,changed
+adjusted_gee,PDAC,harness_preferences,336,311,changed
+adjusted_gee,PDAC,odds_ratio,3.57577870504,4.27803039477,changed
+adjusted_gee,PDAC,p_value,2.30239993244e-12,8.18134627694e-13,changed
+adjusted_gee,PDAC,probability_ci_high,0.836197076625,0.86430110607,changed
+adjusted_gee,PDAC,probability_ci_low,0.714668194741,0.741830155667,changed
+agreement,Breast cancer | Physician 01 vs Physician 02,cohen_kappa,0.646371625533,0.649408887077,changed
+agreement,Breast cancer | Physician 01 vs Physician 02,exact_agreement,0.828571428571,0.834615384615,changed
+agreement,Breast cancer | Physician 01 vs Physician 02,exact_agreement_count,232,217,changed
+agreement,Breast cancer | Physician 01 vs Physician 02,expected_agreement,0.515229591837,0.528269230769,changed
+agreement,Breast cancer | Physician 01 vs Physician 02,shared_judgments,280,260,changed
+agreement,Breast cancer | Physician 01 vs Physician 03,cohen_kappa,0.643943866661,0.686099857806,changed
+agreement,Breast cancer | Physician 01 vs Physician 03,exact_agreement,0.8,0.826923076923,changed
+agreement,Breast cancer | Physician 01 vs Physician 03,exact_agreement_count,224,215,changed
+agreement,Breast cancer | Physician 01 vs Physician 03,expected_agreement,0.438290816327,0.448624260355,changed
+agreement,Breast cancer | Physician 01 vs Physician 03,shared_judgments,280,260,changed
+agreement,Breast cancer | Physician 01 vs Physician 04,cohen_kappa,0.644201163189,0.640459796606,changed
+agreement,Breast cancer | Physician 01 vs Physician 04,exact_agreement,0.814285714286,0.815384615385,changed
+agreement,Breast cancer | Physician 01 vs Physician 04,exact_agreement_count,228,212,changed
+agreement,Breast cancer | Physician 01 vs Physician 04,expected_agreement,0.478035714286,0.486523668639,changed
+agreement,Breast cancer | Physician 01 vs Physician 04,shared_judgments,280,260,changed
+agreement,Breast cancer | Physician 02 vs Physician 03,cohen_kappa,0.510928574801,0.509074512456,changed
+agreement,Breast cancer | Physician 02 vs Physician 03,exact_agreement,0.735714285714,0.742307692308,changed
+agreement,Breast cancer | Physician 02 vs Physician 03,exact_agreement_count,206,193,changed
+agreement,Breast cancer | Physician 02 vs Physician 03,expected_agreement,0.459617346939,0.475088757396,changed
+agreement,Breast cancer | Physician 02 vs Physician 03,shared_judgments,280,260,changed
+agreement,Breast cancer | Physician 02 vs Physician 04,cohen_kappa,0.533381939381,0.519694407915,changed
+agreement,Breast cancer | Physician 02 vs Physician 04,exact_agreement,0.771428571429,0.773076923077,changed
+agreement,Breast cancer | Physician 02 vs Physician 04,exact_agreement_count,216,201,changed
+agreement,Breast cancer | Physician 02 vs Physician 04,expected_agreement,0.510153061224,0.527544378698,changed
+agreement,Breast cancer | Physician 02 vs Physician 04,shared_judgments,280,260,changed
+agreement,Breast cancer | Physician 03 vs Physician 04,cohen_kappa,0.52741020794,0.549140966813,changed
+agreement,Breast cancer | Physician 03 vs Physician 04,exact_agreement,0.732142857143,0.75,changed
+agreement,Breast cancer | Physician 03 vs Physician 04,exact_agreement_count,205,195,changed
+agreement,Breast cancer | Physician 03 vs Physician 04,expected_agreement,0.433214285714,0.44550295858,changed
+agreement,Breast cancer | Physician 03 vs Physician 04,shared_judgments,280,260,changed
+agreement,PDAC | Physician 01 vs Physician 02,cohen_kappa,0.587917949343,0.567233384853,changed
+agreement,PDAC | Physician 01 vs Physician 02,exact_agreement,0.8,0.795833333333,changed
+agreement,PDAC | Physician 01 vs Physician 02,exact_agreement_count,208,191,changed
+agreement,PDAC | Physician 01 vs Physician 02,expected_agreement,0.514659763314,0.528229166667,changed
+agreement,PDAC | Physician 01 vs Physician 02,shared_judgments,260,240,changed
+agreement,PDAC | Physician 01 vs Physician 03,cohen_kappa,0.531506704118,0.603431839847,changed
+agreement,PDAC | Physician 01 vs Physician 03,exact_agreement,0.738461538462,0.783333333333,changed
+agreement,PDAC | Physician 01 vs Physician 03,exact_agreement_count,192,188,changed
+agreement,PDAC | Physician 01 vs Physician 03,expected_agreement,0.44174556213,0.453645833333,changed
+agreement,PDAC | Physician 01 vs Physician 03,shared_judgments,260,240,changed
+agreement,PDAC | Physician 01 vs Physician 04,cohen_kappa,0.545227386307,0.55609362389,changed
+agreement,PDAC | Physician 01 vs Physician 04,exact_agreement,0.757692307692,0.770833333333,changed
+agreement,PDAC | Physician 01 vs Physician 04,exact_agreement_count,197,185,changed
+agreement,PDAC | Physician 01 vs Physician 04,expected_agreement,0.467189349112,0.48375,changed
+agreement,PDAC | Physician 01 vs Physician 04,shared_judgments,260,240,changed
+agreement,PDAC | Physician 02 vs Physician 03,cohen_kappa,0.528746968041,0.593973442288,changed
+agreement,PDAC | Physician 02 vs Physician 03,exact_agreement,0.738461538462,0.779166666667,changed
+agreement,PDAC | Physician 02 vs Physician 03,exact_agreement_count,192,187,changed
+agreement,PDAC | Physician 02 vs Physician 03,expected_agreement,0.445014792899,0.456111111111,changed
+agreement,PDAC | Physician 02 vs Physician 03,shared_judgments,260,240,changed
+agreement,PDAC | Physician 02 vs Physician 04,cohen_kappa,0.520321621324,0.551356944954,changed
+agreement,PDAC | Physician 02 vs Physician 04,exact_agreement,0.742307692308,0.766666666667,changed
+agreement,PDAC | Physician 02 vs Physician 04,exact_agreement_count,193,184,changed
+agreement,PDAC | Physician 02 vs Physician 04,expected_agreement,0.462781065089,0.479913194444,changed
+agreement,PDAC | Physician 02 vs Physician 04,shared_judgments,260,240,changed
+agreement,PDAC | Physician 03 vs Physician 04,cohen_kappa,0.544931739761,0.579875049045,changed
+agreement,PDAC | Physician 03 vs Physician 04,exact_agreement,0.730769230769,0.758333333333,changed
+agreement,PDAC | Physician 03 vs Physician 04,exact_agreement_count,190,182,changed
+agreement,PDAC | Physician 03 vs Physician 04,expected_agreement,0.408372781065,0.424774305556,changed
+agreement,PDAC | Physician 03 vs Physician 04,shared_judgments,260,240,changed
+core_field_gee,current_meds,adjusted_probability,0.976992734381,0.977217867486,changed
+core_field_gee,current_meds,probability_ci_high,0.99438451113,0.994284491797,changed
+core_field_gee,current_meds,probability_ci_low,0.910580456201,0.913617426707,changed
+core_field_gee,distant_met,adjusted_probability,0.78458413052,0.752307310938,changed
+core_field_gee,distant_met,probability_ci_high,0.915500459339,0.887382769955,changed
+core_field_gee,distant_met,probability_ci_low,0.550438352581,0.539326218613,changed
+core_field_gee,genetic_results,adjusted_probability,0.774916867627,0.777312242341,changed
+core_field_gee,genetic_results,probability_ci_high,0.882819516065,0.8865423233,changed
+core_field_gee,genetic_results,probability_ci_low,0.611391822116,0.609269839234,changed
+core_field_gee,metastasis,adjusted_probability,0.743959214193,,removed
+core_field_gee,metastasis,applicable_judgments,160,,removed
+core_field_gee,metastasis,baseline_preferences,26,,removed
+core_field_gee,metastasis,converged,true,,removed
+core_field_gee,metastasis,directional_judgments,100,,removed
+core_field_gee,metastasis,harness_preferences,74,,removed
+core_field_gee,metastasis,probability_ci_high,0.813909499046,,removed
+core_field_gee,metastasis,probability_ci_low,0.658739684308,,removed
+core_field_gee,metastasis,ties,60,,removed
+core_field_gee,response,adjusted_probability,0.816803206593,0.805082579821,changed
+core_field_gee,response,probability_ci_high,0.894354507398,0.885449461099,changed
+core_field_gee,response,probability_ci_low,0.701334625537,0.688187326992,changed
+core_field_gee,stage,adjusted_probability,0.894166324915,0.883604506293,changed
+core_field_gee,stage,probability_ci_high,0.953647591465,0.945721726118,changed
+core_field_gee,stage,probability_ci_low,0.776263871309,0.767849372766,changed
+core_field_gee,type_receptor,adjusted_probability,0.62441119843,0.590327191719,changed
+core_field_gee,type_receptor,probability_ci_high,0.814874520685,0.790183707471,changed
+core_field_gee,type_receptor,probability_ci_low,0.385712237267,0.355397528185,changed
+core_summary,All retained core fields,applicable_judgments,1040,880,changed
+core_summary,All retained core fields,baseline_preferences,77,51,changed
+core_summary,All retained core fields,core_fields,7,6,changed
+core_summary,All retained core fields,crude_harness_share_directional,0.844444444444,0.870886075949,changed
+core_summary,All retained core fields,directional_judgments,495,395,changed
+core_summary,All retained core fields,harness_preferences,418,344,changed
+core_summary,All retained core fields,ties,545,485,changed
+descriptive,Breast cancer,baseline_preferences,80,75,changed
+descriptive,Breast cancer,crude_directional_ci_high,0.865340255903,0.858786392493,changed
+descriptive,Breast cancer,crude_directional_ci_low,0.762127816211,0.742415878003,changed
+descriptive,Breast cancer,crude_directional_probability,0.819413092551,0.807197943445,changed
+descriptive,Breast cancer,directional_judgments,443,389,changed
+descriptive,Breast cancer,harness_preferences,363,314,changed
+descriptive,Breast cancer,net_margin_ci_high,0.306518174356,0.286875025643,changed
+descriptive,Breast cancer,net_margin_ci_low,0.198838968501,0.172740358972,changed
+descriptive,Breast cancer,net_preference_margin,0.252678571429,0.229807692308,changed
+descriptive,Breast cancer,ties,677,651,changed
+descriptive,Breast cancer,total_judgments,1120,1040,changed
+descriptive,Overall,baseline_preferences,171,145,changed
+descriptive,Overall,crude_directional_ci_high,0.839628486567,0.849122672113,changed
+descriptive,Overall,crude_directional_ci_low,0.761424997567,0.767509100997,changed
+descriptive,Overall,crude_directional_probability,0.803448275862,0.811688311688,changed
+descriptive,Overall,directional_judgments,870,770,changed
+descriptive,Overall,harness_preferences,699,625,changed
+descriptive,Overall,net_margin_ci_high,0.284726920793,0.281288956893,changed
+descriptive,Overall,net_margin_ci_low,0.204161968095,0.198711043107,changed
+descriptive,Overall,net_preference_margin,0.244444444444,0.24,changed
+descriptive,Overall,ties,1290,1230,changed
+descriptive,Overall,total_judgments,2160,2000,changed
+descriptive,PDAC,baseline_preferences,91,70,changed
+descriptive,PDAC,crude_directional_ci_high,0.839219268757,0.866724740705,changed
+descriptive,PDAC,crude_directional_ci_low,0.723136382301,0.752183266944,changed
+descriptive,PDAC,crude_directional_probability,0.786885245902,0.816272965879,changed
+descriptive,PDAC,directional_judgments,427,381,changed
+descriptive,PDAC,harness_preferences,336,311,changed
+descriptive,PDAC,net_margin_ci_high,0.295640081689,0.31045798588,changed
+descriptive,PDAC,net_margin_ci_low,0.175513764465,0.191625347453,changed
+descriptive,PDAC,net_preference_margin,0.235576923077,0.251041666667,changed
+descriptive,PDAC,ties,613,579,changed
+descriptive,PDAC,total_judgments,1040,960,changed
+leave_one_physician_out,Physician 01,adjusted_probability,0.79717033892,0.808563798201,changed
+leave_one_physician_out,Physician 01,baseline_preferences,135,112,changed
+leave_one_physician_out,Physician 01,ci_high,4.98136503385,5.49973019441,changed
+leave_one_physician_out,Physician 01,ci_low,3.10092287209,3.24368791718,changed
+leave_one_physician_out,Physician 01,difference_ci_high,0.332814082682,0.346147459958,changed
+leave_one_physician_out,Physician 01,difference_ci_low,0.256152448805,0.264355904695,changed
+leave_one_physician_out,Physician 01,difference_from_50,0.29717033892,0.308563798201,changed
+leave_one_physician_out,Physician 01,directional_judgments,675,596,changed
+leave_one_physician_out,Physician 01,harness_preferences,540,484,changed
+leave_one_physician_out,Physician 01,iterations,4,5,changed
+leave_one_physician_out,Physician 01,odds_ratio,3.93024538263,4.22367238068,changed
+leave_one_physician_out,Physician 01,p_value,1.05523312125e-29,1.05827806141e-26,changed
+leave_one_physician_out,Physician 01,probability_ci_high,0.832814082682,0.846147459958,changed
+leave_one_physician_out,Physician 01,probability_ci_low,0.756152448805,0.764355904695,changed
+leave_one_physician_out,Physician 02,adjusted_probability,0.770810675323,0.784931387495,changed
+leave_one_physician_out,Physician 02,baseline_preferences,154,128,changed
+leave_one_physician_out,Physician 02,ci_high,4.35672059172,4.85193868258,changed
+leave_one_physician_out,Physician 02,ci_low,2.59625271288,2.74532662032,changed
+leave_one_physician_out,Physician 02,difference_ci_high,0.313318618569,0.329116459648,changed
+leave_one_physician_out,Physician 02,difference_ci_low,0.221932778411,0.233000589435,changed
+leave_one_physician_out,Physician 02,difference_from_50,0.270810675323,0.284931387495,changed
+leave_one_physician_out,Physician 02,directional_judgments,688,614,changed
+leave_one_physician_out,Physician 02,harness_preferences,534,486,changed
+leave_one_physician_out,Physician 02,odds_ratio,3.36320496781,3.64967894827,changed
+leave_one_physician_out,Physician 02,p_value,4.12071703327e-20,5.02830947566e-19,changed
+leave_one_physician_out,Physician 02,probability_ci_high,0.813318618569,0.829116459648,changed
+leave_one_physician_out,Physician 02,probability_ci_low,0.721932778411,0.733000589435,changed
+leave_one_physician_out,Physician 03,adjusted_probability,0.80009742617,0.801007227727,changed
+leave_one_physician_out,Physician 03,baseline_preferences,117,102,changed
+leave_one_physician_out,Physician 03,ci_high,5.13647834141,5.323559433,changed
+leave_one_physician_out,Physician 03,ci_low,3.1187711899,3.04366014778,changed
+leave_one_physician_out,Physician 03,difference_ci_high,0.337040083194,0.341861215887,changed
+leave_one_physician_out,Physician 03,difference_ci_low,0.25720913984,0.252699296317,changed
+leave_one_physician_out,Physician 03,difference_from_50,0.30009742617,0.301007227727,changed
+leave_one_physician_out,Physician 03,directional_judgments,594,524,changed
+leave_one_physician_out,Physician 03,harness_preferences,477,422,changed
+leave_one_physician_out,Physician 03,odds_ratio,4.00243684132,4.02530814852,changed
+leave_one_physician_out,Physician 03,p_value,1.1955100004e-27,1.6032870243e-22,changed
+leave_one_physician_out,Physician 03,probability_ci_high,0.837040083194,0.841861215887,changed
+leave_one_physician_out,Physician 03,probability_ci_low,0.75720913984,0.752699296317,changed
+leave_one_physician_out,Physician 04,adjusted_probability,0.835338964199,0.837325064198,changed
+leave_one_physician_out,Physician 04,baseline_preferences,107,93,changed
+leave_one_physician_out,Physician 04,ci_high,6.68962208996,6.96574580999,changed
+leave_one_physician_out,Physician 04,ci_low,3.8471773621,3.80346367105,changed
+leave_one_physician_out,Physician 04,difference_ci_high,0.369954597469,0.374462476728,changed
+leave_one_physician_out,Physician 04,difference_ci_low,0.293694365752,0.29181689121,changed
+leave_one_physician_out,Physician 04,difference_from_50,0.335338964199,0.337325064198,changed
+leave_one_physician_out,Physician 04,directional_judgments,653,576,changed
+leave_one_physician_out,Physician 04,harness_preferences,546,483,changed
+leave_one_physician_out,Physician 04,iterations,5,4,changed
+leave_one_physician_out,Physician 04,odds_ratio,5.07308216624,5.14722849017,changed
+leave_one_physician_out,Physician 04,p_value,1.21629448171e-30,2.55146692453e-26,changed
+leave_one_physician_out,Physician 04,probability_ci_high,0.869954597469,0.874462476728,changed
+leave_one_physician_out,Physician 04,probability_ci_low,0.793694365752,0.79181689121,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b1,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b1,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b1,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b10,harness_preferences,3,2,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b10,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b10,preference_margin,0,-1,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b11,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b11,ties,12,11,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b12,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b12,ties,11,10,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b13,harness_preferences,2,1,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b13,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b13,preference_margin,-1,-2,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b14,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b14,ties,7,6,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b15,harness_preferences,7,6,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b15,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b15,preference_margin,7,6,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b16,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b16,ties,10,9,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b17,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b17,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b17,preference_margin,2,1,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b18,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b18,ties,9,8,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b19,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b19,ties,8,7,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b2,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b2,ties,7,6,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b20,baseline_preferences,3,2,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b20,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b20,preference_margin,1,2,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b3,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b3,ties,10,9,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b4,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b4,ties,10,9,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b5,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b5,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b5,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b6,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b6,ties,8,7,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b7,harness_preferences,8,7,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b7,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b7,preference_margin,7,6,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b8,harness_preferences,3,2,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b8,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b8,preference_margin,2,1,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b9,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b9,judgments,14,13,changed
+note_margin,physician_by_note | Physician 01 | Breast cancer | b9,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p1,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p1,ties,9,8,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p10,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p10,ties,10,9,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p11,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p11,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p11,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p12,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p12,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p12,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p13,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p13,ties,9,8,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p14,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p14,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p14,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p15,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p15,ties,10,9,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p16,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p16,ties,10,9,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p17,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p17,ties,10,9,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p18,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p18,ties,7,6,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p19,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p19,ties,8,7,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p2,baseline_preferences,2,1,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p2,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p2,preference_margin,2,3,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p20,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p20,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p20,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p3,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p3,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p3,preference_margin,1,0,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p4,harness_preferences,1,0,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p4,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p4,preference_margin,-1,-2,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p5,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p5,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p5,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p6,baseline_preferences,1,0,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p6,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p6,preference_margin,1,2,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p7,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p7,ties,10,9,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p8,harness_preferences,6,5,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p8,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p8,preference_margin,6,5,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p9,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p9,judgments,13,12,changed
+note_margin,physician_by_note | Physician 01 | PDAC | p9,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b1,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b1,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b1,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b10,harness_preferences,3,2,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b10,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b10,preference_margin,2,1,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b11,harness_preferences,3,2,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b11,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b11,preference_margin,3,2,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b12,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b12,ties,12,11,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b13,harness_preferences,3,2,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b13,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b13,preference_margin,2,1,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b14,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b14,ties,9,8,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b15,harness_preferences,6,5,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b15,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b15,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b16,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b16,ties,11,10,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b17,harness_preferences,3,2,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b17,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b17,preference_margin,3,2,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b18,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b18,ties,9,8,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b19,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b19,ties,9,8,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b2,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b2,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b2,preference_margin,3,2,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b20,harness_preferences,3,2,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b20,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b20,preference_margin,2,1,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b3,harness_preferences,2,1,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b3,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b3,preference_margin,1,0,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b4,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b4,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b4,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b5,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b5,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b5,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b6,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b6,ties,8,7,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b7,harness_preferences,6,5,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b7,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b7,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b8,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b8,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b8,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b9,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b9,judgments,14,13,changed
+note_margin,physician_by_note | Physician 02 | Breast cancer | b9,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p1,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p1,ties,11,10,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p10,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p10,ties,11,10,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p11,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p11,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p11,preference_margin,2,1,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p12,harness_preferences,6,5,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p12,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p12,preference_margin,6,5,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p13,harness_preferences,7,6,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p13,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p13,preference_margin,6,5,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p14,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p14,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p14,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p15,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p15,ties,11,10,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p16,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p16,ties,9,8,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p17,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p17,ties,11,10,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p18,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p18,ties,7,6,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p19,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p19,ties,8,7,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p2,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p2,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p2,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p20,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p20,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p20,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p3,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p3,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p3,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p4,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p4,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p4,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p5,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p5,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p5,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p6,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p6,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p6,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p7,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p7,ties,10,9,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p8,harness_preferences,9,8,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p8,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p8,preference_margin,9,8,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p9,harness_preferences,3,2,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p9,judgments,13,12,changed
+note_margin,physician_by_note | Physician 02 | PDAC | p9,preference_margin,3,2,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b1,harness_preferences,7,6,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b1,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b1,preference_margin,7,6,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b10,harness_preferences,3,2,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b10,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b10,preference_margin,1,0,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b11,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b11,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b11,preference_margin,3,2,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b12,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b12,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b12,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b13,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b13,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b13,preference_margin,2,1,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b14,harness_preferences,9,8,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b14,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b14,preference_margin,8,7,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b15,harness_preferences,8,7,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b15,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b15,preference_margin,7,6,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b16,baseline_preferences,2,1,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b16,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b16,preference_margin,1,2,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b17,harness_preferences,6,5,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b17,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b17,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b18,harness_preferences,6,5,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b18,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b18,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b19,harness_preferences,8,7,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b19,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b19,preference_margin,7,6,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b2,harness_preferences,8,7,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b2,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b2,preference_margin,7,6,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b20,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b20,ties,6,5,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b3,harness_preferences,6,5,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b3,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b3,preference_margin,3,2,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b4,harness_preferences,6,5,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b4,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b4,preference_margin,6,5,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b5,baseline_preferences,1,0,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b5,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b5,preference_margin,2,3,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b6,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b6,ties,7,6,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b7,harness_preferences,9,8,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b7,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b7,preference_margin,9,8,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b8,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b8,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b8,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b9,harness_preferences,6,5,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b9,judgments,14,13,changed
+note_margin,physician_by_note | Physician 03 | Breast cancer | b9,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p1,baseline_preferences,1,0,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p1,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p1,preference_margin,6,7,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p10,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p10,ties,7,6,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p11,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p11,ties,5,4,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p12,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p12,ties,6,5,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p13,baseline_preferences,2,1,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p13,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p13,preference_margin,3,4,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p14,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p14,ties,8,7,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p15,baseline_preferences,2,1,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p15,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p15,preference_margin,2,3,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p16,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p16,ties,6,5,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p17,baseline_preferences,3,2,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p17,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p17,preference_margin,0,1,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p18,baseline_preferences,1,0,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p18,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p18,preference_margin,7,8,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p19,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p19,ties,7,6,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p2,harness_preferences,6,5,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p2,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p2,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p20,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p20,ties,7,6,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p3,baseline_preferences,4,3,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p3,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p3,preference_margin,1,2,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p4,baseline_preferences,4,3,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p4,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p4,preference_margin,-1,0,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p5,baseline_preferences,2,1,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p5,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p5,preference_margin,3,4,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p6,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p6,ties,9,8,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p7,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p7,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p7,preference_margin,4,3,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p8,harness_preferences,8,7,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p8,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p8,preference_margin,8,7,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p9,baseline_preferences,1,0,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p9,judgments,13,12,changed
+note_margin,physician_by_note | Physician 03 | PDAC | p9,preference_margin,4,5,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b1,baseline_preferences,1,0,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b1,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b1,preference_margin,4,5,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b10,harness_preferences,3,2,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b10,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b10,preference_margin,1,0,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b11,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b11,ties,11,10,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b12,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b12,ties,10,9,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b13,harness_preferences,3,2,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b13,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b13,preference_margin,3,2,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b14,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b14,ties,9,8,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b15,harness_preferences,6,5,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b15,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b15,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b16,baseline_preferences,3,2,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b16,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b16,preference_margin,-1,0,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b17,harness_preferences,3,2,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b17,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b17,preference_margin,1,0,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b18,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b18,ties,11,10,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b19,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b19,ties,6,5,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b2,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b2,ties,9,8,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b20,harness_preferences,5,4,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b20,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b20,preference_margin,3,2,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b3,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b3,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b3,preference_margin,0,-1,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b4,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b4,ties,10,9,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b5,harness_preferences,4,3,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b5,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b5,preference_margin,3,2,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b6,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b6,ties,8,7,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b7,harness_preferences,7,6,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b7,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b7,preference_margin,7,6,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b8,harness_preferences,2,1,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b8,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b8,preference_margin,1,0,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b9,harness_preferences,8,7,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b9,judgments,14,13,changed
+note_margin,physician_by_note | Physician 04 | Breast cancer | b9,preference_margin,8,7,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p1,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p1,ties,8,7,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p10,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p10,ties,9,8,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p11,baseline_preferences,2,1,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p11,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p11,preference_margin,2,3,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p12,baseline_preferences,2,1,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p12,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p12,preference_margin,6,7,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p13,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p13,ties,6,5,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p14,baseline_preferences,1,0,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p14,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p14,preference_margin,3,4,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p15,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p15,ties,9,8,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p16,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p16,ties,7,6,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p17,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p17,ties,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p18,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p18,ties,5,4,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p19,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p19,ties,10,9,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p2,baseline_preferences,3,2,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p2,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p2,preference_margin,2,3,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p20,baseline_preferences,1,0,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p20,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p20,preference_margin,3,4,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p3,baseline_preferences,3,2,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p3,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p3,preference_margin,2,3,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p4,baseline_preferences,3,2,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p4,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p4,preference_margin,-3,-2,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p5,baseline_preferences,3,2,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p5,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p5,preference_margin,-2,-1,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p6,baseline_preferences,3,2,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p6,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p6,preference_margin,-1,0,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p7,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p7,ties,10,9,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p8,harness_preferences,7,6,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p8,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p8,preference_margin,5,4,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p9,baseline_preferences,2,1,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p9,judgments,13,12,changed
+note_margin,physician_by_note | Physician 04 | PDAC | p9,preference_margin,3,4,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b1,baseline_preferences,1,0,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b1,harness_preferences,20,17,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b1,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b1,preference_margin,19,17,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b10,harness_preferences,12,8,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b10,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b10,preference_margin,4,0,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b11,harness_preferences,12,10,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b11,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b11,preference_margin,11,9,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b11,ties,43,41,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b12,harness_preferences,11,10,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b12,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b12,preference_margin,7,6,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b12,ties,41,38,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b13,harness_preferences,13,9,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b13,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b13,preference_margin,6,2,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b14,harness_preferences,23,22,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b14,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b14,preference_margin,19,18,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b14,ties,29,26,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b15,harness_preferences,27,23,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b15,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b15,preference_margin,24,20,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b16,baseline_preferences,6,4,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b16,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b16,preference_margin,5,7,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b16,ties,39,37,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b17,harness_preferences,16,12,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b17,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b17,preference_margin,11,7,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b18,harness_preferences,16,15,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b18,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b18,preference_margin,12,11,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b18,ties,36,33,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b19,harness_preferences,27,26,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b19,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b19,preference_margin,26,25,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b19,ties,28,25,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b2,harness_preferences,21,19,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b2,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b2,preference_margin,16,14,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b2,ties,30,28,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b20,baseline_preferences,8,7,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b20,harness_preferences,18,16,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b20,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b20,preference_margin,10,9,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b20,ties,30,29,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b3,harness_preferences,16,13,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b3,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b3,preference_margin,8,5,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b3,ties,32,31,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b4,harness_preferences,19,17,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b4,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b4,preference_margin,19,17,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b4,ties,37,35,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b5,baseline_preferences,2,1,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b5,harness_preferences,15,12,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b5,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b5,preference_margin,13,11,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b6,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b6,ties,31,27,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b7,harness_preferences,30,26,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b7,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b7,preference_margin,28,24,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b8,harness_preferences,14,10,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b8,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b8,preference_margin,11,7,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b9,harness_preferences,23,19,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b9,judgments,56,52,changed
+note_margin,pooled_by_note | All physicians | Breast cancer | b9,preference_margin,21,17,changed
+note_margin,pooled_by_note | All physicians | PDAC | p1,baseline_preferences,4,3,changed
+note_margin,pooled_by_note | All physicians | PDAC | p1,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p1,preference_margin,11,12,changed
+note_margin,pooled_by_note | All physicians | PDAC | p1,ties,33,30,changed
+note_margin,pooled_by_note | All physicians | PDAC | p10,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p10,ties,37,33,changed
+note_margin,pooled_by_note | All physicians | PDAC | p11,baseline_preferences,6,5,changed
+note_margin,pooled_by_note | All physicians | PDAC | p11,harness_preferences,19,17,changed
+note_margin,pooled_by_note | All physicians | PDAC | p11,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p11,preference_margin,13,12,changed
+note_margin,pooled_by_note | All physicians | PDAC | p11,ties,27,26,changed
+note_margin,pooled_by_note | All physicians | PDAC | p12,baseline_preferences,3,2,changed
+note_margin,pooled_by_note | All physicians | PDAC | p12,harness_preferences,25,23,changed
+note_margin,pooled_by_note | All physicians | PDAC | p12,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p12,preference_margin,22,21,changed
+note_margin,pooled_by_note | All physicians | PDAC | p12,ties,24,23,changed
+note_margin,pooled_by_note | All physicians | PDAC | p13,baseline_preferences,8,7,changed
+note_margin,pooled_by_note | All physicians | PDAC | p13,harness_preferences,18,17,changed
+note_margin,pooled_by_note | All physicians | PDAC | p13,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p13,ties,26,24,changed
+note_margin,pooled_by_note | All physicians | PDAC | p14,baseline_preferences,1,0,changed
+note_margin,pooled_by_note | All physicians | PDAC | p14,harness_preferences,17,15,changed
+note_margin,pooled_by_note | All physicians | PDAC | p14,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p14,preference_margin,16,15,changed
+note_margin,pooled_by_note | All physicians | PDAC | p14,ties,34,33,changed
+note_margin,pooled_by_note | All physicians | PDAC | p15,baseline_preferences,4,3,changed
+note_margin,pooled_by_note | All physicians | PDAC | p15,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p15,preference_margin,7,8,changed
+note_margin,pooled_by_note | All physicians | PDAC | p15,ties,37,34,changed
+note_margin,pooled_by_note | All physicians | PDAC | p16,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p16,ties,32,28,changed
+note_margin,pooled_by_note | All physicians | PDAC | p17,baseline_preferences,5,4,changed
+note_margin,pooled_by_note | All physicians | PDAC | p17,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p17,preference_margin,1,2,changed
+note_margin,pooled_by_note | All physicians | PDAC | p17,ties,41,38,changed
+note_margin,pooled_by_note | All physicians | PDAC | p18,baseline_preferences,3,2,changed
+note_margin,pooled_by_note | All physicians | PDAC | p18,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p18,preference_margin,23,24,changed
+note_margin,pooled_by_note | All physicians | PDAC | p18,ties,23,20,changed
+note_margin,pooled_by_note | All physicians | PDAC | p19,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p19,ties,33,29,changed
+note_margin,pooled_by_note | All physicians | PDAC | p2,baseline_preferences,7,5,changed
+note_margin,pooled_by_note | All physicians | PDAC | p2,harness_preferences,20,18,changed
+note_margin,pooled_by_note | All physicians | PDAC | p2,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p20,baseline_preferences,1,0,changed
+note_margin,pooled_by_note | All physicians | PDAC | p20,harness_preferences,20,18,changed
+note_margin,pooled_by_note | All physicians | PDAC | p20,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p20,preference_margin,19,18,changed
+note_margin,pooled_by_note | All physicians | PDAC | p20,ties,31,30,changed
+note_margin,pooled_by_note | All physicians | PDAC | p3,baseline_preferences,11,9,changed
+note_margin,pooled_by_note | All physicians | PDAC | p3,harness_preferences,19,17,changed
+note_margin,pooled_by_note | All physicians | PDAC | p3,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p4,baseline_preferences,10,8,changed
+note_margin,pooled_by_note | All physicians | PDAC | p4,harness_preferences,9,7,changed
+note_margin,pooled_by_note | All physicians | PDAC | p4,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p5,baseline_preferences,6,4,changed
+note_margin,pooled_by_note | All physicians | PDAC | p5,harness_preferences,16,14,changed
+note_margin,pooled_by_note | All physicians | PDAC | p5,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p6,baseline_preferences,6,4,changed
+note_margin,pooled_by_note | All physicians | PDAC | p6,harness_preferences,11,10,changed
+note_margin,pooled_by_note | All physicians | PDAC | p6,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p6,preference_margin,5,6,changed
+note_margin,pooled_by_note | All physicians | PDAC | p6,ties,35,34,changed
+note_margin,pooled_by_note | All physicians | PDAC | p7,harness_preferences,12,11,changed
+note_margin,pooled_by_note | All physicians | PDAC | p7,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p7,preference_margin,11,10,changed
+note_margin,pooled_by_note | All physicians | PDAC | p7,ties,39,36,changed
+note_margin,pooled_by_note | All physicians | PDAC | p8,harness_preferences,30,26,changed
+note_margin,pooled_by_note | All physicians | PDAC | p8,judgments,52,48,changed
+note_margin,pooled_by_note | All physicians | PDAC | p8,preference_margin,28,24,changed
+note_margin,pooled_by_note | All physicians | PDAC | p9,baseline_preferences,3,1,changed
+note_margin,pooled_by_note | All physicians | PDAC | p9,harness_preferences,18,16,changed
+note_margin,pooled_by_note | All physicians | PDAC | p9,judgments,52,48,changed
+note_sign,"All physicians pooled, Breast cancer",p_value,1.90734863281e-06,3.81469726562e-06,changed
+note_sign,"All physicians pooled, Breast cancer",positive,20,19,changed
+note_sign,"All physicians pooled, Breast cancer",tied,0,1,changed
+note_sign,"All physicians pooled, both cancers",p_value,7.45785655454e-11,1.45519152284e-10,changed
+note_sign,"All physicians pooled, both cancers",positive,39,38,changed
+note_sign,"All physicians pooled, both cancers",tied,0,1,changed
+note_sign,"Physician 01, Breast cancer",negative,1,2,changed
+note_sign,"Physician 01, Breast cancer",p_value,7.62939453125e-05,0.000402450561523,changed
+note_sign,"Physician 01, Breast cancer",tied,1,0,changed
+note_sign,"Physician 01, PDAC",p_value,4.00543212891e-05,7.62939453125e-05,changed
+note_sign,"Physician 01, PDAC",positive,19,18,changed
+note_sign,"Physician 01, PDAC",tied,0,1,changed
+note_sign,"Physician 02, Breast cancer",p_value,1.90734863281e-06,3.81469726562e-06,changed
+note_sign,"Physician 02, Breast cancer",positive,20,19,changed
+note_sign,"Physician 02, Breast cancer",tied,0,1,changed
+note_sign,"Physician 03, Breast cancer",p_value,1.90734863281e-06,3.81469726562e-06,changed
+note_sign,"Physician 03, Breast cancer",positive,20,19,changed
+note_sign,"Physician 03, Breast cancer",tied,0,1,changed
+note_sign,"Physician 03, PDAC",negative,1,0,changed
+note_sign,"Physician 03, PDAC",p_value,0.000144958496094,7.62939453125e-06,changed
+note_sign,"Physician 03, PDAC",positive,17,18,changed
+note_sign,"Physician 04, Breast cancer",p_value,0.00131225585938,0.00738525390625,changed
+note_sign,"Physician 04, Breast cancer",positive,16,13,changed
+note_sign,"Physician 04, Breast cancer",tied,2,5,changed
+note_sign,"Physician 04, PDAC",negative,4,3,changed
+note_sign,"Physician 04, PDAC",p_value,0.0490417480469,0.0212707519531,changed
+note_sign,"Physician 04, PDAC",tied,3,4,changed
+physician,Physician 01,baseline_preferences,36,33,changed
+physician,Physician 01,crude_directional_ci_high,0.866005591061,0.86437738026,changed
+physician,Physician 01,crude_directional_ci_low,0.751135452817,0.741230008303,changed
+physician,Physician 01,crude_directional_probability,0.815384615385,0.810344827586,changed
+physician,Physician 01,directional_judgments,195,174,changed
+physician,Physician 01,harness_preferences,159,141,changed
+physician,Physician 01,net_margin_ci_high,0.272975098674,0.263180458867,changed
+physician,Physician 01,net_margin_ci_low,0.182580456882,0.168819541133,changed
+physician,Physician 01,net_preference_margin,0.227777777778,0.216,changed
+physician,Physician 01,ties,345,326,changed
+physician,Physician 01,total_judgments,540,500,changed
+physician,Physician 02,crude_directional_ci_high,0.936835879855,0.926838195028,changed
+physician,Physician 02,crude_directional_ci_low,0.863973522455,0.840695983361,changed
+physician,Physician 02,crude_directional_probability,0.906593406593,0.891025641026,changed
+physician,Physician 02,directional_judgments,182,156,changed
+physician,Physician 02,harness_preferences,165,139,changed
+physician,Physician 02,net_margin_ci_high,0.314620631441,0.286661957567,changed
+physician,Physician 02,net_margin_ci_low,0.233527516707,0.201338042433,changed
+physician,Physician 02,net_preference_margin,0.274074074074,0.244,changed
+physician,Physician 02,ties,358,344,changed
+physician,Physician 02,total_judgments,540,500,changed
+physician,Physician 03,baseline_preferences,54,43,changed
+physician,Physician 03,crude_directional_ci_high,0.846059985028,0.865544087892,changed
+physician,Physician 03,crude_directional_ci_low,0.754611323019,0.775892784514,changed
+physician,Physician 03,crude_directional_probability,0.804347826087,0.825203252033,changed
+physician,Physician 03,directional_judgments,276,246,changed
+physician,Physician 03,harness_preferences,222,203,changed
+physician,Physician 03,net_margin_ci_high,0.364765266434,0.372060421536,changed
+physician,Physician 03,net_margin_ci_low,0.257456955788,0.267939578464,changed
+physician,Physician 03,net_preference_margin,0.311111111111,0.32,changed
+physician,Physician 03,ties,264,254,changed
+physician,Physician 03,total_judgments,540,500,changed
+physician,Physician 04,baseline_preferences,64,52,changed
+physician,Physician 04,crude_directional_ci_high,0.764239711575,0.792975643916,changed
+physician,Physician 04,crude_directional_ci_low,0.638080753977,0.660654134887,changed
+physician,Physician 04,crude_directional_probability,0.705069124424,0.731958762887,changed
+physician,Physician 04,directional_judgments,217,194,changed
+physician,Physician 04,harness_preferences,153,142,changed
+physician,Physician 04,net_margin_ci_high,0.223540372323,0.241369599079,changed
+physician,Physician 04,net_margin_ci_low,0.106089257306,0.118630400921,changed
+physician,Physician 04,net_preference_margin,0.164814814815,0.18,changed
+physician,Physician 04,ties,323,306,changed
+physician,Physician 04,total_judgments,540,500,changed
+physician_by_cancer,Physician 01 | Breast cancer,baseline_preferences,22,21,changed
+physician_by_cancer,Physician 01 | Breast cancer,crude_directional_ci_high,0.861078322945,0.854404086163,changed
+physician_by_cancer,Physician 01 | Breast cancer,crude_directional_ci_low,0.701672212917,0.684895549629,changed
+physician_by_cancer,Physician 01 | Breast cancer,crude_directional_probability,0.792452830189,0.78125,changed
+physician_by_cancer,Physician 01 | Breast cancer,directional_judgments,106,96,changed
+physician_by_cancer,Physician 01 | Breast cancer,harness_preferences,84,75,changed
+physician_by_cancer,Physician 01 | Breast cancer,net_margin_ci_high,0.287018524116,0.278488359047,changed
+physician_by_cancer,Physician 01 | Breast cancer,net_margin_ci_low,0.155838618741,0.136896256338,changed
+physician_by_cancer,Physician 01 | Breast cancer,net_preference_margin,0.221428571429,0.207692307692,changed
+physician_by_cancer,Physician 01 | Breast cancer,ties,174,164,changed
+physician_by_cancer,Physician 01 | Breast cancer,total_judgments,280,260,changed
+physician_by_cancer,Physician 01 | PDAC,baseline_preferences,14,12,changed
+physician_by_cancer,Physician 01 | PDAC,crude_directional_ci_high,0.907419598602,0.914364403961,changed
+physician_by_cancer,Physician 01 | PDAC,crude_directional_ci_low,0.745420262643,0.739113883933,changed
+physician_by_cancer,Physician 01 | PDAC,crude_directional_probability,0.842696629213,0.846153846154,changed
+physician_by_cancer,Physician 01 | PDAC,directional_judgments,89,78,changed
+physician_by_cancer,Physician 01 | PDAC,harness_preferences,75,66,changed
+physician_by_cancer,Physician 01 | PDAC,net_margin_ci_high,0.296296189706,0.286221646743,changed
+physician_by_cancer,Physician 01 | PDAC,net_margin_ci_low,0.172934579525,0.163778353257,changed
+physician_by_cancer,Physician 01 | PDAC,net_preference_margin,0.234615384615,0.225,changed
+physician_by_cancer,Physician 01 | PDAC,ties,171,162,changed
+physician_by_cancer,Physician 01 | PDAC,total_judgments,260,240,changed
+physician_by_cancer,Physician 02 | Breast cancer,crude_directional_ci_high,0.944673551025,0.93538501853,changed
+physician_by_cancer,Physician 02 | Breast cancer,crude_directional_ci_low,0.850994732137,0.820152277799,changed
+physician_by_cancer,Physician 02 | Breast cancer,crude_directional_probability,0.908045977011,0.890410958904,changed
+physician_by_cancer,Physician 02 | Breast cancer,directional_judgments,87,73,changed
+physician_by_cancer,Physician 02 | Breast cancer,harness_preferences,79,65,changed
+physician_by_cancer,Physician 02 | Breast cancer,net_margin_ci_high,0.292513619914,0.267233967346,changed
+physician_by_cancer,Physician 02 | Breast cancer,net_margin_ci_low,0.214629237229,0.171227571116,changed
+physician_by_cancer,Physician 02 | Breast cancer,net_preference_margin,0.253571428571,0.219230769231,changed
+physician_by_cancer,Physician 02 | Breast cancer,ties,193,187,changed
+physician_by_cancer,Physician 02 | Breast cancer,total_judgments,280,260,changed
+physician_by_cancer,Physician 02 | PDAC,crude_directional_ci_high,0.947561287711,0.940192662983,changed
+physician_by_cancer,Physician 02 | PDAC,crude_directional_ci_low,0.83479498115,0.811337522488,changed
+physician_by_cancer,Physician 02 | PDAC,crude_directional_probability,0.905263157895,0.89156626506,changed
+physician_by_cancer,Physician 02 | PDAC,directional_judgments,95,83,changed
+physician_by_cancer,Physician 02 | PDAC,harness_preferences,86,74,changed
+physician_by_cancer,Physician 02 | PDAC,net_margin_ci_high,0.367886842223,0.340965597765,changed
+physician_by_cancer,Physician 02 | PDAC,net_margin_ci_low,0.224420850085,0.200701068901,changed
+physician_by_cancer,Physician 02 | PDAC,net_preference_margin,0.296153846154,0.270833333333,changed
+physician_by_cancer,Physician 02 | PDAC,ties,165,157,changed
+physician_by_cancer,Physician 02 | PDAC,total_judgments,260,240,changed
+physician_by_cancer,Physician 03 | Breast cancer,baseline_preferences,24,22,changed
+physician_by_cancer,Physician 03 | Breast cancer,crude_directional_ci_high,0.877798481926,0.873553645653,changed
+physician_by_cancer,Physician 03 | Breast cancer,crude_directional_ci_low,0.77388748181,0.760354070976,changed
+physician_by_cancer,Physician 03 | Breast cancer,crude_directional_probability,0.832167832168,0.824,changed
+physician_by_cancer,Physician 03 | Breast cancer,directional_judgments,143,125,changed
+physician_by_cancer,Physician 03 | Breast cancer,harness_preferences,119,103,changed
+physician_by_cancer,Physician 03 | Breast cancer,net_margin_ci_high,0.40989426032,0.38019516361,changed
+physician_by_cancer,Physician 03 | Breast cancer,net_margin_ci_low,0.268677168252,0.242881759467,changed
+physician_by_cancer,Physician 03 | Breast cancer,net_preference_margin,0.339285714286,0.311538461538,changed
+physician_by_cancer,Physician 03 | Breast cancer,ties,137,135,changed
+physician_by_cancer,Physician 03 | Breast cancer,total_judgments,280,260,changed
+physician_by_cancer,Physician 03 | PDAC,baseline_preferences,30,21,changed
+physician_by_cancer,Physician 03 | PDAC,crude_directional_ci_high,0.839640429032,0.885677445981,changed
+physician_by_cancer,Physician 03 | PDAC,crude_directional_ci_low,0.692430775138,0.745350510498,changed
+physician_by_cancer,Physician 03 | PDAC,crude_directional_probability,0.774436090226,0.826446280992,changed
+physician_by_cancer,Physician 03 | PDAC,directional_judgments,133,121,changed
+physician_by_cancer,Physician 03 | PDAC,harness_preferences,103,100,changed
+physician_by_cancer,Physician 03 | PDAC,net_margin_ci_high,0.360029239622,0.407900527158,changed
+physician_by_cancer,Physician 03 | PDAC,net_margin_ci_low,0.201509221916,0.250432806175,changed
+physician_by_cancer,Physician 03 | PDAC,net_preference_margin,0.280769230769,0.329166666667,changed
+physician_by_cancer,Physician 03 | PDAC,ties,127,119,changed
+physician_by_cancer,Physician 03 | PDAC,total_judgments,260,240,changed
+physician_by_cancer,Physician 04 | Breast cancer,baseline_preferences,26,24,changed
+physician_by_cancer,Physician 04 | Breast cancer,crude_directional_ci_high,0.837620927956,0.836285481563,changed
+physician_by_cancer,Physician 04 | Breast cancer,crude_directional_ci_low,0.652959391921,0.631441586808,changed
+physician_by_cancer,Physician 04 | Breast cancer,crude_directional_probability,0.757009345794,0.747368421053,changed
+physician_by_cancer,Physician 04 | Breast cancer,directional_judgments,107,95,changed
+physician_by_cancer,Physician 04 | Breast cancer,harness_preferences,81,71,changed
+physician_by_cancer,Physician 04 | Breast cancer,net_margin_ci_high,0.278583923937,0.267558215724,changed
+physician_by_cancer,Physician 04 | Breast cancer,net_margin_ci_low,0.11427321892,0.0939802458143,changed
+physician_by_cancer,Physician 04 | Breast cancer,net_preference_margin,0.196428571429,0.180769230769,changed
+physician_by_cancer,Physician 04 | Breast cancer,ties,173,165,changed
+physician_by_cancer,Physician 04 | Breast cancer,total_judgments,280,260,changed
+physician_by_cancer,Physician 04 | PDAC,baseline_preferences,38,28,changed
+physician_by_cancer,Physician 04 | PDAC,crude_directional_ci_high,0.730716907488,0.793249974886,changed
+physician_by_cancer,Physician 04 | PDAC,crude_directional_ci_low,0.56952097587,0.626287510457,changed
+physician_by_cancer,Physician 04 | PDAC,crude_directional_probability,0.654545454545,0.717171717172,changed
+physician_by_cancer,Physician 04 | PDAC,directional_judgments,110,99,changed
+physician_by_cancer,Physician 04 | PDAC,harness_preferences,72,71,changed
+physician_by_cancer,Physician 04 | PDAC,net_margin_ci_high,0.212029415835,0.265804902214,changed
+physician_by_cancer,Physician 04 | PDAC,net_margin_ci_low,0.049509045703,0.0925284311189,changed
+physician_by_cancer,Physician 04 | PDAC,net_preference_margin,0.130769230769,0.179166666667,changed
+physician_by_cancer,Physician 04 | PDAC,ties,150,141,changed
+physician_by_cancer,Physician 04 | PDAC,total_judgments,260,240,changed

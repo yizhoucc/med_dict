@@ -1,0 +1,95 @@
+{
+  "ablation": {
+    "affected": false,
+    "reason": "The staged technical ablation uses separate generated-output judgments and does not read physician field ratings.",
+    "source": "results/staged_ablation_annotated_20261001_093433/JUDGE_CODEX_DECODED_ANALYSIS.md",
+    "source_sha256": "f818ab7b3fb9de012f9dd0ddeb60d7957811f8d4081169e7749ba59a29c6c18c"
+  },
+  "analysis_version": "20261223_exclude_metastasis_v1",
+  "exclude_field": "metastasis",
+  "exclude_field_label": "Regional or overall metastasis",
+  "generated_files": [
+    "ANALYSIS.md",
+    "WORD_REPLACEMENT_INVENTORY.md",
+    "adjusted_gee_results.csv",
+    "core_field_adjusted_gee.csv",
+    "descriptive_summary.csv",
+    "field_summary.csv",
+    "filtered_ratings.csv",
+    "impact_inventory.csv",
+    "interrater_agreement.csv",
+    "leave_one_physician_out_gee.csv",
+    "note_level_margin_impact.csv",
+    "note_level_margins.csv",
+    "note_level_sign_tests.csv",
+    "physician_by_cancer_summary.csv",
+    "physician_summary.csv",
+    "raw_file_provenance.csv",
+    "word_replacement_inventory.csv"
+  ],
+  "raw_files": [
+    {
+      "evaluator": "Physician 01",
+      "file": "simo_breast_pdac_blind_scores_20260921.csv",
+      "matches_manifest": true,
+      "sha256": "9c5bf126accdb45f8ef55da3ebaa873cc75a8998efac965f1af39abe0f9ee684"
+    },
+    {
+      "evaluator": "Physician 02",
+      "file": "kevin_breast_pdac_blind_scores_20261005.csv",
+      "matches_manifest": true,
+      "sha256": "58d2fa1144e35a831af399a1db9cbe3bd00bd869ff0376591be8385a3c3f84d8"
+    },
+    {
+      "evaluator": "Physician 03",
+      "file": "bolun_breast_blind_scores_20260921.xlsx",
+      "matches_manifest": true,
+      "sha256": "e68344183a63ec43044c2f9546c08d67425b95bf3b4f3a941eaa40c17925bc0e"
+    },
+    {
+      "evaluator": "Physician 03",
+      "file": "bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx",
+      "matches_manifest": true,
+      "sha256": "6173f85fdbb4737102b735474d02b7d74294eeb463ac668f45b9ff0ef7ee635d"
+    },
+    {
+      "evaluator": "Physician 04",
+      "file": "zhengrui_breast_pdac_blind_scores_20261005.csv",
+      "matches_manifest": true,
+      "sha256": "33bad2e5594cb932aeff8c253dd137269cd8d232c5dbf7e75e0b551d8191db74"
+    }
+  ],
+  "retained_field": "distant_met",
+  "retained_field_label": "Distant metastasis",
+  "script": "results/extraction_comparison/clinician_ratings/analyze_filtered_clinician_ratings.py",
+  "validation": {
+    "excluded_breast_judgments": 80,
+    "excluded_field": "metastasis",
+    "excluded_field_label": "Regional or overall metastasis",
+    "excluded_judgments": 160,
+    "excluded_pdac_judgments": 80,
+    "filtered_judgments": 2000,
+    "original_judgments": 2160,
+    "retained_distant_metastasis_judgments": 160
+  },
+  "word_baseline": {
+    "paragraph_count": 165,
+    "path": "/Users/yizhoucc/Downloads/20261223_JAMA_manuscript(1).docx",
+    "sha256": "0d9e682a9115e564055106a439349a9eb542c37a5051f68ce0f923cf563e4456",
+    "table_count": 10,
+    "verified_core_field_table_row": "T5R4",
+    "verified_example_table_row": "T6R4",
+    "verified_paragraph_locators": [
+      14,
+      21,
+      63,
+      65,
+      74,
+      78,
+      79,
+      83,
+      85,
+      88
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+level,evaluator,cancer,sample,judgments,harness_preferences,baseline_preferences,ties,preference_margin
+physician_by_note,Physician 01,Breast cancer,b1,13,3,0,10,3
+physician_by_note,Physician 01,Breast cancer,b10,13,2,3,8,-1
+physician_by_note,Physician 01,Breast cancer,b11,13,2,0,11,2
+physician_by_note,Physician 01,Breast cancer,b12,13,2,1,10,1
+physician_by_note,Physician 01,Breast cancer,b13,13,1,3,9,-2
+physician_by_note,Physician 01,Breast cancer,b14,13,6,1,6,5
+physician_by_note,Physician 01,Breast cancer,b15,13,6,0,7,6
+physician_by_note,Physician 01,Breast cancer,b16,13,3,1,9,2
+physician_by_note,Physician 01,Breast cancer,b17,13,3,2,8,1
+physician_by_note,Physician 01,Breast cancer,b18,13,4,1,8,3
+physician_by_note,Physician 01,Breast cancer,b19,13,6,0,7,6
+physician_by_note,Physician 01,Breast cancer,b2,13,5,2,6,3
+physician_by_note,Physician 01,Breast cancer,b20,13,4,2,7,2
+physician_by_note,Physician 01,Breast cancer,b3,13,4,0,9,4
+physician_by_note,Physician 01,Breast cancer,b4,13,4,0,9,4
+physician_by_note,Physician 01,Breast cancer,b5,13,3,0,10,3
+physician_by_note,Physician 01,Breast cancer,b6,13,4,2,7,2
+physician_by_note,Physician 01,Breast cancer,b7,13,7,1,5,6
+physician_by_note,Physician 01,Breast cancer,b8,13,2,1,10,1
+physician_by_note,Physician 01,Breast cancer,b9,13,4,1,8,3
+physician_by_note,Physician 01,PDAC,p1,12,3,1,8,2
+physician_by_note,Physician 01,PDAC,p10,12,2,1,9,1
+physician_by_note,Physician 01,PDAC,p11,12,4,0,8,4
+physician_by_note,Physician 01,PDAC,p12,12,4,0,8,4
+physician_by_note,Physician 01,PDAC,p13,12,3,1,8,2
+physician_by_note,Physician 01,PDAC,p14,12,3,0,9,3
+physician_by_note,Physician 01,PDAC,p15,12,3,0,9,3
+physician_by_note,Physician 01,PDAC,p16,12,3,0,9,3
+physician_by_note,Physician 01,PDAC,p17,12,2,1,9,1
+physician_by_note,Physician 01,PDAC,p18,12,5,1,6,4
+physician_by_note,Physician 01,PDAC,p19,12,5,0,7,5
+physician_by_note,Physician 01,PDAC,p2,12,4,1,7,3
+physician_by_note,Physician 01,PDAC,p20,12,4,0,8,4
+physician_by_note,Physician 01,PDAC,p3,12,3,3,6,0
+physician_by_note,Physician 01,PDAC,p4,12,0,2,10,-2
+physician_by_note,Physician 01,PDAC,p5,12,4,1,7,3
+physician_by_note,Physician 01,PDAC,p6,12,2,0,10,2
+physician_by_note,Physician 01,PDAC,p7,12,3,0,9,3
+physician_by_note,Physician 01,PDAC,p8,12,5,0,7,5
+physician_by_note,Physician 01,PDAC,p9,12,4,0,8,4
+physician_by_note,Physician 02,Breast cancer,b1,13,3,0,10,3
+physician_by_note,Physician 02,Breast cancer,b10,13,2,1,10,1
+physician_by_note,Physician 02,Breast cancer,b11,13,2,0,11,2
+physician_by_note,Physician 02,Breast cancer,b12,13,2,0,11,2
+physician_by_note,Physician 02,Breast cancer,b13,13,2,1,10,1
+physician_by_note,Physician 02,Breast cancer,b14,13,5,0,8,5
+physician_by_note,Physician 02,Breast cancer,b15,13,5,1,7,4
+physician_by_note,Physician 02,Breast cancer,b16,13,3,0,10,3
+physician_by_note,Physician 02,Breast cancer,b17,13,2,0,11,2
+physician_by_note,Physician 02,Breast cancer,b18,13,5,0,8,5
+physician_by_note,Physician 02,Breast cancer,b19,13,5,0,8,5
+physician_by_note,Physician 02,Breast cancer,b2,13,3,1,9,2
+physician_by_note,Physician 02,Breast cancer,b20,13,2,1,10,1
+physician_by_note,Physician 02,Breast cancer,b3,13,1,1,11,0
+physician_by_note,Physician 02,Breast cancer,b4,13,4,0,9,4
+physician_by_note,Physician 02,Breast cancer,b5,13,3,0,10,3
+physician_by_note,Physician 02,Breast cancer,b6,13,5,1,7,4
+physician_by_note,Physician 02,Breast cancer,b7,13,5,1,7,4
+physician_by_note,Physician 02,Breast cancer,b8,13,3,0,10,3
+physician_by_note,Physician 02,Breast cancer,b9,13,3,0,10,3
+physician_by_note,Physician 02,PDAC,p1,12,1,1,10,0
+physician_by_note,Physician 02,PDAC,p10,12,2,0,10,2
+physician_by_note,Physician 02,PDAC,p11,12,3,2,7,1
+physician_by_note,Physician 02,PDAC,p12,12,5,0,7,5
+physician_by_note,Physician 02,PDAC,p13,12,6,1,5,5
+physician_by_note,Physician 02,PDAC,p14,12,3,0,9,3
+physician_by_note,Physician 02,PDAC,p15,12,2,0,10,2
+physician_by_note,Physician 02,PDAC,p16,12,3,1,8,2
+physician_by_note,Physician 02,PDAC,p17,12,1,1,10,0
+physician_by_note,Physician 02,PDAC,p18,12,6,0,6,6
+physician_by_note,Physician 02,PDAC,p19,12,5,0,7,5
+physician_by_note,Physician 02,PDAC,p2,12,4,1,7,3
+physician_by_note,Physician 02,PDAC,p20,12,4,0,8,4
+physician_by_note,Physician 02,PDAC,p3,12,4,1,7,3
+physician_by_note,Physician 02,PDAC,p4,12,4,1,7,3
+physician_by_note,Physician 02,PDAC,p5,12,4,0,8,4
+physician_by_note,Physician 02,PDAC,p6,12,4,0,8,4
+physician_by_note,Physician 02,PDAC,p7,12,3,0,9,3
+physician_by_note,Physician 02,PDAC,p8,12,8,0,4,8
+physician_by_note,Physician 02,PDAC,p9,12,2,0,10,2
+physician_by_note,Physician 03,Breast cancer,b1,13,6,0,7,6
+physician_by_note,Physician 03,Breast cancer,b10,13,2,2,9,0
+physician_by_note,Physician 03,Breast cancer,b11,13,3,1,9,2
+physician_by_note,Physician 03,Breast cancer,b12,13,4,1,8,3
+physician_by_note,Physician 03,Breast cancer,b13,13,4,3,6,1
+physician_by_note,Physician 03,Breast cancer,b14,13,8,1,4,7
+physician_by_note,Physician 03,Breast cancer,b15,13,7,1,5,6
+physician_by_note,Physician 03,Breast cancer,b16,13,3,1,9,2
+physician_by_note,Physician 03,Breast cancer,b17,13,5,1,7,4
+physician_by_note,Physician 03,Breast cancer,b18,13,5,1,7,4
+physician_by_note,Physician 03,Breast cancer,b19,13,7,1,5,6
+physician_by_note,Physician 03,Breast cancer,b2,13,7,1,5,6
+physician_by_note,Physician 03,Breast cancer,b20,13,6,2,5,4
+physician_by_note,Physician 03,Breast cancer,b3,13,5,3,5,2
+physician_by_note,Physician 03,Breast cancer,b4,13,5,0,8,5
+physician_by_note,Physician 03,Breast cancer,b5,13,3,0,10,3
+physician_by_note,Physician 03,Breast cancer,b6,13,6,1,6,5
+physician_by_note,Physician 03,Breast cancer,b7,13,8,0,5,8
+physician_by_note,Physician 03,Breast cancer,b8,13,4,1,8,3
+physician_by_note,Physician 03,Breast cancer,b9,13,5,1,7,4
+physician_by_note,Physician 03,PDAC,p1,12,7,0,5,7
+physician_by_note,Physician 03,PDAC,p10,12,4,2,6,2
+physician_by_note,Physician 03,PDAC,p11,12,6,2,4,4
+physician_by_note,Physician 03,PDAC,p12,12,6,1,5,5
+physician_by_note,Physician 03,PDAC,p13,12,5,1,6,4
+physician_by_note,Physician 03,PDAC,p14,12,5,0,7,5
+physician_by_note,Physician 03,PDAC,p15,12,4,1,7,3
+physician_by_note,Physician 03,PDAC,p16,12,6,1,5,5
+physician_by_note,Physician 03,PDAC,p17,12,3,2,7,1
+physician_by_note,Physician 03,PDAC,p18,12,8,0,4,8
+physician_by_note,Physician 03,PDAC,p19,12,5,1,6,4
+physician_by_note,Physician 03,PDAC,p2,12,5,1,6,4
+physician_by_note,Physician 03,PDAC,p20,12,6,0,6,6
+physician_by_note,Physician 03,PDAC,p3,12,5,3,4,2
+physician_by_note,Physician 03,PDAC,p4,12,3,3,6,0
+physician_by_note,Physician 03,PDAC,p5,12,5,1,6,4
+physician_by_note,Physician 03,PDAC,p6,12,2,2,8,0
+physician_by_note,Physician 03,PDAC,p7,12,3,0,9,3
+physician_by_note,Physician 03,PDAC,p8,12,7,0,5,7
+physician_by_note,Physician 03,PDAC,p9,12,5,0,7,5
+physician_by_note,Physician 04,Breast cancer,b1,13,5,0,8,5
+physician_by_note,Physician 04,Breast cancer,b10,13,2,2,9,0
+physician_by_note,Physician 04,Breast cancer,b11,13,3,0,10,3
+physician_by_note,Physician 04,Breast cancer,b12,13,2,2,9,0
+physician_by_note,Physician 04,Breast cancer,b13,13,2,0,11,2
+physician_by_note,Physician 04,Breast cancer,b14,13,3,2,8,1
+physician_by_note,Physician 04,Breast cancer,b15,13,5,1,7,4
+physician_by_note,Physician 04,Breast cancer,b16,13,2,2,9,0
+physician_by_note,Physician 04,Breast cancer,b17,13,2,2,9,0
+physician_by_note,Physician 04,Breast cancer,b18,13,1,2,10,-1
+physician_by_note,Physician 04,Breast cancer,b19,13,8,0,5,8
+physician_by_note,Physician 04,Breast cancer,b2,13,4,1,8,3
+physician_by_note,Physician 04,Breast cancer,b20,13,4,2,7,2
+physician_by_note,Physician 04,Breast cancer,b3,13,3,4,6,-1
+physician_by_note,Physician 04,Breast cancer,b4,13,4,0,9,4
+physician_by_note,Physician 04,Breast cancer,b5,13,3,1,9,2
+physician_by_note,Physician 04,Breast cancer,b6,13,4,2,7,2
+physician_by_note,Physician 04,Breast cancer,b7,13,6,0,7,6
+physician_by_note,Physician 04,Breast cancer,b8,13,1,1,11,0
+physician_by_note,Physician 04,Breast cancer,b9,13,7,0,6,7
+physician_by_note,Physician 04,PDAC,p1,12,4,1,7,3
+physician_by_note,Physician 04,PDAC,p10,12,2,2,8,0
+physician_by_note,Physician 04,PDAC,p11,12,4,1,7,3
+physician_by_note,Physician 04,PDAC,p12,12,8,1,3,7
+physician_by_note,Physician 04,PDAC,p13,12,3,4,5,-1
+physician_by_note,Physician 04,PDAC,p14,12,4,0,8,4
+physician_by_note,Physician 04,PDAC,p15,12,2,2,8,0
+physician_by_note,Physician 04,PDAC,p16,12,4,2,6,2
+physician_by_note,Physician 04,PDAC,p17,12,0,0,12,0
+physician_by_note,Physician 04,PDAC,p18,12,7,1,4,6
+physician_by_note,Physician 04,PDAC,p19,12,3,0,9,3
+physician_by_note,Physician 04,PDAC,p2,12,5,2,5,3
+physician_by_note,Physician 04,PDAC,p20,12,4,0,8,4
+physician_by_note,Physician 04,PDAC,p3,12,5,2,5,3
+physician_by_note,Physician 04,PDAC,p4,12,0,2,10,-2
+physician_by_note,Physician 04,PDAC,p5,12,1,2,9,-1
+physician_by_note,Physician 04,PDAC,p6,12,2,2,8,0
+physician_by_note,Physician 04,PDAC,p7,12,2,1,9,1
+physician_by_note,Physician 04,PDAC,p8,12,6,2,4,4
+physician_by_note,Physician 04,PDAC,p9,12,5,1,6,4
+pooled_by_note,All physicians,Breast cancer,b1,52,17,0,35,17
+pooled_by_note,All physicians,Breast cancer,b10,52,8,8,36,0
+pooled_by_note,All physicians,Breast cancer,b11,52,10,1,41,9
+pooled_by_note,All physicians,Breast cancer,b12,52,10,4,38,6
+pooled_by_note,All physicians,Breast cancer,b13,52,9,7,36,2
+pooled_by_note,All physicians,Breast cancer,b14,52,22,4,26,18
+pooled_by_note,All physicians,Breast cancer,b15,52,23,3,26,20
+pooled_by_note,All physicians,Breast cancer,b16,52,11,4,37,7
+pooled_by_note,All physicians,Breast cancer,b17,52,12,5,35,7
+pooled_by_note,All physicians,Breast cancer,b18,52,15,4,33,11
+pooled_by_note,All physicians,Breast cancer,b19,52,26,1,25,25
+pooled_by_note,All physicians,Breast cancer,b2,52,19,5,28,14
+pooled_by_note,All physicians,Breast cancer,b20,52,16,7,29,9
+pooled_by_note,All physicians,Breast cancer,b3,52,13,8,31,5
+pooled_by_note,All physicians,Breast cancer,b4,52,17,0,35,17
+pooled_by_note,All physicians,Breast cancer,b5,52,12,1,39,11
+pooled_by_note,All physicians,Breast cancer,b6,52,19,6,27,13
+pooled_by_note,All physicians,Breast cancer,b7,52,26,2,24,24
+pooled_by_note,All physicians,Breast cancer,b8,52,10,3,39,7
+pooled_by_note,All physicians,Breast cancer,b9,52,19,2,31,17
+pooled_by_note,All physicians,PDAC,p1,48,15,3,30,12
+pooled_by_note,All physicians,PDAC,p10,48,10,5,33,5
+pooled_by_note,All physicians,PDAC,p11,48,17,5,26,12
+pooled_by_note,All physicians,PDAC,p12,48,23,2,23,21
+pooled_by_note,All physicians,PDAC,p13,48,17,7,24,10
+pooled_by_note,All physicians,PDAC,p14,48,15,0,33,15
+pooled_by_note,All physicians,PDAC,p15,48,11,3,34,8
+pooled_by_note,All physicians,PDAC,p16,48,16,4,28,12
+pooled_by_note,All physicians,PDAC,p17,48,6,4,38,2
+pooled_by_note,All physicians,PDAC,p18,48,26,2,20,24
+pooled_by_note,All physicians,PDAC,p19,48,18,1,29,17
+pooled_by_note,All physicians,PDAC,p2,48,18,5,25,13
+pooled_by_note,All physicians,PDAC,p20,48,18,0,30,18
+pooled_by_note,All physicians,PDAC,p3,48,17,9,22,8
+pooled_by_note,All physicians,PDAC,p4,48,7,8,33,-1
+pooled_by_note,All physicians,PDAC,p5,48,14,4,30,10
+pooled_by_note,All physicians,PDAC,p6,48,10,4,34,6
+pooled_by_note,All physicians,PDAC,p7,48,11,1,36,10
+pooled_by_note,All physicians,PDAC,p8,48,26,2,20,24
+pooled_by_note,All physicians,PDAC,p9,48,16,1,31,15

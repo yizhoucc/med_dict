@@ -1,0 +1,7 @@
+field,field_label,applicable_judgments,directional_judgments,harness_preferences,baseline_preferences,ties,adjusted_probability,probability_ci_low,probability_ci_high,converged
+current_meds,Active anticancer medications,160,135,132,3,25,0.9772178674860091,0.9136174267068244,0.9942844917967784,True
+stage,Stage,160,76,69,7,84,0.8836045062932103,0.7678493727660347,0.945721726118428,True
+response,Treatment response,160,74,62,12,86,0.8050825798207601,0.688187326991583,0.8854494610994182,True
+distant_met,Distant metastasis,160,28,23,5,132,0.7523073109375081,0.5393262186128552,0.8873827699554228,True
+genetic_results,Completed molecular or genetic results,160,44,34,10,116,0.7773122423405078,0.6092698392344043,0.8865423233004615,True
+type_receptor,Breast cancer type and receptors,80,38,24,14,42,0.5903271917188128,0.3553975281853771,0.7901837074705035,True

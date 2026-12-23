@@ -1,0 +1,2001 @@
+evaluator,cancer,sample,field,score,source_file,cluster,preference_value
+Physician 01,Breast cancer,b1,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b1,1
+Physician 01,Breast cancer,b1,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b1,0
+Physician 01,Breast cancer,b1,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b1,0
+Physician 01,Breast cancer,b1,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,b1,0
+Physician 01,Breast cancer,b1,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b1,0
+Physician 01,Breast cancer,b1,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b1,0
+Physician 01,Breast cancer,b1,medication_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b1,0
+Physician 01,Breast cancer,b1,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b1,0
+Physician 01,Breast cancer,b1,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,b1,0
+Physician 01,Breast cancer,b1,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b1,0
+Physician 01,Breast cancer,b1,stage,A,simo_breast_pdac_blind_scores_20260921.csv,b1,1
+Physician 01,Breast cancer,b1,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b1,0
+Physician 01,Breast cancer,b1,type_receptor,A,simo_breast_pdac_blind_scores_20260921.csv,b1,1
+Physician 01,Breast cancer,b10,current_meds,B,simo_breast_pdac_blind_scores_20260921.csv,b10,-1
+Physician 01,Breast cancer,b10,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b10,0
+Physician 01,Breast cancer,b10,genetic_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b10,1
+Physician 01,Breast cancer,b10,genetic_results,B,simo_breast_pdac_blind_scores_20260921.csv,b10,-1
+Physician 01,Breast cancer,b10,imaging_plan,B,simo_breast_pdac_blind_scores_20260921.csv,b10,-1
+Physician 01,Breast cancer,b10,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b10,0
+Physician 01,Breast cancer,b10,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b10,1
+Physician 01,Breast cancer,b10,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b10,0
+Physician 01,Breast cancer,b10,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,b10,0
+Physician 01,Breast cancer,b10,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b10,0
+Physician 01,Breast cancer,b10,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,b10,0
+Physician 01,Breast cancer,b10,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b10,0
+Physician 01,Breast cancer,b10,type_receptor,TIE,simo_breast_pdac_blind_scores_20260921.csv,b10,0
+Physician 01,Breast cancer,b11,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b11,1
+Physician 01,Breast cancer,b11,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b11,0
+Physician 01,Breast cancer,b11,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b11,0
+Physician 01,Breast cancer,b11,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,b11,0
+Physician 01,Breast cancer,b11,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b11,0
+Physician 01,Breast cancer,b11,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b11,0
+Physician 01,Breast cancer,b11,medication_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b11,0
+Physician 01,Breast cancer,b11,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b11,0
+Physician 01,Breast cancer,b11,recent_changes,A,simo_breast_pdac_blind_scores_20260921.csv,b11,1
+Physician 01,Breast cancer,b11,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b11,0
+Physician 01,Breast cancer,b11,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,b11,0
+Physician 01,Breast cancer,b11,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b11,0
+Physician 01,Breast cancer,b11,type_receptor,TIE,simo_breast_pdac_blind_scores_20260921.csv,b11,0
+Physician 01,Breast cancer,b12,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b12,1
+Physician 01,Breast cancer,b12,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b12,0
+Physician 01,Breast cancer,b12,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b12,0
+Physician 01,Breast cancer,b12,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,b12,0
+Physician 01,Breast cancer,b12,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b12,0
+Physician 01,Breast cancer,b12,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b12,0
+Physician 01,Breast cancer,b12,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b12,1
+Physician 01,Breast cancer,b12,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b12,0
+Physician 01,Breast cancer,b12,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,b12,0
+Physician 01,Breast cancer,b12,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b12,0
+Physician 01,Breast cancer,b12,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,b12,0
+Physician 01,Breast cancer,b12,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b12,0
+Physician 01,Breast cancer,b12,type_receptor,B,simo_breast_pdac_blind_scores_20260921.csv,b12,-1
+Physician 01,Breast cancer,b13,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b13,1
+Physician 01,Breast cancer,b13,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b13,0
+Physician 01,Breast cancer,b13,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b13,0
+Physician 01,Breast cancer,b13,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,b13,0
+Physician 01,Breast cancer,b13,imaging_plan,B,simo_breast_pdac_blind_scores_20260921.csv,b13,-1
+Physician 01,Breast cancer,b13,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b13,0
+Physician 01,Breast cancer,b13,medication_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b13,0
+Physician 01,Breast cancer,b13,procedure_plan,B,simo_breast_pdac_blind_scores_20260921.csv,b13,-1
+Physician 01,Breast cancer,b13,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,b13,0
+Physician 01,Breast cancer,b13,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b13,0
+Physician 01,Breast cancer,b13,stage,B,simo_breast_pdac_blind_scores_20260921.csv,b13,-1
+Physician 01,Breast cancer,b13,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b13,0
+Physician 01,Breast cancer,b13,type_receptor,TIE,simo_breast_pdac_blind_scores_20260921.csv,b13,0
+Physician 01,Breast cancer,b14,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b14,1
+Physician 01,Breast cancer,b14,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b14,0
+Physician 01,Breast cancer,b14,genetic_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b14,1
+Physician 01,Breast cancer,b14,genetic_results,A,simo_breast_pdac_blind_scores_20260921.csv,b14,1
+Physician 01,Breast cancer,b14,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b14,0
+Physician 01,Breast cancer,b14,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b14,0
+Physician 01,Breast cancer,b14,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b14,1
+Physician 01,Breast cancer,b14,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b14,0
+Physician 01,Breast cancer,b14,recent_changes,A,simo_breast_pdac_blind_scores_20260921.csv,b14,1
+Physician 01,Breast cancer,b14,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b14,0
+Physician 01,Breast cancer,b14,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,b14,0
+Physician 01,Breast cancer,b14,supportive_meds,B,simo_breast_pdac_blind_scores_20260921.csv,b14,-1
+Physician 01,Breast cancer,b14,type_receptor,A,simo_breast_pdac_blind_scores_20260921.csv,b14,1
+Physician 01,Breast cancer,b15,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b15,1
+Physician 01,Breast cancer,b15,distant_met,A,simo_breast_pdac_blind_scores_20260921.csv,b15,1
+Physician 01,Breast cancer,b15,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b15,0
+Physician 01,Breast cancer,b15,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,b15,0
+Physician 01,Breast cancer,b15,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b15,0
+Physician 01,Breast cancer,b15,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b15,0
+Physician 01,Breast cancer,b15,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b15,1
+Physician 01,Breast cancer,b15,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b15,0
+Physician 01,Breast cancer,b15,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,b15,0
+Physician 01,Breast cancer,b15,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b15,0
+Physician 01,Breast cancer,b15,stage,A,simo_breast_pdac_blind_scores_20260921.csv,b15,1
+Physician 01,Breast cancer,b15,supportive_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b15,1
+Physician 01,Breast cancer,b15,type_receptor,A,simo_breast_pdac_blind_scores_20260921.csv,b15,1
+Physician 01,Breast cancer,b16,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b16,1
+Physician 01,Breast cancer,b16,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b16,0
+Physician 01,Breast cancer,b16,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b16,0
+Physician 01,Breast cancer,b16,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,b16,0
+Physician 01,Breast cancer,b16,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b16,0
+Physician 01,Breast cancer,b16,lab_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b16,1
+Physician 01,Breast cancer,b16,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b16,1
+Physician 01,Breast cancer,b16,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b16,0
+Physician 01,Breast cancer,b16,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,b16,0
+Physician 01,Breast cancer,b16,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b16,0
+Physician 01,Breast cancer,b16,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,b16,0
+Physician 01,Breast cancer,b16,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b16,0
+Physician 01,Breast cancer,b16,type_receptor,B,simo_breast_pdac_blind_scores_20260921.csv,b16,-1
+Physician 01,Breast cancer,b17,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b17,1
+Physician 01,Breast cancer,b17,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b17,0
+Physician 01,Breast cancer,b17,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b17,0
+Physician 01,Breast cancer,b17,genetic_results,A,simo_breast_pdac_blind_scores_20260921.csv,b17,1
+Physician 01,Breast cancer,b17,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b17,0
+Physician 01,Breast cancer,b17,lab_plan,B,simo_breast_pdac_blind_scores_20260921.csv,b17,-1
+Physician 01,Breast cancer,b17,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b17,1
+Physician 01,Breast cancer,b17,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b17,0
+Physician 01,Breast cancer,b17,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,b17,0
+Physician 01,Breast cancer,b17,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b17,0
+Physician 01,Breast cancer,b17,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,b17,0
+Physician 01,Breast cancer,b17,supportive_meds,B,simo_breast_pdac_blind_scores_20260921.csv,b17,-1
+Physician 01,Breast cancer,b17,type_receptor,TIE,simo_breast_pdac_blind_scores_20260921.csv,b17,0
+Physician 01,Breast cancer,b18,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b18,1
+Physician 01,Breast cancer,b18,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b18,0
+Physician 01,Breast cancer,b18,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b18,0
+Physician 01,Breast cancer,b18,genetic_results,A,simo_breast_pdac_blind_scores_20260921.csv,b18,1
+Physician 01,Breast cancer,b18,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b18,0
+Physician 01,Breast cancer,b18,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b18,0
+Physician 01,Breast cancer,b18,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b18,1
+Physician 01,Breast cancer,b18,procedure_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b18,1
+Physician 01,Breast cancer,b18,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,b18,0
+Physician 01,Breast cancer,b18,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b18,0
+Physician 01,Breast cancer,b18,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,b18,0
+Physician 01,Breast cancer,b18,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b18,0
+Physician 01,Breast cancer,b18,type_receptor,B,simo_breast_pdac_blind_scores_20260921.csv,b18,-1
+Physician 01,Breast cancer,b19,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b19,1
+Physician 01,Breast cancer,b19,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b19,0
+Physician 01,Breast cancer,b19,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b19,0
+Physician 01,Breast cancer,b19,genetic_results,A,simo_breast_pdac_blind_scores_20260921.csv,b19,1
+Physician 01,Breast cancer,b19,imaging_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b19,1
+Physician 01,Breast cancer,b19,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b19,0
+Physician 01,Breast cancer,b19,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b19,1
+Physician 01,Breast cancer,b19,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b19,0
+Physician 01,Breast cancer,b19,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,b19,0
+Physician 01,Breast cancer,b19,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b19,0
+Physician 01,Breast cancer,b19,stage,A,simo_breast_pdac_blind_scores_20260921.csv,b19,1
+Physician 01,Breast cancer,b19,supportive_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b19,1
+Physician 01,Breast cancer,b19,type_receptor,TIE,simo_breast_pdac_blind_scores_20260921.csv,b19,0
+Physician 01,Breast cancer,b2,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b2,1
+Physician 01,Breast cancer,b2,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b2,0
+Physician 01,Breast cancer,b2,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b2,0
+Physician 01,Breast cancer,b2,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,b2,0
+Physician 01,Breast cancer,b2,imaging_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b2,1
+Physician 01,Breast cancer,b2,lab_plan,B,simo_breast_pdac_blind_scores_20260921.csv,b2,-1
+Physician 01,Breast cancer,b2,medication_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b2,0
+Physician 01,Breast cancer,b2,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b2,0
+Physician 01,Breast cancer,b2,recent_changes,A,simo_breast_pdac_blind_scores_20260921.csv,b2,1
+Physician 01,Breast cancer,b2,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b2,0
+Physician 01,Breast cancer,b2,stage,A,simo_breast_pdac_blind_scores_20260921.csv,b2,1
+Physician 01,Breast cancer,b2,supportive_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b2,1
+Physician 01,Breast cancer,b2,type_receptor,B,simo_breast_pdac_blind_scores_20260921.csv,b2,-1
+Physician 01,Breast cancer,b20,current_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b20,0
+Physician 01,Breast cancer,b20,distant_met,B,simo_breast_pdac_blind_scores_20260921.csv,b20,-1
+Physician 01,Breast cancer,b20,genetic_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b20,1
+Physician 01,Breast cancer,b20,genetic_results,B,simo_breast_pdac_blind_scores_20260921.csv,b20,-1
+Physician 01,Breast cancer,b20,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b20,0
+Physician 01,Breast cancer,b20,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b20,0
+Physician 01,Breast cancer,b20,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b20,1
+Physician 01,Breast cancer,b20,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b20,0
+Physician 01,Breast cancer,b20,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,b20,0
+Physician 01,Breast cancer,b20,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b20,0
+Physician 01,Breast cancer,b20,stage,A,simo_breast_pdac_blind_scores_20260921.csv,b20,1
+Physician 01,Breast cancer,b20,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b20,0
+Physician 01,Breast cancer,b20,type_receptor,A,simo_breast_pdac_blind_scores_20260921.csv,b20,1
+Physician 01,Breast cancer,b3,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b3,1
+Physician 01,Breast cancer,b3,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b3,0
+Physician 01,Breast cancer,b3,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b3,0
+Physician 01,Breast cancer,b3,genetic_results,A,simo_breast_pdac_blind_scores_20260921.csv,b3,1
+Physician 01,Breast cancer,b3,imaging_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b3,1
+Physician 01,Breast cancer,b3,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b3,0
+Physician 01,Breast cancer,b3,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b3,1
+Physician 01,Breast cancer,b3,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b3,0
+Physician 01,Breast cancer,b3,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,b3,0
+Physician 01,Breast cancer,b3,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b3,0
+Physician 01,Breast cancer,b3,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,b3,0
+Physician 01,Breast cancer,b3,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b3,0
+Physician 01,Breast cancer,b3,type_receptor,TIE,simo_breast_pdac_blind_scores_20260921.csv,b3,0
+Physician 01,Breast cancer,b4,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b4,1
+Physician 01,Breast cancer,b4,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b4,0
+Physician 01,Breast cancer,b4,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b4,0
+Physician 01,Breast cancer,b4,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,b4,0
+Physician 01,Breast cancer,b4,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b4,0
+Physician 01,Breast cancer,b4,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b4,0
+Physician 01,Breast cancer,b4,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b4,1
+Physician 01,Breast cancer,b4,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b4,0
+Physician 01,Breast cancer,b4,recent_changes,A,simo_breast_pdac_blind_scores_20260921.csv,b4,1
+Physician 01,Breast cancer,b4,response,A,simo_breast_pdac_blind_scores_20260921.csv,b4,1
+Physician 01,Breast cancer,b4,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,b4,0
+Physician 01,Breast cancer,b4,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b4,0
+Physician 01,Breast cancer,b4,type_receptor,TIE,simo_breast_pdac_blind_scores_20260921.csv,b4,0
+Physician 01,Breast cancer,b5,current_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b5,0
+Physician 01,Breast cancer,b5,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b5,0
+Physician 01,Breast cancer,b5,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b5,0
+Physician 01,Breast cancer,b5,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,b5,0
+Physician 01,Breast cancer,b5,imaging_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b5,1
+Physician 01,Breast cancer,b5,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b5,0
+Physician 01,Breast cancer,b5,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b5,1
+Physician 01,Breast cancer,b5,procedure_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b5,1
+Physician 01,Breast cancer,b5,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,b5,0
+Physician 01,Breast cancer,b5,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b5,0
+Physician 01,Breast cancer,b5,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,b5,0
+Physician 01,Breast cancer,b5,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b5,0
+Physician 01,Breast cancer,b5,type_receptor,TIE,simo_breast_pdac_blind_scores_20260921.csv,b5,0
+Physician 01,Breast cancer,b6,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b6,1
+Physician 01,Breast cancer,b6,distant_met,A,simo_breast_pdac_blind_scores_20260921.csv,b6,1
+Physician 01,Breast cancer,b6,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b6,0
+Physician 01,Breast cancer,b6,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,b6,0
+Physician 01,Breast cancer,b6,imaging_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b6,1
+Physician 01,Breast cancer,b6,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b6,0
+Physician 01,Breast cancer,b6,medication_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b6,0
+Physician 01,Breast cancer,b6,procedure_plan,B,simo_breast_pdac_blind_scores_20260921.csv,b6,-1
+Physician 01,Breast cancer,b6,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,b6,0
+Physician 01,Breast cancer,b6,response,B,simo_breast_pdac_blind_scores_20260921.csv,b6,-1
+Physician 01,Breast cancer,b6,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,b6,0
+Physician 01,Breast cancer,b6,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b6,0
+Physician 01,Breast cancer,b6,type_receptor,A,simo_breast_pdac_blind_scores_20260921.csv,b6,1
+Physician 01,Breast cancer,b7,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b7,1
+Physician 01,Breast cancer,b7,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b7,0
+Physician 01,Breast cancer,b7,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b7,0
+Physician 01,Breast cancer,b7,genetic_results,A,simo_breast_pdac_blind_scores_20260921.csv,b7,1
+Physician 01,Breast cancer,b7,imaging_plan,B,simo_breast_pdac_blind_scores_20260921.csv,b7,-1
+Physician 01,Breast cancer,b7,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b7,0
+Physician 01,Breast cancer,b7,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,b7,1
+Physician 01,Breast cancer,b7,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b7,0
+Physician 01,Breast cancer,b7,recent_changes,A,simo_breast_pdac_blind_scores_20260921.csv,b7,1
+Physician 01,Breast cancer,b7,response,A,simo_breast_pdac_blind_scores_20260921.csv,b7,1
+Physician 01,Breast cancer,b7,stage,A,simo_breast_pdac_blind_scores_20260921.csv,b7,1
+Physician 01,Breast cancer,b7,supportive_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b7,1
+Physician 01,Breast cancer,b7,type_receptor,TIE,simo_breast_pdac_blind_scores_20260921.csv,b7,0
+Physician 01,Breast cancer,b8,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b8,1
+Physician 01,Breast cancer,b8,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,b8,0
+Physician 01,Breast cancer,b8,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b8,0
+Physician 01,Breast cancer,b8,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,b8,0
+Physician 01,Breast cancer,b8,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b8,0
+Physician 01,Breast cancer,b8,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b8,0
+Physician 01,Breast cancer,b8,medication_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b8,0
+Physician 01,Breast cancer,b8,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b8,0
+Physician 01,Breast cancer,b8,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,b8,0
+Physician 01,Breast cancer,b8,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,b8,0
+Physician 01,Breast cancer,b8,stage,A,simo_breast_pdac_blind_scores_20260921.csv,b8,1
+Physician 01,Breast cancer,b8,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b8,0
+Physician 01,Breast cancer,b8,type_receptor,B,simo_breast_pdac_blind_scores_20260921.csv,b8,-1
+Physician 01,Breast cancer,b9,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,b9,1
+Physician 01,Breast cancer,b9,distant_met,A,simo_breast_pdac_blind_scores_20260921.csv,b9,1
+Physician 01,Breast cancer,b9,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b9,0
+Physician 01,Breast cancer,b9,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,b9,0
+Physician 01,Breast cancer,b9,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b9,0
+Physician 01,Breast cancer,b9,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b9,0
+Physician 01,Breast cancer,b9,medication_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b9,0
+Physician 01,Breast cancer,b9,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,b9,0
+Physician 01,Breast cancer,b9,recent_changes,B,simo_breast_pdac_blind_scores_20260921.csv,b9,-1
+Physician 01,Breast cancer,b9,response,A,simo_breast_pdac_blind_scores_20260921.csv,b9,1
+Physician 01,Breast cancer,b9,stage,A,simo_breast_pdac_blind_scores_20260921.csv,b9,1
+Physician 01,Breast cancer,b9,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,b9,0
+Physician 01,Breast cancer,b9,type_receptor,TIE,simo_breast_pdac_blind_scores_20260921.csv,b9,0
+Physician 01,PDAC,p1,current_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,p1,0
+Physician 01,PDAC,p1,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p1,0
+Physician 01,PDAC,p1,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p1,0
+Physician 01,PDAC,p1,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p1,0
+Physician 01,PDAC,p1,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p1,0
+Physician 01,PDAC,p1,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p1,0
+Physician 01,PDAC,p1,medication_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p1,0
+Physician 01,PDAC,p1,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p1,0
+Physician 01,PDAC,p1,recent_changes,A,simo_breast_pdac_blind_scores_20260921.csv,p1,1
+Physician 01,PDAC,p1,response,A,simo_breast_pdac_blind_scores_20260921.csv,p1,1
+Physician 01,PDAC,p1,stage,A,simo_breast_pdac_blind_scores_20260921.csv,p1,1
+Physician 01,PDAC,p1,supportive_meds,B,simo_breast_pdac_blind_scores_20260921.csv,p1,-1
+Physician 01,PDAC,p10,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p10,1
+Physician 01,PDAC,p10,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p10,0
+Physician 01,PDAC,p10,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p10,0
+Physician 01,PDAC,p10,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p10,0
+Physician 01,PDAC,p10,imaging_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p10,1
+Physician 01,PDAC,p10,lab_plan,B,simo_breast_pdac_blind_scores_20260921.csv,p10,-1
+Physician 01,PDAC,p10,medication_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p10,0
+Physician 01,PDAC,p10,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p10,0
+Physician 01,PDAC,p10,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,p10,0
+Physician 01,PDAC,p10,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,p10,0
+Physician 01,PDAC,p10,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,p10,0
+Physician 01,PDAC,p10,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,p10,0
+Physician 01,PDAC,p11,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p11,1
+Physician 01,PDAC,p11,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p11,0
+Physician 01,PDAC,p11,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p11,0
+Physician 01,PDAC,p11,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p11,0
+Physician 01,PDAC,p11,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p11,0
+Physician 01,PDAC,p11,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p11,0
+Physician 01,PDAC,p11,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p11,1
+Physician 01,PDAC,p11,procedure_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p11,1
+Physician 01,PDAC,p11,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,p11,0
+Physician 01,PDAC,p11,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,p11,0
+Physician 01,PDAC,p11,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,p11,0
+Physician 01,PDAC,p11,supportive_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p11,1
+Physician 01,PDAC,p12,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p12,1
+Physician 01,PDAC,p12,distant_met,A,simo_breast_pdac_blind_scores_20260921.csv,p12,1
+Physician 01,PDAC,p12,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p12,0
+Physician 01,PDAC,p12,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p12,0
+Physician 01,PDAC,p12,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p12,0
+Physician 01,PDAC,p12,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p12,0
+Physician 01,PDAC,p12,medication_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p12,0
+Physician 01,PDAC,p12,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p12,0
+Physician 01,PDAC,p12,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,p12,0
+Physician 01,PDAC,p12,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,p12,0
+Physician 01,PDAC,p12,stage,A,simo_breast_pdac_blind_scores_20260921.csv,p12,1
+Physician 01,PDAC,p12,supportive_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p12,1
+Physician 01,PDAC,p13,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p13,1
+Physician 01,PDAC,p13,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p13,0
+Physician 01,PDAC,p13,genetic_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p13,1
+Physician 01,PDAC,p13,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p13,0
+Physician 01,PDAC,p13,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p13,0
+Physician 01,PDAC,p13,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p13,0
+Physician 01,PDAC,p13,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p13,1
+Physician 01,PDAC,p13,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p13,0
+Physician 01,PDAC,p13,recent_changes,B,simo_breast_pdac_blind_scores_20260921.csv,p13,-1
+Physician 01,PDAC,p13,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,p13,0
+Physician 01,PDAC,p13,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,p13,0
+Physician 01,PDAC,p13,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,p13,0
+Physician 01,PDAC,p14,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p14,1
+Physician 01,PDAC,p14,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p14,0
+Physician 01,PDAC,p14,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p14,0
+Physician 01,PDAC,p14,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p14,0
+Physician 01,PDAC,p14,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p14,0
+Physician 01,PDAC,p14,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p14,0
+Physician 01,PDAC,p14,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p14,1
+Physician 01,PDAC,p14,procedure_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p14,1
+Physician 01,PDAC,p14,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,p14,0
+Physician 01,PDAC,p14,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,p14,0
+Physician 01,PDAC,p14,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,p14,0
+Physician 01,PDAC,p14,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,p14,0
+Physician 01,PDAC,p15,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p15,1
+Physician 01,PDAC,p15,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p15,0
+Physician 01,PDAC,p15,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p15,0
+Physician 01,PDAC,p15,genetic_results,A,simo_breast_pdac_blind_scores_20260921.csv,p15,1
+Physician 01,PDAC,p15,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p15,0
+Physician 01,PDAC,p15,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p15,0
+Physician 01,PDAC,p15,medication_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p15,0
+Physician 01,PDAC,p15,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p15,0
+Physician 01,PDAC,p15,recent_changes,A,simo_breast_pdac_blind_scores_20260921.csv,p15,1
+Physician 01,PDAC,p15,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,p15,0
+Physician 01,PDAC,p15,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,p15,0
+Physician 01,PDAC,p15,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,p15,0
+Physician 01,PDAC,p16,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p16,1
+Physician 01,PDAC,p16,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p16,0
+Physician 01,PDAC,p16,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p16,0
+Physician 01,PDAC,p16,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p16,0
+Physician 01,PDAC,p16,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p16,0
+Physician 01,PDAC,p16,lab_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p16,1
+Physician 01,PDAC,p16,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p16,1
+Physician 01,PDAC,p16,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p16,0
+Physician 01,PDAC,p16,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,p16,0
+Physician 01,PDAC,p16,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,p16,0
+Physician 01,PDAC,p16,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,p16,0
+Physician 01,PDAC,p16,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,p16,0
+Physician 01,PDAC,p17,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p17,1
+Physician 01,PDAC,p17,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p17,0
+Physician 01,PDAC,p17,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p17,0
+Physician 01,PDAC,p17,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p17,0
+Physician 01,PDAC,p17,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p17,0
+Physician 01,PDAC,p17,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p17,0
+Physician 01,PDAC,p17,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p17,1
+Physician 01,PDAC,p17,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p17,0
+Physician 01,PDAC,p17,recent_changes,B,simo_breast_pdac_blind_scores_20260921.csv,p17,-1
+Physician 01,PDAC,p17,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,p17,0
+Physician 01,PDAC,p17,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,p17,0
+Physician 01,PDAC,p17,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,p17,0
+Physician 01,PDAC,p18,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p18,1
+Physician 01,PDAC,p18,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p18,0
+Physician 01,PDAC,p18,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p18,0
+Physician 01,PDAC,p18,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p18,0
+Physician 01,PDAC,p18,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p18,0
+Physician 01,PDAC,p18,lab_plan,B,simo_breast_pdac_blind_scores_20260921.csv,p18,-1
+Physician 01,PDAC,p18,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p18,1
+Physician 01,PDAC,p18,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p18,0
+Physician 01,PDAC,p18,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,p18,0
+Physician 01,PDAC,p18,response,A,simo_breast_pdac_blind_scores_20260921.csv,p18,1
+Physician 01,PDAC,p18,stage,A,simo_breast_pdac_blind_scores_20260921.csv,p18,1
+Physician 01,PDAC,p18,supportive_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p18,1
+Physician 01,PDAC,p19,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p19,1
+Physician 01,PDAC,p19,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p19,0
+Physician 01,PDAC,p19,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p19,0
+Physician 01,PDAC,p19,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p19,0
+Physician 01,PDAC,p19,imaging_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p19,1
+Physician 01,PDAC,p19,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p19,0
+Physician 01,PDAC,p19,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p19,1
+Physician 01,PDAC,p19,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p19,0
+Physician 01,PDAC,p19,recent_changes,A,simo_breast_pdac_blind_scores_20260921.csv,p19,1
+Physician 01,PDAC,p19,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,p19,0
+Physician 01,PDAC,p19,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,p19,0
+Physician 01,PDAC,p19,supportive_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p19,1
+Physician 01,PDAC,p2,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p2,1
+Physician 01,PDAC,p2,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p2,0
+Physician 01,PDAC,p2,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p2,0
+Physician 01,PDAC,p2,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p2,0
+Physician 01,PDAC,p2,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p2,0
+Physician 01,PDAC,p2,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p2,0
+Physician 01,PDAC,p2,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p2,1
+Physician 01,PDAC,p2,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p2,0
+Physician 01,PDAC,p2,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,p2,0
+Physician 01,PDAC,p2,response,A,simo_breast_pdac_blind_scores_20260921.csv,p2,1
+Physician 01,PDAC,p2,stage,A,simo_breast_pdac_blind_scores_20260921.csv,p2,1
+Physician 01,PDAC,p2,supportive_meds,B,simo_breast_pdac_blind_scores_20260921.csv,p2,-1
+Physician 01,PDAC,p20,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p20,1
+Physician 01,PDAC,p20,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p20,0
+Physician 01,PDAC,p20,genetic_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p20,1
+Physician 01,PDAC,p20,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p20,0
+Physician 01,PDAC,p20,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p20,0
+Physician 01,PDAC,p20,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p20,0
+Physician 01,PDAC,p20,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p20,1
+Physician 01,PDAC,p20,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p20,0
+Physician 01,PDAC,p20,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,p20,0
+Physician 01,PDAC,p20,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,p20,0
+Physician 01,PDAC,p20,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,p20,0
+Physician 01,PDAC,p20,supportive_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p20,1
+Physician 01,PDAC,p3,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p3,1
+Physician 01,PDAC,p3,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p3,0
+Physician 01,PDAC,p3,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p3,0
+Physician 01,PDAC,p3,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p3,0
+Physician 01,PDAC,p3,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p3,0
+Physician 01,PDAC,p3,lab_plan,B,simo_breast_pdac_blind_scores_20260921.csv,p3,-1
+Physician 01,PDAC,p3,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p3,1
+Physician 01,PDAC,p3,procedure_plan,B,simo_breast_pdac_blind_scores_20260921.csv,p3,-1
+Physician 01,PDAC,p3,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,p3,0
+Physician 01,PDAC,p3,response,B,simo_breast_pdac_blind_scores_20260921.csv,p3,-1
+Physician 01,PDAC,p3,stage,A,simo_breast_pdac_blind_scores_20260921.csv,p3,1
+Physician 01,PDAC,p3,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,p3,0
+Physician 01,PDAC,p4,current_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,p4,0
+Physician 01,PDAC,p4,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p4,0
+Physician 01,PDAC,p4,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p4,0
+Physician 01,PDAC,p4,genetic_results,B,simo_breast_pdac_blind_scores_20260921.csv,p4,-1
+Physician 01,PDAC,p4,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p4,0
+Physician 01,PDAC,p4,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p4,0
+Physician 01,PDAC,p4,medication_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p4,0
+Physician 01,PDAC,p4,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p4,0
+Physician 01,PDAC,p4,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,p4,0
+Physician 01,PDAC,p4,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,p4,0
+Physician 01,PDAC,p4,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,p4,0
+Physician 01,PDAC,p4,supportive_meds,B,simo_breast_pdac_blind_scores_20260921.csv,p4,-1
+Physician 01,PDAC,p5,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p5,1
+Physician 01,PDAC,p5,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p5,0
+Physician 01,PDAC,p5,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p5,0
+Physician 01,PDAC,p5,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p5,0
+Physician 01,PDAC,p5,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p5,0
+Physician 01,PDAC,p5,lab_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p5,1
+Physician 01,PDAC,p5,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p5,1
+Physician 01,PDAC,p5,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p5,0
+Physician 01,PDAC,p5,recent_changes,A,simo_breast_pdac_blind_scores_20260921.csv,p5,1
+Physician 01,PDAC,p5,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,p5,0
+Physician 01,PDAC,p5,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,p5,0
+Physician 01,PDAC,p5,supportive_meds,B,simo_breast_pdac_blind_scores_20260921.csv,p5,-1
+Physician 01,PDAC,p6,current_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,p6,0
+Physician 01,PDAC,p6,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p6,0
+Physician 01,PDAC,p6,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p6,0
+Physician 01,PDAC,p6,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p6,0
+Physician 01,PDAC,p6,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p6,0
+Physician 01,PDAC,p6,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p6,0
+Physician 01,PDAC,p6,medication_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p6,0
+Physician 01,PDAC,p6,procedure_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p6,1
+Physician 01,PDAC,p6,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,p6,0
+Physician 01,PDAC,p6,response,TIE,simo_breast_pdac_blind_scores_20260921.csv,p6,0
+Physician 01,PDAC,p6,stage,A,simo_breast_pdac_blind_scores_20260921.csv,p6,1
+Physician 01,PDAC,p6,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,p6,0
+Physician 01,PDAC,p7,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p7,1
+Physician 01,PDAC,p7,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p7,0
+Physician 01,PDAC,p7,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p7,0
+Physician 01,PDAC,p7,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p7,0
+Physician 01,PDAC,p7,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p7,0
+Physician 01,PDAC,p7,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p7,0
+Physician 01,PDAC,p7,medication_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p7,0
+Physician 01,PDAC,p7,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p7,0
+Physician 01,PDAC,p7,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,p7,0
+Physician 01,PDAC,p7,response,A,simo_breast_pdac_blind_scores_20260921.csv,p7,1
+Physician 01,PDAC,p7,stage,A,simo_breast_pdac_blind_scores_20260921.csv,p7,1
+Physician 01,PDAC,p7,supportive_meds,TIE,simo_breast_pdac_blind_scores_20260921.csv,p7,0
+Physician 01,PDAC,p8,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p8,1
+Physician 01,PDAC,p8,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p8,0
+Physician 01,PDAC,p8,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p8,0
+Physician 01,PDAC,p8,genetic_results,A,simo_breast_pdac_blind_scores_20260921.csv,p8,1
+Physician 01,PDAC,p8,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p8,0
+Physician 01,PDAC,p8,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p8,0
+Physician 01,PDAC,p8,medication_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p8,0
+Physician 01,PDAC,p8,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p8,0
+Physician 01,PDAC,p8,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,p8,0
+Physician 01,PDAC,p8,response,A,simo_breast_pdac_blind_scores_20260921.csv,p8,1
+Physician 01,PDAC,p8,stage,A,simo_breast_pdac_blind_scores_20260921.csv,p8,1
+Physician 01,PDAC,p8,supportive_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p8,1
+Physician 01,PDAC,p9,current_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p9,1
+Physician 01,PDAC,p9,distant_met,TIE,simo_breast_pdac_blind_scores_20260921.csv,p9,0
+Physician 01,PDAC,p9,genetic_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p9,0
+Physician 01,PDAC,p9,genetic_results,TIE,simo_breast_pdac_blind_scores_20260921.csv,p9,0
+Physician 01,PDAC,p9,imaging_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p9,0
+Physician 01,PDAC,p9,lab_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p9,0
+Physician 01,PDAC,p9,medication_plan,A,simo_breast_pdac_blind_scores_20260921.csv,p9,1
+Physician 01,PDAC,p9,procedure_plan,TIE,simo_breast_pdac_blind_scores_20260921.csv,p9,0
+Physician 01,PDAC,p9,recent_changes,TIE,simo_breast_pdac_blind_scores_20260921.csv,p9,0
+Physician 01,PDAC,p9,response,A,simo_breast_pdac_blind_scores_20260921.csv,p9,1
+Physician 01,PDAC,p9,stage,TIE,simo_breast_pdac_blind_scores_20260921.csv,p9,0
+Physician 01,PDAC,p9,supportive_meds,A,simo_breast_pdac_blind_scores_20260921.csv,p9,1
+Physician 02,Breast cancer,b1,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b1,1
+Physician 02,Breast cancer,b1,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 02,Breast cancer,b1,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 02,Breast cancer,b1,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 02,Breast cancer,b1,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 02,Breast cancer,b1,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 02,Breast cancer,b1,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b1,1
+Physician 02,Breast cancer,b1,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 02,Breast cancer,b1,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 02,Breast cancer,b1,response,A,kevin_breast_pdac_blind_scores_20261005.csv,b1,1
+Physician 02,Breast cancer,b1,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 02,Breast cancer,b1,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 02,Breast cancer,b1,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 02,Breast cancer,b10,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b10,1
+Physician 02,Breast cancer,b10,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 02,Breast cancer,b10,genetic_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b10,1
+Physician 02,Breast cancer,b10,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 02,Breast cancer,b10,imaging_plan,B,kevin_breast_pdac_blind_scores_20261005.csv,b10,-1
+Physician 02,Breast cancer,b10,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 02,Breast cancer,b10,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 02,Breast cancer,b10,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 02,Breast cancer,b10,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 02,Breast cancer,b10,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 02,Breast cancer,b10,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 02,Breast cancer,b10,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 02,Breast cancer,b10,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 02,Breast cancer,b11,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b11,1
+Physician 02,Breast cancer,b11,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 02,Breast cancer,b11,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 02,Breast cancer,b11,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 02,Breast cancer,b11,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 02,Breast cancer,b11,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 02,Breast cancer,b11,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 02,Breast cancer,b11,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 02,Breast cancer,b11,recent_changes,A,kevin_breast_pdac_blind_scores_20261005.csv,b11,1
+Physician 02,Breast cancer,b11,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 02,Breast cancer,b11,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 02,Breast cancer,b11,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 02,Breast cancer,b11,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 02,Breast cancer,b12,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b12,1
+Physician 02,Breast cancer,b12,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 02,Breast cancer,b12,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 02,Breast cancer,b12,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 02,Breast cancer,b12,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 02,Breast cancer,b12,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 02,Breast cancer,b12,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b12,1
+Physician 02,Breast cancer,b12,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 02,Breast cancer,b12,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 02,Breast cancer,b12,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 02,Breast cancer,b12,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 02,Breast cancer,b12,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 02,Breast cancer,b12,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 02,Breast cancer,b13,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b13,1
+Physician 02,Breast cancer,b13,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 02,Breast cancer,b13,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 02,Breast cancer,b13,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 02,Breast cancer,b13,imaging_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b13,1
+Physician 02,Breast cancer,b13,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 02,Breast cancer,b13,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 02,Breast cancer,b13,procedure_plan,B,kevin_breast_pdac_blind_scores_20261005.csv,b13,-1
+Physician 02,Breast cancer,b13,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 02,Breast cancer,b13,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 02,Breast cancer,b13,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 02,Breast cancer,b13,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 02,Breast cancer,b13,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 02,Breast cancer,b14,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b14,1
+Physician 02,Breast cancer,b14,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 02,Breast cancer,b14,genetic_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b14,1
+Physician 02,Breast cancer,b14,genetic_results,A,kevin_breast_pdac_blind_scores_20261005.csv,b14,1
+Physician 02,Breast cancer,b14,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 02,Breast cancer,b14,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 02,Breast cancer,b14,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 02,Breast cancer,b14,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 02,Breast cancer,b14,recent_changes,A,kevin_breast_pdac_blind_scores_20261005.csv,b14,1
+Physician 02,Breast cancer,b14,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 02,Breast cancer,b14,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 02,Breast cancer,b14,supportive_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b14,1
+Physician 02,Breast cancer,b14,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 02,Breast cancer,b15,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b15,1
+Physician 02,Breast cancer,b15,distant_met,B,kevin_breast_pdac_blind_scores_20261005.csv,b15,-1
+Physician 02,Breast cancer,b15,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b15,0
+Physician 02,Breast cancer,b15,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b15,0
+Physician 02,Breast cancer,b15,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b15,0
+Physician 02,Breast cancer,b15,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b15,0
+Physician 02,Breast cancer,b15,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b15,1
+Physician 02,Breast cancer,b15,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b15,0
+Physician 02,Breast cancer,b15,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b15,0
+Physician 02,Breast cancer,b15,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b15,0
+Physician 02,Breast cancer,b15,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,b15,1
+Physician 02,Breast cancer,b15,supportive_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b15,1
+Physician 02,Breast cancer,b15,type_receptor,A,kevin_breast_pdac_blind_scores_20261005.csv,b15,1
+Physician 02,Breast cancer,b16,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b16,1
+Physician 02,Breast cancer,b16,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 02,Breast cancer,b16,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 02,Breast cancer,b16,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 02,Breast cancer,b16,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 02,Breast cancer,b16,lab_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b16,1
+Physician 02,Breast cancer,b16,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b16,1
+Physician 02,Breast cancer,b16,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 02,Breast cancer,b16,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 02,Breast cancer,b16,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 02,Breast cancer,b16,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 02,Breast cancer,b16,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 02,Breast cancer,b16,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 02,Breast cancer,b17,current_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 02,Breast cancer,b17,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 02,Breast cancer,b17,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 02,Breast cancer,b17,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 02,Breast cancer,b17,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 02,Breast cancer,b17,lab_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b17,1
+Physician 02,Breast cancer,b17,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 02,Breast cancer,b17,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 02,Breast cancer,b17,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 02,Breast cancer,b17,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 02,Breast cancer,b17,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 02,Breast cancer,b17,supportive_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b17,1
+Physician 02,Breast cancer,b17,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 02,Breast cancer,b18,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b18,1
+Physician 02,Breast cancer,b18,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 02,Breast cancer,b18,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 02,Breast cancer,b18,genetic_results,A,kevin_breast_pdac_blind_scores_20261005.csv,b18,1
+Physician 02,Breast cancer,b18,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 02,Breast cancer,b18,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 02,Breast cancer,b18,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b18,1
+Physician 02,Breast cancer,b18,procedure_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b18,1
+Physician 02,Breast cancer,b18,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 02,Breast cancer,b18,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 02,Breast cancer,b18,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,b18,1
+Physician 02,Breast cancer,b18,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 02,Breast cancer,b18,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 02,Breast cancer,b19,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b19,1
+Physician 02,Breast cancer,b19,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b19,0
+Physician 02,Breast cancer,b19,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b19,0
+Physician 02,Breast cancer,b19,genetic_results,A,kevin_breast_pdac_blind_scores_20261005.csv,b19,1
+Physician 02,Breast cancer,b19,imaging_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b19,1
+Physician 02,Breast cancer,b19,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b19,0
+Physician 02,Breast cancer,b19,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b19,0
+Physician 02,Breast cancer,b19,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b19,0
+Physician 02,Breast cancer,b19,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b19,0
+Physician 02,Breast cancer,b19,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b19,0
+Physician 02,Breast cancer,b19,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,b19,1
+Physician 02,Breast cancer,b19,supportive_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b19,1
+Physician 02,Breast cancer,b19,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b19,0
+Physician 02,Breast cancer,b2,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b2,1
+Physician 02,Breast cancer,b2,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 02,Breast cancer,b2,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 02,Breast cancer,b2,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 02,Breast cancer,b2,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 02,Breast cancer,b2,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 02,Breast cancer,b2,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 02,Breast cancer,b2,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 02,Breast cancer,b2,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 02,Breast cancer,b2,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 02,Breast cancer,b2,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,b2,1
+Physician 02,Breast cancer,b2,supportive_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b2,1
+Physician 02,Breast cancer,b2,type_receptor,B,kevin_breast_pdac_blind_scores_20261005.csv,b2,-1
+Physician 02,Breast cancer,b20,current_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 02,Breast cancer,b20,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 02,Breast cancer,b20,genetic_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b20,1
+Physician 02,Breast cancer,b20,genetic_results,B,kevin_breast_pdac_blind_scores_20261005.csv,b20,-1
+Physician 02,Breast cancer,b20,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 02,Breast cancer,b20,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 02,Breast cancer,b20,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b20,1
+Physician 02,Breast cancer,b20,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 02,Breast cancer,b20,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 02,Breast cancer,b20,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 02,Breast cancer,b20,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 02,Breast cancer,b20,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 02,Breast cancer,b20,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 02,Breast cancer,b3,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b3,1
+Physician 02,Breast cancer,b3,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 02,Breast cancer,b3,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 02,Breast cancer,b3,genetic_results,B,kevin_breast_pdac_blind_scores_20261005.csv,b3,-1
+Physician 02,Breast cancer,b3,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 02,Breast cancer,b3,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 02,Breast cancer,b3,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 02,Breast cancer,b3,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 02,Breast cancer,b3,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 02,Breast cancer,b3,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 02,Breast cancer,b3,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 02,Breast cancer,b3,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 02,Breast cancer,b3,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 02,Breast cancer,b4,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b4,1
+Physician 02,Breast cancer,b4,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 02,Breast cancer,b4,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 02,Breast cancer,b4,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 02,Breast cancer,b4,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 02,Breast cancer,b4,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 02,Breast cancer,b4,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b4,1
+Physician 02,Breast cancer,b4,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 02,Breast cancer,b4,recent_changes,A,kevin_breast_pdac_blind_scores_20261005.csv,b4,1
+Physician 02,Breast cancer,b4,response,A,kevin_breast_pdac_blind_scores_20261005.csv,b4,1
+Physician 02,Breast cancer,b4,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 02,Breast cancer,b4,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 02,Breast cancer,b4,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 02,Breast cancer,b5,current_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 02,Breast cancer,b5,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 02,Breast cancer,b5,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 02,Breast cancer,b5,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 02,Breast cancer,b5,imaging_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b5,1
+Physician 02,Breast cancer,b5,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 02,Breast cancer,b5,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 02,Breast cancer,b5,procedure_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b5,1
+Physician 02,Breast cancer,b5,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 02,Breast cancer,b5,response,A,kevin_breast_pdac_blind_scores_20261005.csv,b5,1
+Physician 02,Breast cancer,b5,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 02,Breast cancer,b5,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 02,Breast cancer,b5,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 02,Breast cancer,b6,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b6,1
+Physician 02,Breast cancer,b6,distant_met,A,kevin_breast_pdac_blind_scores_20261005.csv,b6,1
+Physician 02,Breast cancer,b6,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b6,0
+Physician 02,Breast cancer,b6,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b6,0
+Physician 02,Breast cancer,b6,imaging_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,b6,1
+Physician 02,Breast cancer,b6,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b6,0
+Physician 02,Breast cancer,b6,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b6,0
+Physician 02,Breast cancer,b6,procedure_plan,B,kevin_breast_pdac_blind_scores_20261005.csv,b6,-1
+Physician 02,Breast cancer,b6,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b6,0
+Physician 02,Breast cancer,b6,response,A,kevin_breast_pdac_blind_scores_20261005.csv,b6,1
+Physician 02,Breast cancer,b6,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b6,0
+Physician 02,Breast cancer,b6,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b6,0
+Physician 02,Breast cancer,b6,type_receptor,A,kevin_breast_pdac_blind_scores_20261005.csv,b6,1
+Physician 02,Breast cancer,b7,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b7,1
+Physician 02,Breast cancer,b7,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b7,0
+Physician 02,Breast cancer,b7,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b7,0
+Physician 02,Breast cancer,b7,genetic_results,A,kevin_breast_pdac_blind_scores_20261005.csv,b7,1
+Physician 02,Breast cancer,b7,imaging_plan,B,kevin_breast_pdac_blind_scores_20261005.csv,b7,-1
+Physician 02,Breast cancer,b7,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b7,0
+Physician 02,Breast cancer,b7,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b7,0
+Physician 02,Breast cancer,b7,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b7,0
+Physician 02,Breast cancer,b7,recent_changes,A,kevin_breast_pdac_blind_scores_20261005.csv,b7,1
+Physician 02,Breast cancer,b7,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b7,0
+Physician 02,Breast cancer,b7,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,b7,1
+Physician 02,Breast cancer,b7,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b7,0
+Physician 02,Breast cancer,b7,type_receptor,A,kevin_breast_pdac_blind_scores_20261005.csv,b7,1
+Physician 02,Breast cancer,b8,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b8,1
+Physician 02,Breast cancer,b8,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 02,Breast cancer,b8,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 02,Breast cancer,b8,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 02,Breast cancer,b8,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 02,Breast cancer,b8,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 02,Breast cancer,b8,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 02,Breast cancer,b8,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 02,Breast cancer,b8,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 02,Breast cancer,b8,response,A,kevin_breast_pdac_blind_scores_20261005.csv,b8,1
+Physician 02,Breast cancer,b8,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,b8,1
+Physician 02,Breast cancer,b8,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 02,Breast cancer,b8,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 02,Breast cancer,b9,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,b9,1
+Physician 02,Breast cancer,b9,distant_met,A,kevin_breast_pdac_blind_scores_20261005.csv,b9,1
+Physician 02,Breast cancer,b9,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 02,Breast cancer,b9,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 02,Breast cancer,b9,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 02,Breast cancer,b9,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 02,Breast cancer,b9,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 02,Breast cancer,b9,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 02,Breast cancer,b9,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 02,Breast cancer,b9,response,A,kevin_breast_pdac_blind_scores_20261005.csv,b9,1
+Physician 02,Breast cancer,b9,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 02,Breast cancer,b9,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 02,Breast cancer,b9,type_receptor,TIE,kevin_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 02,PDAC,p1,current_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 02,PDAC,p1,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 02,PDAC,p1,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 02,PDAC,p1,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 02,PDAC,p1,imaging_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p1,1
+Physician 02,PDAC,p1,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 02,PDAC,p1,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 02,PDAC,p1,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 02,PDAC,p1,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 02,PDAC,p1,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 02,PDAC,p1,stage,B,kevin_breast_pdac_blind_scores_20261005.csv,p1,-1
+Physician 02,PDAC,p1,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 02,PDAC,p10,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p10,1
+Physician 02,PDAC,p10,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 02,PDAC,p10,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 02,PDAC,p10,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 02,PDAC,p10,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 02,PDAC,p10,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 02,PDAC,p10,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 02,PDAC,p10,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 02,PDAC,p10,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 02,PDAC,p10,response,A,kevin_breast_pdac_blind_scores_20261005.csv,p10,1
+Physician 02,PDAC,p10,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 02,PDAC,p10,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 02,PDAC,p11,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p11,1
+Physician 02,PDAC,p11,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p11,0
+Physician 02,PDAC,p11,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p11,0
+Physician 02,PDAC,p11,genetic_results,B,kevin_breast_pdac_blind_scores_20261005.csv,p11,-1
+Physician 02,PDAC,p11,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p11,0
+Physician 02,PDAC,p11,lab_plan,B,kevin_breast_pdac_blind_scores_20261005.csv,p11,-1
+Physician 02,PDAC,p11,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p11,1
+Physician 02,PDAC,p11,procedure_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p11,1
+Physician 02,PDAC,p11,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p11,0
+Physician 02,PDAC,p11,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p11,0
+Physician 02,PDAC,p11,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p11,0
+Physician 02,PDAC,p11,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p11,0
+Physician 02,PDAC,p12,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p12,1
+Physician 02,PDAC,p12,distant_met,A,kevin_breast_pdac_blind_scores_20261005.csv,p12,1
+Physician 02,PDAC,p12,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p12,0
+Physician 02,PDAC,p12,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p12,0
+Physician 02,PDAC,p12,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p12,0
+Physician 02,PDAC,p12,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p12,0
+Physician 02,PDAC,p12,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p12,0
+Physician 02,PDAC,p12,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p12,0
+Physician 02,PDAC,p12,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p12,0
+Physician 02,PDAC,p12,response,A,kevin_breast_pdac_blind_scores_20261005.csv,p12,1
+Physician 02,PDAC,p12,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,p12,1
+Physician 02,PDAC,p12,supportive_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p12,1
+Physician 02,PDAC,p13,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p13,1
+Physician 02,PDAC,p13,distant_met,A,kevin_breast_pdac_blind_scores_20261005.csv,p13,1
+Physician 02,PDAC,p13,genetic_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p13,1
+Physician 02,PDAC,p13,genetic_results,A,kevin_breast_pdac_blind_scores_20261005.csv,p13,1
+Physician 02,PDAC,p13,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p13,0
+Physician 02,PDAC,p13,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p13,0
+Physician 02,PDAC,p13,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p13,1
+Physician 02,PDAC,p13,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p13,0
+Physician 02,PDAC,p13,recent_changes,B,kevin_breast_pdac_blind_scores_20261005.csv,p13,-1
+Physician 02,PDAC,p13,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p13,0
+Physician 02,PDAC,p13,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,p13,1
+Physician 02,PDAC,p13,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p13,0
+Physician 02,PDAC,p14,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p14,1
+Physician 02,PDAC,p14,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 02,PDAC,p14,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 02,PDAC,p14,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 02,PDAC,p14,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 02,PDAC,p14,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 02,PDAC,p14,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p14,1
+Physician 02,PDAC,p14,procedure_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p14,1
+Physician 02,PDAC,p14,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 02,PDAC,p14,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 02,PDAC,p14,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 02,PDAC,p14,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 02,PDAC,p15,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p15,1
+Physician 02,PDAC,p15,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 02,PDAC,p15,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 02,PDAC,p15,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 02,PDAC,p15,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 02,PDAC,p15,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 02,PDAC,p15,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 02,PDAC,p15,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 02,PDAC,p15,recent_changes,A,kevin_breast_pdac_blind_scores_20261005.csv,p15,1
+Physician 02,PDAC,p15,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 02,PDAC,p15,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 02,PDAC,p15,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 02,PDAC,p16,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p16,1
+Physician 02,PDAC,p16,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p16,0
+Physician 02,PDAC,p16,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p16,0
+Physician 02,PDAC,p16,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p16,0
+Physician 02,PDAC,p16,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p16,0
+Physician 02,PDAC,p16,lab_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p16,1
+Physician 02,PDAC,p16,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p16,0
+Physician 02,PDAC,p16,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p16,0
+Physician 02,PDAC,p16,recent_changes,B,kevin_breast_pdac_blind_scores_20261005.csv,p16,-1
+Physician 02,PDAC,p16,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p16,0
+Physician 02,PDAC,p16,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p16,0
+Physician 02,PDAC,p16,supportive_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p16,1
+Physician 02,PDAC,p17,current_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 02,PDAC,p17,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 02,PDAC,p17,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 02,PDAC,p17,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 02,PDAC,p17,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 02,PDAC,p17,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 02,PDAC,p17,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p17,1
+Physician 02,PDAC,p17,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 02,PDAC,p17,recent_changes,B,kevin_breast_pdac_blind_scores_20261005.csv,p17,-1
+Physician 02,PDAC,p17,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 02,PDAC,p17,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 02,PDAC,p17,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 02,PDAC,p18,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p18,1
+Physician 02,PDAC,p18,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p18,0
+Physician 02,PDAC,p18,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p18,0
+Physician 02,PDAC,p18,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p18,0
+Physician 02,PDAC,p18,imaging_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p18,1
+Physician 02,PDAC,p18,lab_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p18,1
+Physician 02,PDAC,p18,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p18,0
+Physician 02,PDAC,p18,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p18,0
+Physician 02,PDAC,p18,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p18,0
+Physician 02,PDAC,p18,response,A,kevin_breast_pdac_blind_scores_20261005.csv,p18,1
+Physician 02,PDAC,p18,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,p18,1
+Physician 02,PDAC,p18,supportive_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p18,1
+Physician 02,PDAC,p19,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p19,1
+Physician 02,PDAC,p19,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 02,PDAC,p19,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 02,PDAC,p19,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 02,PDAC,p19,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 02,PDAC,p19,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 02,PDAC,p19,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p19,1
+Physician 02,PDAC,p19,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 02,PDAC,p19,recent_changes,A,kevin_breast_pdac_blind_scores_20261005.csv,p19,1
+Physician 02,PDAC,p19,response,A,kevin_breast_pdac_blind_scores_20261005.csv,p19,1
+Physician 02,PDAC,p19,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,p19,1
+Physician 02,PDAC,p19,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 02,PDAC,p2,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p2,1
+Physician 02,PDAC,p2,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p2,0
+Physician 02,PDAC,p2,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p2,0
+Physician 02,PDAC,p2,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p2,0
+Physician 02,PDAC,p2,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p2,0
+Physician 02,PDAC,p2,lab_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p2,1
+Physician 02,PDAC,p2,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p2,1
+Physician 02,PDAC,p2,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p2,0
+Physician 02,PDAC,p2,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p2,0
+Physician 02,PDAC,p2,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p2,0
+Physician 02,PDAC,p2,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,p2,1
+Physician 02,PDAC,p2,supportive_meds,B,kevin_breast_pdac_blind_scores_20261005.csv,p2,-1
+Physician 02,PDAC,p20,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p20,1
+Physician 02,PDAC,p20,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 02,PDAC,p20,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 02,PDAC,p20,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 02,PDAC,p20,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 02,PDAC,p20,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 02,PDAC,p20,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p20,1
+Physician 02,PDAC,p20,procedure_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p20,1
+Physician 02,PDAC,p20,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 02,PDAC,p20,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 02,PDAC,p20,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 02,PDAC,p20,supportive_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p20,1
+Physician 02,PDAC,p3,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p3,1
+Physician 02,PDAC,p3,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p3,0
+Physician 02,PDAC,p3,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p3,0
+Physician 02,PDAC,p3,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p3,0
+Physician 02,PDAC,p3,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p3,0
+Physician 02,PDAC,p3,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p3,0
+Physician 02,PDAC,p3,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p3,1
+Physician 02,PDAC,p3,procedure_plan,B,kevin_breast_pdac_blind_scores_20261005.csv,p3,-1
+Physician 02,PDAC,p3,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p3,0
+Physician 02,PDAC,p3,response,A,kevin_breast_pdac_blind_scores_20261005.csv,p3,1
+Physician 02,PDAC,p3,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,p3,1
+Physician 02,PDAC,p3,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p3,0
+Physician 02,PDAC,p4,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p4,1
+Physician 02,PDAC,p4,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 02,PDAC,p4,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 02,PDAC,p4,genetic_results,A,kevin_breast_pdac_blind_scores_20261005.csv,p4,1
+Physician 02,PDAC,p4,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 02,PDAC,p4,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 02,PDAC,p4,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 02,PDAC,p4,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 02,PDAC,p4,recent_changes,B,kevin_breast_pdac_blind_scores_20261005.csv,p4,-1
+Physician 02,PDAC,p4,response,A,kevin_breast_pdac_blind_scores_20261005.csv,p4,1
+Physician 02,PDAC,p4,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,p4,1
+Physician 02,PDAC,p4,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 02,PDAC,p5,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p5,1
+Physician 02,PDAC,p5,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 02,PDAC,p5,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 02,PDAC,p5,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 02,PDAC,p5,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 02,PDAC,p5,lab_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p5,1
+Physician 02,PDAC,p5,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p5,1
+Physician 02,PDAC,p5,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 02,PDAC,p5,recent_changes,A,kevin_breast_pdac_blind_scores_20261005.csv,p5,1
+Physician 02,PDAC,p5,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 02,PDAC,p5,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 02,PDAC,p5,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 02,PDAC,p6,current_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 02,PDAC,p6,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 02,PDAC,p6,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 02,PDAC,p6,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 02,PDAC,p6,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 02,PDAC,p6,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 02,PDAC,p6,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 02,PDAC,p6,procedure_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p6,1
+Physician 02,PDAC,p6,recent_changes,A,kevin_breast_pdac_blind_scores_20261005.csv,p6,1
+Physician 02,PDAC,p6,response,A,kevin_breast_pdac_blind_scores_20261005.csv,p6,1
+Physician 02,PDAC,p6,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,p6,1
+Physician 02,PDAC,p6,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 02,PDAC,p7,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p7,1
+Physician 02,PDAC,p7,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 02,PDAC,p7,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 02,PDAC,p7,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 02,PDAC,p7,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 02,PDAC,p7,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 02,PDAC,p7,medication_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 02,PDAC,p7,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 02,PDAC,p7,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 02,PDAC,p7,response,A,kevin_breast_pdac_blind_scores_20261005.csv,p7,1
+Physician 02,PDAC,p7,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,p7,1
+Physician 02,PDAC,p7,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 02,PDAC,p8,current_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p8,0
+Physician 02,PDAC,p8,distant_met,A,kevin_breast_pdac_blind_scores_20261005.csv,p8,1
+Physician 02,PDAC,p8,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p8,0
+Physician 02,PDAC,p8,genetic_results,A,kevin_breast_pdac_blind_scores_20261005.csv,p8,1
+Physician 02,PDAC,p8,imaging_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p8,1
+Physician 02,PDAC,p8,lab_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p8,1
+Physician 02,PDAC,p8,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p8,1
+Physician 02,PDAC,p8,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p8,0
+Physician 02,PDAC,p8,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p8,0
+Physician 02,PDAC,p8,response,A,kevin_breast_pdac_blind_scores_20261005.csv,p8,1
+Physician 02,PDAC,p8,stage,A,kevin_breast_pdac_blind_scores_20261005.csv,p8,1
+Physician 02,PDAC,p8,supportive_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p8,1
+Physician 02,PDAC,p9,current_meds,A,kevin_breast_pdac_blind_scores_20261005.csv,p9,1
+Physician 02,PDAC,p9,distant_met,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 02,PDAC,p9,genetic_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 02,PDAC,p9,genetic_results,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 02,PDAC,p9,imaging_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 02,PDAC,p9,lab_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 02,PDAC,p9,medication_plan,A,kevin_breast_pdac_blind_scores_20261005.csv,p9,1
+Physician 02,PDAC,p9,procedure_plan,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 02,PDAC,p9,recent_changes,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 02,PDAC,p9,response,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 02,PDAC,p9,stage,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 02,PDAC,p9,supportive_meds,TIE,kevin_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 03,Breast cancer,b1,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b1,1
+Physician 03,Breast cancer,b1,distant_met,A,bolun_breast_blind_scores_20260921.xlsx,b1,1
+Physician 03,Breast cancer,b1,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b1,0
+Physician 03,Breast cancer,b1,genetic_results,TIE,bolun_breast_blind_scores_20260921.xlsx,b1,0
+Physician 03,Breast cancer,b1,imaging_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b1,0
+Physician 03,Breast cancer,b1,lab_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b1,0
+Physician 03,Breast cancer,b1,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b1,1
+Physician 03,Breast cancer,b1,procedure_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b1,0
+Physician 03,Breast cancer,b1,recent_changes,TIE,bolun_breast_blind_scores_20260921.xlsx,b1,0
+Physician 03,Breast cancer,b1,response,A,bolun_breast_blind_scores_20260921.xlsx,b1,1
+Physician 03,Breast cancer,b1,stage,A,bolun_breast_blind_scores_20260921.xlsx,b1,1
+Physician 03,Breast cancer,b1,supportive_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b1,0
+Physician 03,Breast cancer,b1,type_receptor,A,bolun_breast_blind_scores_20260921.xlsx,b1,1
+Physician 03,Breast cancer,b10,current_meds,B,bolun_breast_blind_scores_20260921.xlsx,b10,-1
+Physician 03,Breast cancer,b10,distant_met,TIE,bolun_breast_blind_scores_20260921.xlsx,b10,0
+Physician 03,Breast cancer,b10,genetic_plan,A,bolun_breast_blind_scores_20260921.xlsx,b10,1
+Physician 03,Breast cancer,b10,genetic_results,TIE,bolun_breast_blind_scores_20260921.xlsx,b10,0
+Physician 03,Breast cancer,b10,imaging_plan,B,bolun_breast_blind_scores_20260921.xlsx,b10,-1
+Physician 03,Breast cancer,b10,lab_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b10,0
+Physician 03,Breast cancer,b10,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b10,1
+Physician 03,Breast cancer,b10,procedure_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b10,0
+Physician 03,Breast cancer,b10,recent_changes,TIE,bolun_breast_blind_scores_20260921.xlsx,b10,0
+Physician 03,Breast cancer,b10,response,TIE,bolun_breast_blind_scores_20260921.xlsx,b10,0
+Physician 03,Breast cancer,b10,stage,TIE,bolun_breast_blind_scores_20260921.xlsx,b10,0
+Physician 03,Breast cancer,b10,supportive_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b10,0
+Physician 03,Breast cancer,b10,type_receptor,TIE,bolun_breast_blind_scores_20260921.xlsx,b10,0
+Physician 03,Breast cancer,b11,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b11,1
+Physician 03,Breast cancer,b11,distant_met,TIE,bolun_breast_blind_scores_20260921.xlsx,b11,0
+Physician 03,Breast cancer,b11,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b11,0
+Physician 03,Breast cancer,b11,genetic_results,TIE,bolun_breast_blind_scores_20260921.xlsx,b11,0
+Physician 03,Breast cancer,b11,imaging_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b11,0
+Physician 03,Breast cancer,b11,lab_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b11,0
+Physician 03,Breast cancer,b11,medication_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b11,0
+Physician 03,Breast cancer,b11,procedure_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b11,0
+Physician 03,Breast cancer,b11,recent_changes,A,bolun_breast_blind_scores_20260921.xlsx,b11,1
+Physician 03,Breast cancer,b11,response,A,bolun_breast_blind_scores_20260921.xlsx,b11,1
+Physician 03,Breast cancer,b11,stage,TIE,bolun_breast_blind_scores_20260921.xlsx,b11,0
+Physician 03,Breast cancer,b11,supportive_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b11,0
+Physician 03,Breast cancer,b11,type_receptor,B,bolun_breast_blind_scores_20260921.xlsx,b11,-1
+Physician 03,Breast cancer,b12,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b12,1
+Physician 03,Breast cancer,b12,distant_met,TIE,bolun_breast_blind_scores_20260921.xlsx,b12,0
+Physician 03,Breast cancer,b12,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b12,0
+Physician 03,Breast cancer,b12,genetic_results,TIE,bolun_breast_blind_scores_20260921.xlsx,b12,0
+Physician 03,Breast cancer,b12,imaging_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b12,0
+Physician 03,Breast cancer,b12,lab_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b12,0
+Physician 03,Breast cancer,b12,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b12,1
+Physician 03,Breast cancer,b12,procedure_plan,A,bolun_breast_blind_scores_20260921.xlsx,b12,1
+Physician 03,Breast cancer,b12,recent_changes,TIE,bolun_breast_blind_scores_20260921.xlsx,b12,0
+Physician 03,Breast cancer,b12,response,TIE,bolun_breast_blind_scores_20260921.xlsx,b12,0
+Physician 03,Breast cancer,b12,stage,TIE,bolun_breast_blind_scores_20260921.xlsx,b12,0
+Physician 03,Breast cancer,b12,supportive_meds,A,bolun_breast_blind_scores_20260921.xlsx,b12,1
+Physician 03,Breast cancer,b12,type_receptor,B,bolun_breast_blind_scores_20260921.xlsx,b12,-1
+Physician 03,Breast cancer,b13,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b13,1
+Physician 03,Breast cancer,b13,distant_met,TIE,bolun_breast_blind_scores_20260921.xlsx,b13,0
+Physician 03,Breast cancer,b13,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b13,0
+Physician 03,Breast cancer,b13,genetic_results,TIE,bolun_breast_blind_scores_20260921.xlsx,b13,0
+Physician 03,Breast cancer,b13,imaging_plan,A,bolun_breast_blind_scores_20260921.xlsx,b13,1
+Physician 03,Breast cancer,b13,lab_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b13,0
+Physician 03,Breast cancer,b13,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b13,1
+Physician 03,Breast cancer,b13,procedure_plan,B,bolun_breast_blind_scores_20260921.xlsx,b13,-1
+Physician 03,Breast cancer,b13,recent_changes,TIE,bolun_breast_blind_scores_20260921.xlsx,b13,0
+Physician 03,Breast cancer,b13,response,A,bolun_breast_blind_scores_20260921.xlsx,b13,1
+Physician 03,Breast cancer,b13,stage,B,bolun_breast_blind_scores_20260921.xlsx,b13,-1
+Physician 03,Breast cancer,b13,supportive_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b13,0
+Physician 03,Breast cancer,b13,type_receptor,B,bolun_breast_blind_scores_20260921.xlsx,b13,-1
+Physician 03,Breast cancer,b14,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b14,1
+Physician 03,Breast cancer,b14,distant_met,TIE,bolun_breast_blind_scores_20260921.xlsx,b14,0
+Physician 03,Breast cancer,b14,genetic_plan,B,bolun_breast_blind_scores_20260921.xlsx,b14,-1
+Physician 03,Breast cancer,b14,genetic_results,A,bolun_breast_blind_scores_20260921.xlsx,b14,1
+Physician 03,Breast cancer,b14,imaging_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b14,0
+Physician 03,Breast cancer,b14,lab_plan,A,bolun_breast_blind_scores_20260921.xlsx,b14,1
+Physician 03,Breast cancer,b14,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b14,1
+Physician 03,Breast cancer,b14,procedure_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b14,0
+Physician 03,Breast cancer,b14,recent_changes,A,bolun_breast_blind_scores_20260921.xlsx,b14,1
+Physician 03,Breast cancer,b14,response,A,bolun_breast_blind_scores_20260921.xlsx,b14,1
+Physician 03,Breast cancer,b14,stage,TIE,bolun_breast_blind_scores_20260921.xlsx,b14,0
+Physician 03,Breast cancer,b14,supportive_meds,A,bolun_breast_blind_scores_20260921.xlsx,b14,1
+Physician 03,Breast cancer,b14,type_receptor,A,bolun_breast_blind_scores_20260921.xlsx,b14,1
+Physician 03,Breast cancer,b15,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b15,1
+Physician 03,Breast cancer,b15,distant_met,A,bolun_breast_blind_scores_20260921.xlsx,b15,1
+Physician 03,Breast cancer,b15,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b15,0
+Physician 03,Breast cancer,b15,genetic_results,TIE,bolun_breast_blind_scores_20260921.xlsx,b15,0
+Physician 03,Breast cancer,b15,imaging_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b15,0
+Physician 03,Breast cancer,b15,lab_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b15,0
+Physician 03,Breast cancer,b15,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b15,1
+Physician 03,Breast cancer,b15,procedure_plan,B,bolun_breast_blind_scores_20260921.xlsx,b15,-1
+Physician 03,Breast cancer,b15,recent_changes,TIE,bolun_breast_blind_scores_20260921.xlsx,b15,0
+Physician 03,Breast cancer,b15,response,A,bolun_breast_blind_scores_20260921.xlsx,b15,1
+Physician 03,Breast cancer,b15,stage,A,bolun_breast_blind_scores_20260921.xlsx,b15,1
+Physician 03,Breast cancer,b15,supportive_meds,A,bolun_breast_blind_scores_20260921.xlsx,b15,1
+Physician 03,Breast cancer,b15,type_receptor,A,bolun_breast_blind_scores_20260921.xlsx,b15,1
+Physician 03,Breast cancer,b16,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b16,1
+Physician 03,Breast cancer,b16,distant_met,TIE,bolun_breast_blind_scores_20260921.xlsx,b16,0
+Physician 03,Breast cancer,b16,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b16,0
+Physician 03,Breast cancer,b16,genetic_results,TIE,bolun_breast_blind_scores_20260921.xlsx,b16,0
+Physician 03,Breast cancer,b16,imaging_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b16,0
+Physician 03,Breast cancer,b16,lab_plan,A,bolun_breast_blind_scores_20260921.xlsx,b16,1
+Physician 03,Breast cancer,b16,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b16,1
+Physician 03,Breast cancer,b16,procedure_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b16,0
+Physician 03,Breast cancer,b16,recent_changes,TIE,bolun_breast_blind_scores_20260921.xlsx,b16,0
+Physician 03,Breast cancer,b16,response,TIE,bolun_breast_blind_scores_20260921.xlsx,b16,0
+Physician 03,Breast cancer,b16,stage,TIE,bolun_breast_blind_scores_20260921.xlsx,b16,0
+Physician 03,Breast cancer,b16,supportive_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b16,0
+Physician 03,Breast cancer,b16,type_receptor,B,bolun_breast_blind_scores_20260921.xlsx,b16,-1
+Physician 03,Breast cancer,b17,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b17,1
+Physician 03,Breast cancer,b17,distant_met,TIE,bolun_breast_blind_scores_20260921.xlsx,b17,0
+Physician 03,Breast cancer,b17,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b17,0
+Physician 03,Breast cancer,b17,genetic_results,A,bolun_breast_blind_scores_20260921.xlsx,b17,1
+Physician 03,Breast cancer,b17,imaging_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b17,0
+Physician 03,Breast cancer,b17,lab_plan,B,bolun_breast_blind_scores_20260921.xlsx,b17,-1
+Physician 03,Breast cancer,b17,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b17,1
+Physician 03,Breast cancer,b17,procedure_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b17,0
+Physician 03,Breast cancer,b17,recent_changes,TIE,bolun_breast_blind_scores_20260921.xlsx,b17,0
+Physician 03,Breast cancer,b17,response,A,bolun_breast_blind_scores_20260921.xlsx,b17,1
+Physician 03,Breast cancer,b17,stage,TIE,bolun_breast_blind_scores_20260921.xlsx,b17,0
+Physician 03,Breast cancer,b17,supportive_meds,A,bolun_breast_blind_scores_20260921.xlsx,b17,1
+Physician 03,Breast cancer,b17,type_receptor,TIE,bolun_breast_blind_scores_20260921.xlsx,b17,0
+Physician 03,Breast cancer,b18,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b18,1
+Physician 03,Breast cancer,b18,distant_met,TIE,bolun_breast_blind_scores_20260921.xlsx,b18,0
+Physician 03,Breast cancer,b18,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b18,0
+Physician 03,Breast cancer,b18,genetic_results,A,bolun_breast_blind_scores_20260921.xlsx,b18,1
+Physician 03,Breast cancer,b18,imaging_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b18,0
+Physician 03,Breast cancer,b18,lab_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b18,0
+Physician 03,Breast cancer,b18,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b18,1
+Physician 03,Breast cancer,b18,procedure_plan,A,bolun_breast_blind_scores_20260921.xlsx,b18,1
+Physician 03,Breast cancer,b18,recent_changes,TIE,bolun_breast_blind_scores_20260921.xlsx,b18,0
+Physician 03,Breast cancer,b18,response,A,bolun_breast_blind_scores_20260921.xlsx,b18,1
+Physician 03,Breast cancer,b18,stage,TIE,bolun_breast_blind_scores_20260921.xlsx,b18,0
+Physician 03,Breast cancer,b18,supportive_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b18,0
+Physician 03,Breast cancer,b18,type_receptor,B,bolun_breast_blind_scores_20260921.xlsx,b18,-1
+Physician 03,Breast cancer,b19,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b19,1
+Physician 03,Breast cancer,b19,distant_met,TIE,bolun_breast_blind_scores_20260921.xlsx,b19,0
+Physician 03,Breast cancer,b19,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b19,0
+Physician 03,Breast cancer,b19,genetic_results,A,bolun_breast_blind_scores_20260921.xlsx,b19,1
+Physician 03,Breast cancer,b19,imaging_plan,A,bolun_breast_blind_scores_20260921.xlsx,b19,1
+Physician 03,Breast cancer,b19,lab_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b19,0
+Physician 03,Breast cancer,b19,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b19,1
+Physician 03,Breast cancer,b19,procedure_plan,B,bolun_breast_blind_scores_20260921.xlsx,b19,-1
+Physician 03,Breast cancer,b19,recent_changes,TIE,bolun_breast_blind_scores_20260921.xlsx,b19,0
+Physician 03,Breast cancer,b19,response,TIE,bolun_breast_blind_scores_20260921.xlsx,b19,0
+Physician 03,Breast cancer,b19,stage,A,bolun_breast_blind_scores_20260921.xlsx,b19,1
+Physician 03,Breast cancer,b19,supportive_meds,A,bolun_breast_blind_scores_20260921.xlsx,b19,1
+Physician 03,Breast cancer,b19,type_receptor,A,bolun_breast_blind_scores_20260921.xlsx,b19,1
+Physician 03,Breast cancer,b2,current_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b2,0
+Physician 03,Breast cancer,b2,distant_met,TIE,bolun_breast_blind_scores_20260921.xlsx,b2,0
+Physician 03,Breast cancer,b2,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b2,0
+Physician 03,Breast cancer,b2,genetic_results,TIE,bolun_breast_blind_scores_20260921.xlsx,b2,0
+Physician 03,Breast cancer,b2,imaging_plan,A,bolun_breast_blind_scores_20260921.xlsx,b2,1
+Physician 03,Breast cancer,b2,lab_plan,B,bolun_breast_blind_scores_20260921.xlsx,b2,-1
+Physician 03,Breast cancer,b2,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b2,1
+Physician 03,Breast cancer,b2,procedure_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b2,0
+Physician 03,Breast cancer,b2,recent_changes,A,bolun_breast_blind_scores_20260921.xlsx,b2,1
+Physician 03,Breast cancer,b2,response,A,bolun_breast_blind_scores_20260921.xlsx,b2,1
+Physician 03,Breast cancer,b2,stage,A,bolun_breast_blind_scores_20260921.xlsx,b2,1
+Physician 03,Breast cancer,b2,supportive_meds,A,bolun_breast_blind_scores_20260921.xlsx,b2,1
+Physician 03,Breast cancer,b2,type_receptor,A,bolun_breast_blind_scores_20260921.xlsx,b2,1
+Physician 03,Breast cancer,b20,current_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b20,0
+Physician 03,Breast cancer,b20,distant_met,A,bolun_breast_blind_scores_20260921.xlsx,b20,1
+Physician 03,Breast cancer,b20,genetic_plan,A,bolun_breast_blind_scores_20260921.xlsx,b20,1
+Physician 03,Breast cancer,b20,genetic_results,A,bolun_breast_blind_scores_20260921.xlsx,b20,1
+Physician 03,Breast cancer,b20,imaging_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b20,0
+Physician 03,Breast cancer,b20,lab_plan,B,bolun_breast_blind_scores_20260921.xlsx,b20,-1
+Physician 03,Breast cancer,b20,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b20,1
+Physician 03,Breast cancer,b20,procedure_plan,B,bolun_breast_blind_scores_20260921.xlsx,b20,-1
+Physician 03,Breast cancer,b20,recent_changes,TIE,bolun_breast_blind_scores_20260921.xlsx,b20,0
+Physician 03,Breast cancer,b20,response,TIE,bolun_breast_blind_scores_20260921.xlsx,b20,0
+Physician 03,Breast cancer,b20,stage,A,bolun_breast_blind_scores_20260921.xlsx,b20,1
+Physician 03,Breast cancer,b20,supportive_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b20,0
+Physician 03,Breast cancer,b20,type_receptor,A,bolun_breast_blind_scores_20260921.xlsx,b20,1
+Physician 03,Breast cancer,b3,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b3,1
+Physician 03,Breast cancer,b3,distant_met,TIE,bolun_breast_blind_scores_20260921.xlsx,b3,0
+Physician 03,Breast cancer,b3,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b3,0
+Physician 03,Breast cancer,b3,genetic_results,A,bolun_breast_blind_scores_20260921.xlsx,b3,1
+Physician 03,Breast cancer,b3,imaging_plan,A,bolun_breast_blind_scores_20260921.xlsx,b3,1
+Physician 03,Breast cancer,b3,lab_plan,A,bolun_breast_blind_scores_20260921.xlsx,b3,1
+Physician 03,Breast cancer,b3,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b3,1
+Physician 03,Breast cancer,b3,procedure_plan,B,bolun_breast_blind_scores_20260921.xlsx,b3,-1
+Physician 03,Breast cancer,b3,recent_changes,TIE,bolun_breast_blind_scores_20260921.xlsx,b3,0
+Physician 03,Breast cancer,b3,response,B,bolun_breast_blind_scores_20260921.xlsx,b3,-1
+Physician 03,Breast cancer,b3,stage,B,bolun_breast_blind_scores_20260921.xlsx,b3,-1
+Physician 03,Breast cancer,b3,supportive_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b3,0
+Physician 03,Breast cancer,b3,type_receptor,TIE,bolun_breast_blind_scores_20260921.xlsx,b3,0
+Physician 03,Breast cancer,b4,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b4,1
+Physician 03,Breast cancer,b4,distant_met,TIE,bolun_breast_blind_scores_20260921.xlsx,b4,0
+Physician 03,Breast cancer,b4,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b4,0
+Physician 03,Breast cancer,b4,genetic_results,TIE,bolun_breast_blind_scores_20260921.xlsx,b4,0
+Physician 03,Breast cancer,b4,imaging_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b4,0
+Physician 03,Breast cancer,b4,lab_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b4,0
+Physician 03,Breast cancer,b4,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b4,1
+Physician 03,Breast cancer,b4,procedure_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b4,0
+Physician 03,Breast cancer,b4,recent_changes,A,bolun_breast_blind_scores_20260921.xlsx,b4,1
+Physician 03,Breast cancer,b4,response,A,bolun_breast_blind_scores_20260921.xlsx,b4,1
+Physician 03,Breast cancer,b4,stage,TIE,bolun_breast_blind_scores_20260921.xlsx,b4,0
+Physician 03,Breast cancer,b4,supportive_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b4,0
+Physician 03,Breast cancer,b4,type_receptor,A,bolun_breast_blind_scores_20260921.xlsx,b4,1
+Physician 03,Breast cancer,b5,current_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b5,0
+Physician 03,Breast cancer,b5,distant_met,TIE,bolun_breast_blind_scores_20260921.xlsx,b5,0
+Physician 03,Breast cancer,b5,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b5,0
+Physician 03,Breast cancer,b5,genetic_results,TIE,bolun_breast_blind_scores_20260921.xlsx,b5,0
+Physician 03,Breast cancer,b5,imaging_plan,A,bolun_breast_blind_scores_20260921.xlsx,b5,1
+Physician 03,Breast cancer,b5,lab_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b5,0
+Physician 03,Breast cancer,b5,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b5,1
+Physician 03,Breast cancer,b5,procedure_plan,A,bolun_breast_blind_scores_20260921.xlsx,b5,1
+Physician 03,Breast cancer,b5,recent_changes,TIE,bolun_breast_blind_scores_20260921.xlsx,b5,0
+Physician 03,Breast cancer,b5,response,TIE,bolun_breast_blind_scores_20260921.xlsx,b5,0
+Physician 03,Breast cancer,b5,stage,TIE,bolun_breast_blind_scores_20260921.xlsx,b5,0
+Physician 03,Breast cancer,b5,supportive_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b5,0
+Physician 03,Breast cancer,b5,type_receptor,TIE,bolun_breast_blind_scores_20260921.xlsx,b5,0
+Physician 03,Breast cancer,b6,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b6,1
+Physician 03,Breast cancer,b6,distant_met,A,bolun_breast_blind_scores_20260921.xlsx,b6,1
+Physician 03,Breast cancer,b6,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b6,0
+Physician 03,Breast cancer,b6,genetic_results,TIE,bolun_breast_blind_scores_20260921.xlsx,b6,0
+Physician 03,Breast cancer,b6,imaging_plan,A,bolun_breast_blind_scores_20260921.xlsx,b6,1
+Physician 03,Breast cancer,b6,lab_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b6,0
+Physician 03,Breast cancer,b6,medication_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b6,0
+Physician 03,Breast cancer,b6,procedure_plan,B,bolun_breast_blind_scores_20260921.xlsx,b6,-1
+Physician 03,Breast cancer,b6,recent_changes,TIE,bolun_breast_blind_scores_20260921.xlsx,b6,0
+Physician 03,Breast cancer,b6,response,A,bolun_breast_blind_scores_20260921.xlsx,b6,1
+Physician 03,Breast cancer,b6,stage,A,bolun_breast_blind_scores_20260921.xlsx,b6,1
+Physician 03,Breast cancer,b6,supportive_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b6,0
+Physician 03,Breast cancer,b6,type_receptor,A,bolun_breast_blind_scores_20260921.xlsx,b6,1
+Physician 03,Breast cancer,b7,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b7,1
+Physician 03,Breast cancer,b7,distant_met,A,bolun_breast_blind_scores_20260921.xlsx,b7,1
+Physician 03,Breast cancer,b7,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b7,0
+Physician 03,Breast cancer,b7,genetic_results,A,bolun_breast_blind_scores_20260921.xlsx,b7,1
+Physician 03,Breast cancer,b7,imaging_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b7,0
+Physician 03,Breast cancer,b7,lab_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b7,0
+Physician 03,Breast cancer,b7,medication_plan,A,bolun_breast_blind_scores_20260921.xlsx,b7,1
+Physician 03,Breast cancer,b7,procedure_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b7,0
+Physician 03,Breast cancer,b7,recent_changes,A,bolun_breast_blind_scores_20260921.xlsx,b7,1
+Physician 03,Breast cancer,b7,response,A,bolun_breast_blind_scores_20260921.xlsx,b7,1
+Physician 03,Breast cancer,b7,stage,A,bolun_breast_blind_scores_20260921.xlsx,b7,1
+Physician 03,Breast cancer,b7,supportive_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b7,0
+Physician 03,Breast cancer,b7,type_receptor,A,bolun_breast_blind_scores_20260921.xlsx,b7,1
+Physician 03,Breast cancer,b8,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b8,1
+Physician 03,Breast cancer,b8,distant_met,TIE,bolun_breast_blind_scores_20260921.xlsx,b8,0
+Physician 03,Breast cancer,b8,genetic_plan,A,bolun_breast_blind_scores_20260921.xlsx,b8,1
+Physician 03,Breast cancer,b8,genetic_results,TIE,bolun_breast_blind_scores_20260921.xlsx,b8,0
+Physician 03,Breast cancer,b8,imaging_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b8,0
+Physician 03,Breast cancer,b8,lab_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b8,0
+Physician 03,Breast cancer,b8,medication_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b8,0
+Physician 03,Breast cancer,b8,procedure_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b8,0
+Physician 03,Breast cancer,b8,recent_changes,TIE,bolun_breast_blind_scores_20260921.xlsx,b8,0
+Physician 03,Breast cancer,b8,response,A,bolun_breast_blind_scores_20260921.xlsx,b8,1
+Physician 03,Breast cancer,b8,stage,A,bolun_breast_blind_scores_20260921.xlsx,b8,1
+Physician 03,Breast cancer,b8,supportive_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b8,0
+Physician 03,Breast cancer,b8,type_receptor,B,bolun_breast_blind_scores_20260921.xlsx,b8,-1
+Physician 03,Breast cancer,b9,current_meds,A,bolun_breast_blind_scores_20260921.xlsx,b9,1
+Physician 03,Breast cancer,b9,distant_met,A,bolun_breast_blind_scores_20260921.xlsx,b9,1
+Physician 03,Breast cancer,b9,genetic_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b9,0
+Physician 03,Breast cancer,b9,genetic_results,TIE,bolun_breast_blind_scores_20260921.xlsx,b9,0
+Physician 03,Breast cancer,b9,imaging_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b9,0
+Physician 03,Breast cancer,b9,lab_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b9,0
+Physician 03,Breast cancer,b9,medication_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b9,0
+Physician 03,Breast cancer,b9,procedure_plan,TIE,bolun_breast_blind_scores_20260921.xlsx,b9,0
+Physician 03,Breast cancer,b9,recent_changes,B,bolun_breast_blind_scores_20260921.xlsx,b9,-1
+Physician 03,Breast cancer,b9,response,A,bolun_breast_blind_scores_20260921.xlsx,b9,1
+Physician 03,Breast cancer,b9,stage,A,bolun_breast_blind_scores_20260921.xlsx,b9,1
+Physician 03,Breast cancer,b9,supportive_meds,TIE,bolun_breast_blind_scores_20260921.xlsx,b9,0
+Physician 03,Breast cancer,b9,type_receptor,A,bolun_breast_blind_scores_20260921.xlsx,b9,1
+Physician 03,PDAC,p1,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p1,1
+Physician 03,PDAC,p1,distant_met,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p1,1
+Physician 03,PDAC,p1,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p1,0
+Physician 03,PDAC,p1,genetic_results,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p1,0
+Physician 03,PDAC,p1,imaging_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p1,1
+Physician 03,PDAC,p1,lab_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p1,0
+Physician 03,PDAC,p1,medication_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p1,0
+Physician 03,PDAC,p1,procedure_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p1,0
+Physician 03,PDAC,p1,recent_changes,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p1,1
+Physician 03,PDAC,p1,response,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p1,1
+Physician 03,PDAC,p1,stage,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p1,1
+Physician 03,PDAC,p1,supportive_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p1,1
+Physician 03,PDAC,p10,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p10,1
+Physician 03,PDAC,p10,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p10,0
+Physician 03,PDAC,p10,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p10,0
+Physician 03,PDAC,p10,genetic_results,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p10,0
+Physician 03,PDAC,p10,imaging_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p10,1
+Physician 03,PDAC,p10,lab_plan,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p10,-1
+Physician 03,PDAC,p10,medication_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p10,1
+Physician 03,PDAC,p10,procedure_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p10,0
+Physician 03,PDAC,p10,recent_changes,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p10,0
+Physician 03,PDAC,p10,response,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p10,1
+Physician 03,PDAC,p10,stage,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p10,0
+Physician 03,PDAC,p10,supportive_meds,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p10,-1
+Physician 03,PDAC,p11,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p11,1
+Physician 03,PDAC,p11,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p11,0
+Physician 03,PDAC,p11,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p11,0
+Physician 03,PDAC,p11,genetic_results,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p11,-1
+Physician 03,PDAC,p11,imaging_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p11,1
+Physician 03,PDAC,p11,lab_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p11,1
+Physician 03,PDAC,p11,medication_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p11,1
+Physician 03,PDAC,p11,procedure_plan,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p11,-1
+Physician 03,PDAC,p11,recent_changes,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p11,0
+Physician 03,PDAC,p11,response,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p11,1
+Physician 03,PDAC,p11,stage,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p11,0
+Physician 03,PDAC,p11,supportive_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p11,1
+Physician 03,PDAC,p12,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p12,1
+Physician 03,PDAC,p12,distant_met,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p12,1
+Physician 03,PDAC,p12,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p12,0
+Physician 03,PDAC,p12,genetic_results,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p12,0
+Physician 03,PDAC,p12,imaging_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p12,0
+Physician 03,PDAC,p12,lab_plan,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p12,-1
+Physician 03,PDAC,p12,medication_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p12,0
+Physician 03,PDAC,p12,procedure_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p12,0
+Physician 03,PDAC,p12,recent_changes,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p12,1
+Physician 03,PDAC,p12,response,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p12,1
+Physician 03,PDAC,p12,stage,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p12,1
+Physician 03,PDAC,p12,supportive_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p12,1
+Physician 03,PDAC,p13,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p13,1
+Physician 03,PDAC,p13,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p13,0
+Physician 03,PDAC,p13,genetic_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p13,1
+Physician 03,PDAC,p13,genetic_results,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p13,1
+Physician 03,PDAC,p13,imaging_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p13,0
+Physician 03,PDAC,p13,lab_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p13,0
+Physician 03,PDAC,p13,medication_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p13,1
+Physician 03,PDAC,p13,procedure_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p13,0
+Physician 03,PDAC,p13,recent_changes,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p13,-1
+Physician 03,PDAC,p13,response,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p13,0
+Physician 03,PDAC,p13,stage,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p13,1
+Physician 03,PDAC,p13,supportive_meds,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p13,0
+Physician 03,PDAC,p14,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p14,1
+Physician 03,PDAC,p14,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p14,0
+Physician 03,PDAC,p14,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p14,0
+Physician 03,PDAC,p14,genetic_results,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p14,0
+Physician 03,PDAC,p14,imaging_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p14,0
+Physician 03,PDAC,p14,lab_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p14,1
+Physician 03,PDAC,p14,medication_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p14,1
+Physician 03,PDAC,p14,procedure_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p14,1
+Physician 03,PDAC,p14,recent_changes,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p14,0
+Physician 03,PDAC,p14,response,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p14,0
+Physician 03,PDAC,p14,stage,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p14,1
+Physician 03,PDAC,p14,supportive_meds,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p14,0
+Physician 03,PDAC,p15,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p15,1
+Physician 03,PDAC,p15,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p15,0
+Physician 03,PDAC,p15,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p15,0
+Physician 03,PDAC,p15,genetic_results,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p15,1
+Physician 03,PDAC,p15,imaging_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p15,0
+Physician 03,PDAC,p15,lab_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p15,0
+Physician 03,PDAC,p15,medication_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p15,1
+Physician 03,PDAC,p15,procedure_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p15,0
+Physician 03,PDAC,p15,recent_changes,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p15,1
+Physician 03,PDAC,p15,response,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p15,-1
+Physician 03,PDAC,p15,stage,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p15,0
+Physician 03,PDAC,p15,supportive_meds,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p15,0
+Physician 03,PDAC,p16,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p16,1
+Physician 03,PDAC,p16,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p16,0
+Physician 03,PDAC,p16,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p16,0
+Physician 03,PDAC,p16,genetic_results,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p16,0
+Physician 03,PDAC,p16,imaging_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p16,1
+Physician 03,PDAC,p16,lab_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p16,1
+Physician 03,PDAC,p16,medication_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p16,1
+Physician 03,PDAC,p16,procedure_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p16,0
+Physician 03,PDAC,p16,recent_changes,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p16,1
+Physician 03,PDAC,p16,response,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p16,-1
+Physician 03,PDAC,p16,stage,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p16,0
+Physician 03,PDAC,p16,supportive_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p16,1
+Physician 03,PDAC,p17,current_meds,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p17,-1
+Physician 03,PDAC,p17,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p17,0
+Physician 03,PDAC,p17,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p17,0
+Physician 03,PDAC,p17,genetic_results,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p17,0
+Physician 03,PDAC,p17,imaging_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p17,0
+Physician 03,PDAC,p17,lab_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p17,0
+Physician 03,PDAC,p17,medication_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p17,1
+Physician 03,PDAC,p17,procedure_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p17,0
+Physician 03,PDAC,p17,recent_changes,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p17,-1
+Physician 03,PDAC,p17,response,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p17,1
+Physician 03,PDAC,p17,stage,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p17,1
+Physician 03,PDAC,p17,supportive_meds,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p17,0
+Physician 03,PDAC,p18,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p18,1
+Physician 03,PDAC,p18,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p18,0
+Physician 03,PDAC,p18,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p18,0
+Physician 03,PDAC,p18,genetic_results,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p18,0
+Physician 03,PDAC,p18,imaging_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p18,1
+Physician 03,PDAC,p18,lab_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p18,1
+Physician 03,PDAC,p18,medication_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p18,1
+Physician 03,PDAC,p18,procedure_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p18,0
+Physician 03,PDAC,p18,recent_changes,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p18,1
+Physician 03,PDAC,p18,response,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p18,1
+Physician 03,PDAC,p18,stage,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p18,1
+Physician 03,PDAC,p18,supportive_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p18,1
+Physician 03,PDAC,p19,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p19,1
+Physician 03,PDAC,p19,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p19,0
+Physician 03,PDAC,p19,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p19,0
+Physician 03,PDAC,p19,genetic_results,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p19,0
+Physician 03,PDAC,p19,imaging_plan,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p19,-1
+Physician 03,PDAC,p19,lab_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p19,0
+Physician 03,PDAC,p19,medication_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p19,1
+Physician 03,PDAC,p19,procedure_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p19,0
+Physician 03,PDAC,p19,recent_changes,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p19,1
+Physician 03,PDAC,p19,response,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p19,1
+Physician 03,PDAC,p19,stage,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p19,0
+Physician 03,PDAC,p19,supportive_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p19,1
+Physician 03,PDAC,p2,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p2,1
+Physician 03,PDAC,p2,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p2,0
+Physician 03,PDAC,p2,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p2,0
+Physician 03,PDAC,p2,genetic_results,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p2,0
+Physician 03,PDAC,p2,imaging_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p2,0
+Physician 03,PDAC,p2,lab_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p2,1
+Physician 03,PDAC,p2,medication_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p2,1
+Physician 03,PDAC,p2,procedure_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p2,0
+Physician 03,PDAC,p2,recent_changes,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p2,0
+Physician 03,PDAC,p2,response,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p2,1
+Physician 03,PDAC,p2,stage,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p2,1
+Physician 03,PDAC,p2,supportive_meds,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p2,-1
+Physician 03,PDAC,p20,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p20,1
+Physician 03,PDAC,p20,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p20,0
+Physician 03,PDAC,p20,genetic_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p20,1
+Physician 03,PDAC,p20,genetic_results,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p20,0
+Physician 03,PDAC,p20,imaging_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p20,0
+Physician 03,PDAC,p20,lab_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p20,0
+Physician 03,PDAC,p20,medication_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p20,1
+Physician 03,PDAC,p20,procedure_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p20,1
+Physician 03,PDAC,p20,recent_changes,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p20,0
+Physician 03,PDAC,p20,response,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p20,0
+Physician 03,PDAC,p20,stage,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p20,1
+Physician 03,PDAC,p20,supportive_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p20,1
+Physician 03,PDAC,p3,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p3,1
+Physician 03,PDAC,p3,distant_met,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p3,-1
+Physician 03,PDAC,p3,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p3,0
+Physician 03,PDAC,p3,genetic_results,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p3,0
+Physician 03,PDAC,p3,imaging_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p3,0
+Physician 03,PDAC,p3,lab_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p3,1
+Physician 03,PDAC,p3,medication_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p3,1
+Physician 03,PDAC,p3,procedure_plan,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p3,-1
+Physician 03,PDAC,p3,recent_changes,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p3,0
+Physician 03,PDAC,p3,response,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p3,1
+Physician 03,PDAC,p3,stage,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p3,1
+Physician 03,PDAC,p3,supportive_meds,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p3,-1
+Physician 03,PDAC,p4,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p4,1
+Physician 03,PDAC,p4,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p4,0
+Physician 03,PDAC,p4,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p4,0
+Physician 03,PDAC,p4,genetic_results,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p4,1
+Physician 03,PDAC,p4,imaging_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p4,0
+Physician 03,PDAC,p4,lab_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p4,0
+Physician 03,PDAC,p4,medication_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p4,0
+Physician 03,PDAC,p4,procedure_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p4,0
+Physician 03,PDAC,p4,recent_changes,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p4,-1
+Physician 03,PDAC,p4,response,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p4,1
+Physician 03,PDAC,p4,stage,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p4,-1
+Physician 03,PDAC,p4,supportive_meds,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p4,-1
+Physician 03,PDAC,p5,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p5,1
+Physician 03,PDAC,p5,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p5,0
+Physician 03,PDAC,p5,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p5,0
+Physician 03,PDAC,p5,genetic_results,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p5,0
+Physician 03,PDAC,p5,imaging_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p5,0
+Physician 03,PDAC,p5,lab_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p5,1
+Physician 03,PDAC,p5,medication_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p5,1
+Physician 03,PDAC,p5,procedure_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p5,0
+Physician 03,PDAC,p5,recent_changes,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p5,1
+Physician 03,PDAC,p5,response,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p5,1
+Physician 03,PDAC,p5,stage,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p5,0
+Physician 03,PDAC,p5,supportive_meds,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p5,-1
+Physician 03,PDAC,p6,current_meds,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p6,0
+Physician 03,PDAC,p6,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p6,0
+Physician 03,PDAC,p6,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p6,0
+Physician 03,PDAC,p6,genetic_results,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p6,0
+Physician 03,PDAC,p6,imaging_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p6,0
+Physician 03,PDAC,p6,lab_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p6,0
+Physician 03,PDAC,p6,medication_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p6,0
+Physician 03,PDAC,p6,procedure_plan,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p6,-1
+Physician 03,PDAC,p6,recent_changes,B,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p6,-1
+Physician 03,PDAC,p6,response,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p6,1
+Physician 03,PDAC,p6,stage,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p6,1
+Physician 03,PDAC,p6,supportive_meds,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p6,0
+Physician 03,PDAC,p7,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p7,1
+Physician 03,PDAC,p7,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p7,0
+Physician 03,PDAC,p7,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p7,0
+Physician 03,PDAC,p7,genetic_results,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p7,0
+Physician 03,PDAC,p7,imaging_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p7,0
+Physician 03,PDAC,p7,lab_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p7,0
+Physician 03,PDAC,p7,medication_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p7,0
+Physician 03,PDAC,p7,procedure_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p7,0
+Physician 03,PDAC,p7,recent_changes,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p7,0
+Physician 03,PDAC,p7,response,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p7,1
+Physician 03,PDAC,p7,stage,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p7,1
+Physician 03,PDAC,p7,supportive_meds,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p7,0
+Physician 03,PDAC,p8,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p8,1
+Physician 03,PDAC,p8,distant_met,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p8,1
+Physician 03,PDAC,p8,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p8,0
+Physician 03,PDAC,p8,genetic_results,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p8,1
+Physician 03,PDAC,p8,imaging_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p8,0
+Physician 03,PDAC,p8,lab_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p8,0
+Physician 03,PDAC,p8,medication_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p8,1
+Physician 03,PDAC,p8,procedure_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p8,0
+Physician 03,PDAC,p8,recent_changes,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p8,0
+Physician 03,PDAC,p8,response,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p8,1
+Physician 03,PDAC,p8,stage,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p8,1
+Physician 03,PDAC,p8,supportive_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p8,1
+Physician 03,PDAC,p9,current_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p9,1
+Physician 03,PDAC,p9,distant_met,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p9,0
+Physician 03,PDAC,p9,genetic_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p9,0
+Physician 03,PDAC,p9,genetic_results,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p9,0
+Physician 03,PDAC,p9,imaging_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p9,0
+Physician 03,PDAC,p9,lab_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p9,0
+Physician 03,PDAC,p9,medication_plan,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p9,1
+Physician 03,PDAC,p9,procedure_plan,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p9,0
+Physician 03,PDAC,p9,recent_changes,TIE,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p9,0
+Physician 03,PDAC,p9,response,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p9,1
+Physician 03,PDAC,p9,stage,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p9,1
+Physician 03,PDAC,p9,supportive_meds,A,bolun_pdac_blind_scores_and_letter_selection_20261006.xlsx,p9,1
+Physician 04,Breast cancer,b1,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b1,1
+Physician 04,Breast cancer,b1,distant_met,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b1,1
+Physician 04,Breast cancer,b1,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 04,Breast cancer,b1,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 04,Breast cancer,b1,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 04,Breast cancer,b1,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 04,Breast cancer,b1,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b1,1
+Physician 04,Breast cancer,b1,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 04,Breast cancer,b1,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 04,Breast cancer,b1,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 04,Breast cancer,b1,stage,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b1,1
+Physician 04,Breast cancer,b1,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b1,0
+Physician 04,Breast cancer,b1,type_receptor,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b1,1
+Physician 04,Breast cancer,b10,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b10,1
+Physician 04,Breast cancer,b10,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 04,Breast cancer,b10,genetic_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b10,1
+Physician 04,Breast cancer,b10,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 04,Breast cancer,b10,imaging_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b10,-1
+Physician 04,Breast cancer,b10,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 04,Breast cancer,b10,medication_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b10,-1
+Physician 04,Breast cancer,b10,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 04,Breast cancer,b10,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 04,Breast cancer,b10,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 04,Breast cancer,b10,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 04,Breast cancer,b10,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 04,Breast cancer,b10,type_receptor,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b10,0
+Physician 04,Breast cancer,b11,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b11,1
+Physician 04,Breast cancer,b11,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 04,Breast cancer,b11,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 04,Breast cancer,b11,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 04,Breast cancer,b11,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 04,Breast cancer,b11,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 04,Breast cancer,b11,medication_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 04,Breast cancer,b11,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 04,Breast cancer,b11,recent_changes,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b11,1
+Physician 04,Breast cancer,b11,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 04,Breast cancer,b11,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 04,Breast cancer,b11,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b11,0
+Physician 04,Breast cancer,b11,type_receptor,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b11,1
+Physician 04,Breast cancer,b12,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b12,1
+Physician 04,Breast cancer,b12,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 04,Breast cancer,b12,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 04,Breast cancer,b12,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 04,Breast cancer,b12,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 04,Breast cancer,b12,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 04,Breast cancer,b12,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b12,1
+Physician 04,Breast cancer,b12,procedure_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b12,-1
+Physician 04,Breast cancer,b12,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 04,Breast cancer,b12,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 04,Breast cancer,b12,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 04,Breast cancer,b12,supportive_meds,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b12,-1
+Physician 04,Breast cancer,b12,type_receptor,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b12,0
+Physician 04,Breast cancer,b13,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b13,1
+Physician 04,Breast cancer,b13,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 04,Breast cancer,b13,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 04,Breast cancer,b13,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 04,Breast cancer,b13,imaging_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b13,1
+Physician 04,Breast cancer,b13,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 04,Breast cancer,b13,medication_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 04,Breast cancer,b13,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 04,Breast cancer,b13,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 04,Breast cancer,b13,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 04,Breast cancer,b13,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 04,Breast cancer,b13,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 04,Breast cancer,b13,type_receptor,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b13,0
+Physician 04,Breast cancer,b14,current_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 04,Breast cancer,b14,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 04,Breast cancer,b14,genetic_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b14,-1
+Physician 04,Breast cancer,b14,genetic_results,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b14,1
+Physician 04,Breast cancer,b14,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 04,Breast cancer,b14,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 04,Breast cancer,b14,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b14,1
+Physician 04,Breast cancer,b14,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 04,Breast cancer,b14,recent_changes,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b14,1
+Physician 04,Breast cancer,b14,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 04,Breast cancer,b14,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 04,Breast cancer,b14,supportive_meds,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b14,-1
+Physician 04,Breast cancer,b14,type_receptor,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b14,0
+Physician 04,Breast cancer,b15,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b15,1
+Physician 04,Breast cancer,b15,distant_met,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b15,-1
+Physician 04,Breast cancer,b15,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b15,0
+Physician 04,Breast cancer,b15,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b15,0
+Physician 04,Breast cancer,b15,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b15,0
+Physician 04,Breast cancer,b15,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b15,0
+Physician 04,Breast cancer,b15,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b15,1
+Physician 04,Breast cancer,b15,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b15,0
+Physician 04,Breast cancer,b15,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b15,0
+Physician 04,Breast cancer,b15,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b15,0
+Physician 04,Breast cancer,b15,stage,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b15,1
+Physician 04,Breast cancer,b15,supportive_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b15,1
+Physician 04,Breast cancer,b15,type_receptor,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b15,1
+Physician 04,Breast cancer,b16,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b16,1
+Physician 04,Breast cancer,b16,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 04,Breast cancer,b16,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 04,Breast cancer,b16,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 04,Breast cancer,b16,imaging_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b16,-1
+Physician 04,Breast cancer,b16,lab_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b16,-1
+Physician 04,Breast cancer,b16,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b16,1
+Physician 04,Breast cancer,b16,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 04,Breast cancer,b16,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 04,Breast cancer,b16,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 04,Breast cancer,b16,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 04,Breast cancer,b16,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 04,Breast cancer,b16,type_receptor,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b16,0
+Physician 04,Breast cancer,b17,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b17,1
+Physician 04,Breast cancer,b17,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 04,Breast cancer,b17,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 04,Breast cancer,b17,genetic_results,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b17,1
+Physician 04,Breast cancer,b17,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 04,Breast cancer,b17,lab_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b17,-1
+Physician 04,Breast cancer,b17,medication_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 04,Breast cancer,b17,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 04,Breast cancer,b17,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 04,Breast cancer,b17,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 04,Breast cancer,b17,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 04,Breast cancer,b17,supportive_meds,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b17,-1
+Physician 04,Breast cancer,b17,type_receptor,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b17,0
+Physician 04,Breast cancer,b18,current_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 04,Breast cancer,b18,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 04,Breast cancer,b18,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 04,Breast cancer,b18,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 04,Breast cancer,b18,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 04,Breast cancer,b18,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 04,Breast cancer,b18,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b18,1
+Physician 04,Breast cancer,b18,procedure_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b18,-1
+Physician 04,Breast cancer,b18,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 04,Breast cancer,b18,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 04,Breast cancer,b18,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 04,Breast cancer,b18,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b18,0
+Physician 04,Breast cancer,b18,type_receptor,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b18,-1
+Physician 04,Breast cancer,b19,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b19,1
+Physician 04,Breast cancer,b19,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b19,0
+Physician 04,Breast cancer,b19,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b19,0
+Physician 04,Breast cancer,b19,genetic_results,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b19,1
+Physician 04,Breast cancer,b19,imaging_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b19,1
+Physician 04,Breast cancer,b19,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b19,0
+Physician 04,Breast cancer,b19,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b19,1
+Physician 04,Breast cancer,b19,procedure_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b19,1
+Physician 04,Breast cancer,b19,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b19,0
+Physician 04,Breast cancer,b19,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b19,0
+Physician 04,Breast cancer,b19,stage,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b19,1
+Physician 04,Breast cancer,b19,supportive_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b19,1
+Physician 04,Breast cancer,b19,type_receptor,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b19,1
+Physician 04,Breast cancer,b2,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b2,1
+Physician 04,Breast cancer,b2,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 04,Breast cancer,b2,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 04,Breast cancer,b2,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 04,Breast cancer,b2,imaging_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b2,-1
+Physician 04,Breast cancer,b2,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 04,Breast cancer,b2,medication_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 04,Breast cancer,b2,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 04,Breast cancer,b2,recent_changes,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b2,1
+Physician 04,Breast cancer,b2,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 04,Breast cancer,b2,stage,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b2,1
+Physician 04,Breast cancer,b2,supportive_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b2,1
+Physician 04,Breast cancer,b2,type_receptor,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b2,0
+Physician 04,Breast cancer,b20,current_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 04,Breast cancer,b20,distant_met,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b20,-1
+Physician 04,Breast cancer,b20,genetic_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b20,-1
+Physician 04,Breast cancer,b20,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 04,Breast cancer,b20,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 04,Breast cancer,b20,lab_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b20,1
+Physician 04,Breast cancer,b20,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b20,1
+Physician 04,Breast cancer,b20,procedure_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b20,1
+Physician 04,Breast cancer,b20,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 04,Breast cancer,b20,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 04,Breast cancer,b20,stage,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b20,1
+Physician 04,Breast cancer,b20,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 04,Breast cancer,b20,type_receptor,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b20,0
+Physician 04,Breast cancer,b3,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b3,1
+Physician 04,Breast cancer,b3,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 04,Breast cancer,b3,genetic_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b3,-1
+Physician 04,Breast cancer,b3,genetic_results,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b3,-1
+Physician 04,Breast cancer,b3,imaging_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b3,-1
+Physician 04,Breast cancer,b3,lab_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b3,1
+Physician 04,Breast cancer,b3,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b3,1
+Physician 04,Breast cancer,b3,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 04,Breast cancer,b3,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 04,Breast cancer,b3,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 04,Breast cancer,b3,stage,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b3,-1
+Physician 04,Breast cancer,b3,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 04,Breast cancer,b3,type_receptor,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b3,0
+Physician 04,Breast cancer,b4,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b4,1
+Physician 04,Breast cancer,b4,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 04,Breast cancer,b4,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 04,Breast cancer,b4,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 04,Breast cancer,b4,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 04,Breast cancer,b4,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 04,Breast cancer,b4,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b4,1
+Physician 04,Breast cancer,b4,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 04,Breast cancer,b4,recent_changes,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b4,1
+Physician 04,Breast cancer,b4,response,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b4,1
+Physician 04,Breast cancer,b4,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 04,Breast cancer,b4,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 04,Breast cancer,b4,type_receptor,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b4,0
+Physician 04,Breast cancer,b5,current_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 04,Breast cancer,b5,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 04,Breast cancer,b5,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 04,Breast cancer,b5,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 04,Breast cancer,b5,imaging_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b5,1
+Physician 04,Breast cancer,b5,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 04,Breast cancer,b5,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b5,1
+Physician 04,Breast cancer,b5,procedure_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b5,-1
+Physician 04,Breast cancer,b5,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 04,Breast cancer,b5,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 04,Breast cancer,b5,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 04,Breast cancer,b5,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b5,0
+Physician 04,Breast cancer,b5,type_receptor,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b5,1
+Physician 04,Breast cancer,b6,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b6,1
+Physician 04,Breast cancer,b6,distant_met,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b6,1
+Physician 04,Breast cancer,b6,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b6,0
+Physician 04,Breast cancer,b6,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b6,0
+Physician 04,Breast cancer,b6,imaging_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b6,1
+Physician 04,Breast cancer,b6,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b6,0
+Physician 04,Breast cancer,b6,medication_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b6,0
+Physician 04,Breast cancer,b6,procedure_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b6,-1
+Physician 04,Breast cancer,b6,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b6,0
+Physician 04,Breast cancer,b6,response,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b6,-1
+Physician 04,Breast cancer,b6,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b6,0
+Physician 04,Breast cancer,b6,supportive_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b6,1
+Physician 04,Breast cancer,b6,type_receptor,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b6,0
+Physician 04,Breast cancer,b7,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b7,1
+Physician 04,Breast cancer,b7,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b7,0
+Physician 04,Breast cancer,b7,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b7,0
+Physician 04,Breast cancer,b7,genetic_results,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b7,1
+Physician 04,Breast cancer,b7,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b7,0
+Physician 04,Breast cancer,b7,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b7,0
+Physician 04,Breast cancer,b7,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b7,1
+Physician 04,Breast cancer,b7,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b7,0
+Physician 04,Breast cancer,b7,recent_changes,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b7,1
+Physician 04,Breast cancer,b7,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b7,0
+Physician 04,Breast cancer,b7,stage,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b7,1
+Physician 04,Breast cancer,b7,supportive_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b7,1
+Physician 04,Breast cancer,b7,type_receptor,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b7,0
+Physician 04,Breast cancer,b8,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b8,1
+Physician 04,Breast cancer,b8,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 04,Breast cancer,b8,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 04,Breast cancer,b8,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 04,Breast cancer,b8,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 04,Breast cancer,b8,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 04,Breast cancer,b8,medication_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 04,Breast cancer,b8,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 04,Breast cancer,b8,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 04,Breast cancer,b8,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 04,Breast cancer,b8,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 04,Breast cancer,b8,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b8,0
+Physician 04,Breast cancer,b8,type_receptor,B,zhengrui_breast_pdac_blind_scores_20261005.csv,b8,-1
+Physician 04,Breast cancer,b9,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b9,1
+Physician 04,Breast cancer,b9,distant_met,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b9,1
+Physician 04,Breast cancer,b9,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 04,Breast cancer,b9,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 04,Breast cancer,b9,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 04,Breast cancer,b9,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 04,Breast cancer,b9,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b9,1
+Physician 04,Breast cancer,b9,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 04,Breast cancer,b9,recent_changes,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b9,1
+Physician 04,Breast cancer,b9,response,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b9,1
+Physician 04,Breast cancer,b9,stage,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b9,1
+Physician 04,Breast cancer,b9,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,b9,0
+Physician 04,Breast cancer,b9,type_receptor,A,zhengrui_breast_pdac_blind_scores_20261005.csv,b9,1
+Physician 04,PDAC,p1,current_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 04,PDAC,p1,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 04,PDAC,p1,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 04,PDAC,p1,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 04,PDAC,p1,imaging_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p1,1
+Physician 04,PDAC,p1,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 04,PDAC,p1,medication_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 04,PDAC,p1,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p1,0
+Physician 04,PDAC,p1,recent_changes,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p1,1
+Physician 04,PDAC,p1,response,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p1,-1
+Physician 04,PDAC,p1,stage,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p1,1
+Physician 04,PDAC,p1,supportive_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p1,1
+Physician 04,PDAC,p10,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p10,1
+Physician 04,PDAC,p10,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 04,PDAC,p10,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 04,PDAC,p10,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 04,PDAC,p10,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 04,PDAC,p10,lab_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p10,-1
+Physician 04,PDAC,p10,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p10,1
+Physician 04,PDAC,p10,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 04,PDAC,p10,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 04,PDAC,p10,response,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p10,-1
+Physician 04,PDAC,p10,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 04,PDAC,p10,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p10,0
+Physician 04,PDAC,p11,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p11,1
+Physician 04,PDAC,p11,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p11,0
+Physician 04,PDAC,p11,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p11,0
+Physician 04,PDAC,p11,genetic_results,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p11,1
+Physician 04,PDAC,p11,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p11,0
+Physician 04,PDAC,p11,lab_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p11,-1
+Physician 04,PDAC,p11,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p11,1
+Physician 04,PDAC,p11,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p11,0
+Physician 04,PDAC,p11,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p11,0
+Physician 04,PDAC,p11,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p11,0
+Physician 04,PDAC,p11,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p11,0
+Physician 04,PDAC,p11,supportive_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p11,1
+Physician 04,PDAC,p12,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p12,1
+Physician 04,PDAC,p12,distant_met,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p12,1
+Physician 04,PDAC,p12,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p12,0
+Physician 04,PDAC,p12,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p12,0
+Physician 04,PDAC,p12,imaging_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p12,1
+Physician 04,PDAC,p12,lab_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p12,1
+Physician 04,PDAC,p12,medication_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p12,-1
+Physician 04,PDAC,p12,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p12,0
+Physician 04,PDAC,p12,recent_changes,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p12,1
+Physician 04,PDAC,p12,response,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p12,1
+Physician 04,PDAC,p12,stage,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p12,1
+Physician 04,PDAC,p12,supportive_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p12,1
+Physician 04,PDAC,p13,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p13,1
+Physician 04,PDAC,p13,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p13,0
+Physician 04,PDAC,p13,genetic_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p13,1
+Physician 04,PDAC,p13,genetic_results,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p13,-1
+Physician 04,PDAC,p13,imaging_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p13,-1
+Physician 04,PDAC,p13,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p13,0
+Physician 04,PDAC,p13,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p13,1
+Physician 04,PDAC,p13,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p13,0
+Physician 04,PDAC,p13,recent_changes,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p13,-1
+Physician 04,PDAC,p13,response,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p13,-1
+Physician 04,PDAC,p13,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p13,0
+Physician 04,PDAC,p13,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p13,0
+Physician 04,PDAC,p14,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p14,1
+Physician 04,PDAC,p14,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 04,PDAC,p14,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 04,PDAC,p14,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 04,PDAC,p14,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 04,PDAC,p14,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 04,PDAC,p14,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p14,1
+Physician 04,PDAC,p14,procedure_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p14,1
+Physician 04,PDAC,p14,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 04,PDAC,p14,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 04,PDAC,p14,stage,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p14,1
+Physician 04,PDAC,p14,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p14,0
+Physician 04,PDAC,p15,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p15,1
+Physician 04,PDAC,p15,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 04,PDAC,p15,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 04,PDAC,p15,genetic_results,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p15,1
+Physician 04,PDAC,p15,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 04,PDAC,p15,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 04,PDAC,p15,medication_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 04,PDAC,p15,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 04,PDAC,p15,recent_changes,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p15,-1
+Physician 04,PDAC,p15,response,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p15,-1
+Physician 04,PDAC,p15,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 04,PDAC,p15,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p15,0
+Physician 04,PDAC,p16,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p16,1
+Physician 04,PDAC,p16,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p16,0
+Physician 04,PDAC,p16,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p16,0
+Physician 04,PDAC,p16,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p16,0
+Physician 04,PDAC,p16,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p16,0
+Physician 04,PDAC,p16,lab_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p16,1
+Physician 04,PDAC,p16,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p16,1
+Physician 04,PDAC,p16,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p16,0
+Physician 04,PDAC,p16,recent_changes,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p16,1
+Physician 04,PDAC,p16,response,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p16,-1
+Physician 04,PDAC,p16,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p16,0
+Physician 04,PDAC,p16,supportive_meds,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p16,-1
+Physician 04,PDAC,p17,current_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 04,PDAC,p17,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 04,PDAC,p17,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 04,PDAC,p17,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 04,PDAC,p17,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 04,PDAC,p17,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 04,PDAC,p17,medication_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 04,PDAC,p17,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 04,PDAC,p17,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 04,PDAC,p17,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 04,PDAC,p17,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 04,PDAC,p17,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p17,0
+Physician 04,PDAC,p18,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p18,1
+Physician 04,PDAC,p18,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p18,0
+Physician 04,PDAC,p18,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p18,0
+Physician 04,PDAC,p18,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p18,0
+Physician 04,PDAC,p18,imaging_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p18,1
+Physician 04,PDAC,p18,lab_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p18,-1
+Physician 04,PDAC,p18,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p18,1
+Physician 04,PDAC,p18,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p18,0
+Physician 04,PDAC,p18,recent_changes,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p18,1
+Physician 04,PDAC,p18,response,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p18,1
+Physician 04,PDAC,p18,stage,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p18,1
+Physician 04,PDAC,p18,supportive_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p18,1
+Physician 04,PDAC,p19,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p19,1
+Physician 04,PDAC,p19,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 04,PDAC,p19,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 04,PDAC,p19,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 04,PDAC,p19,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 04,PDAC,p19,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 04,PDAC,p19,medication_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 04,PDAC,p19,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 04,PDAC,p19,recent_changes,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p19,1
+Physician 04,PDAC,p19,response,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p19,1
+Physician 04,PDAC,p19,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 04,PDAC,p19,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p19,0
+Physician 04,PDAC,p2,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p2,1
+Physician 04,PDAC,p2,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p2,0
+Physician 04,PDAC,p2,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p2,0
+Physician 04,PDAC,p2,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p2,0
+Physician 04,PDAC,p2,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p2,0
+Physician 04,PDAC,p2,lab_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p2,-1
+Physician 04,PDAC,p2,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p2,1
+Physician 04,PDAC,p2,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p2,0
+Physician 04,PDAC,p2,recent_changes,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p2,1
+Physician 04,PDAC,p2,response,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p2,1
+Physician 04,PDAC,p2,stage,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p2,1
+Physician 04,PDAC,p2,supportive_meds,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p2,-1
+Physician 04,PDAC,p20,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p20,1
+Physician 04,PDAC,p20,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 04,PDAC,p20,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 04,PDAC,p20,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 04,PDAC,p20,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 04,PDAC,p20,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 04,PDAC,p20,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p20,1
+Physician 04,PDAC,p20,procedure_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p20,1
+Physician 04,PDAC,p20,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 04,PDAC,p20,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 04,PDAC,p20,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p20,0
+Physician 04,PDAC,p20,supportive_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p20,1
+Physician 04,PDAC,p3,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p3,1
+Physician 04,PDAC,p3,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p3,0
+Physician 04,PDAC,p3,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p3,0
+Physician 04,PDAC,p3,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p3,0
+Physician 04,PDAC,p3,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p3,0
+Physician 04,PDAC,p3,lab_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p3,-1
+Physician 04,PDAC,p3,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p3,1
+Physician 04,PDAC,p3,procedure_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p3,-1
+Physician 04,PDAC,p3,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p3,0
+Physician 04,PDAC,p3,response,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p3,1
+Physician 04,PDAC,p3,stage,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p3,1
+Physician 04,PDAC,p3,supportive_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p3,1
+Physician 04,PDAC,p4,current_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 04,PDAC,p4,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 04,PDAC,p4,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 04,PDAC,p4,genetic_results,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p4,-1
+Physician 04,PDAC,p4,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 04,PDAC,p4,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 04,PDAC,p4,medication_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 04,PDAC,p4,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 04,PDAC,p4,recent_changes,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p4,-1
+Physician 04,PDAC,p4,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 04,PDAC,p4,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 04,PDAC,p4,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p4,0
+Physician 04,PDAC,p5,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p5,1
+Physician 04,PDAC,p5,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 04,PDAC,p5,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 04,PDAC,p5,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 04,PDAC,p5,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 04,PDAC,p5,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 04,PDAC,p5,medication_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 04,PDAC,p5,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 04,PDAC,p5,recent_changes,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p5,-1
+Physician 04,PDAC,p5,response,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 04,PDAC,p5,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p5,0
+Physician 04,PDAC,p5,supportive_meds,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p5,-1
+Physician 04,PDAC,p6,current_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 04,PDAC,p6,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 04,PDAC,p6,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 04,PDAC,p6,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 04,PDAC,p6,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 04,PDAC,p6,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 04,PDAC,p6,medication_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 04,PDAC,p6,procedure_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p6,1
+Physician 04,PDAC,p6,recent_changes,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p6,-1
+Physician 04,PDAC,p6,response,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p6,1
+Physician 04,PDAC,p6,stage,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p6,-1
+Physician 04,PDAC,p6,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p6,0
+Physician 04,PDAC,p7,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p7,1
+Physician 04,PDAC,p7,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 04,PDAC,p7,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 04,PDAC,p7,genetic_results,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 04,PDAC,p7,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 04,PDAC,p7,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 04,PDAC,p7,medication_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 04,PDAC,p7,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 04,PDAC,p7,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 04,PDAC,p7,response,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p7,-1
+Physician 04,PDAC,p7,stage,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p7,1
+Physician 04,PDAC,p7,supportive_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p7,0
+Physician 04,PDAC,p8,current_meds,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p8,0
+Physician 04,PDAC,p8,distant_met,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p8,1
+Physician 04,PDAC,p8,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p8,0
+Physician 04,PDAC,p8,genetic_results,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p8,1
+Physician 04,PDAC,p8,imaging_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p8,-1
+Physician 04,PDAC,p8,lab_plan,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p8,-1
+Physician 04,PDAC,p8,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p8,1
+Physician 04,PDAC,p8,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p8,0
+Physician 04,PDAC,p8,recent_changes,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p8,0
+Physician 04,PDAC,p8,response,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p8,1
+Physician 04,PDAC,p8,stage,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p8,1
+Physician 04,PDAC,p8,supportive_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p8,1
+Physician 04,PDAC,p9,current_meds,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p9,1
+Physician 04,PDAC,p9,distant_met,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 04,PDAC,p9,genetic_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 04,PDAC,p9,genetic_results,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p9,1
+Physician 04,PDAC,p9,imaging_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 04,PDAC,p9,lab_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 04,PDAC,p9,medication_plan,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p9,1
+Physician 04,PDAC,p9,procedure_plan,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 04,PDAC,p9,recent_changes,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p9,1
+Physician 04,PDAC,p9,response,A,zhengrui_breast_pdac_blind_scores_20261005.csv,p9,1
+Physician 04,PDAC,p9,stage,TIE,zhengrui_breast_pdac_blind_scores_20261005.csv,p9,0
+Physician 04,PDAC,p9,supportive_meds,B,zhengrui_breast_pdac_blind_scores_20261005.csv,p9,-1
