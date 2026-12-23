@@ -24,7 +24,7 @@ A. MAIN FOUR-PHYSICIAN EVALUATION
 A.1 LEGACY JSON BASELINE
 ========================
 SOURCE: baseline_extraction.py at Git commit 8665e06b872e4c164bed8cac562cc7c17201ae5b
-SOURCE LINES: 45-120
+SOURCE LINES AT HISTORICAL COMMIT: 37-112
 SOURCE BLOB SHA-256: c1111fe0d19627da36e8899dbd49e30278860ebb3c2540cc8df398d96ddfbb41
 ROLE: user message passed to VLLMClient.chat_generate
 RUNTIME VARIABLES: NOTE_TEXT
@@ -1617,11 +1617,12 @@ END PROMPT
 A.13 PHYSICIAN BLINDED INTERFACE GENERAL INSTRUCTIONS
 =====================================================
 SOURCE: results/extraction_comparison/build_scoring_blind.py
-SOURCE LINES: 23-28, 250-285
+SOURCE LINES: 23-28, 50, 71-74, 250-285
 SOURCE FILE SHA-256: 602f2bb10ae643cf8197cf662019d3b2e637ae5ead97cbc177c292e2daa0fd3b
 ROLE: human evaluator interface text, not a model role
 RUNTIME VARIABLES: total required-question count in progress display only; no runtime note text is reproduced here
-ARTIFACT NOTE: visible wording reconstructed from the exact static HTML source; formatting tags removed
+ARTIFACT NOTE: visible wording reconstructed from the exact static HTML source; UI wrapper elements removed; inline <b> emphasis preserved
+REPEATED DISPLAY NOTE: source line 267 shows the same extraction-not-summary reminder again in the sticky interface bar; it is not repeated below because its instruction is already preserved in the general and per-question reminders
 CONTENT STATUS: CODE-RECONSTRUCTED STATIC TEMPLATE
 BEGIN PROMPT
 Two automated systems, A and B, each extracted structured fields from the same clinical note. They are shown side by side without revealing which system is which. Please judge, for each field, which extraction is better.
@@ -1925,9 +1926,12 @@ END PROMPT
 
 B.2 MATCHED BASELINE RUNTIME ASSEMBLY TEMPLATE
 ==============================================
-SOURCE: baseline_extraction.py
-SOURCE LINES: 138-173 and vllm_pipeline/vllm_client.py lines 51-64
-SOURCE FILE SHA-256: 7e054b2b7fba439959c754ebb51b06c884c45ca5efa751392843f77075d238cc
+SOURCE 1: baseline_extraction.py
+SOURCE 1 LINES: 138-173
+SOURCE 1 FILE SHA-256: 7e054b2b7fba439959c754ebb51b06c884c45ca5efa751392843f77075d238cc
+SOURCE 2: vllm_pipeline/vllm_client.py
+SOURCE 2 LINES: 51-64
+SOURCE 2 FILE SHA-256: 2d124f1d7a19509411e35f250b8d3f2acdf368460d10eeebfdeb33e2fd0bd8aa
 ROLE: user message in OpenAI-compatible chat completion; no system or assistant seed message
 RUNTIME VARIABLES: contract.instructions; cancer_type; merged field definitions; output_schema; NOTE_TEXT
 CONTENT STATUS: CODE-RECONSTRUCTED STATIC TEMPLATE
