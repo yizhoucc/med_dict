@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build and validate the numeric-only regional-metastasis-excluded manuscript."""
+"""Build and validate the regional-metastasis-excluded manuscript."""
 
 from __future__ import annotations
 
@@ -39,6 +39,31 @@ SUPPLEMENTARY_TABLE_S1_RETAINED_FIELDS = [
     "Breast cancer type and receptors",
     "Completed molecular or genetic results",
 ]
+
+SUPPLEMENTARY_TABLE_S2_NUMBERS = (7, 8)
+SUPPLEMENTARY_TABLE_S2_REMOVED_LABEL = "Q4  Metastasis (incl. regional)"
+SUPPLEMENTARY_TABLE_S2_LABEL_REPLACEMENTS = [
+    ("Q5  Treatment response", "Q4  Treatment response"),
+    ("Q6  Type / receptors (ER/PR/HER2)", "Q5  Type / receptors (ER/PR/HER2)"),
+    ("Q7  Molecular / genetic results", "Q6  Molecular / genetic results"),
+    ("Q8  Genetic testing plan", "Q7  Genetic testing plan"),
+    ("Q9  Supportive medications", "Q8  Supportive medications"),
+    ("Q10  Procedure plan", "Q9  Procedure plan"),
+    ("Q11  Imaging plan", "Q10  Imaging plan"),
+    ("Q12  Lab plan", "Q11  Lab plan"),
+    ("Q13  Medication plan", "Q12  Medication plan"),
+    ("Q14  Recent treatment changes", "Q13  Recent treatment changes"),
+]
+SUPPLEMENTARY_TABLE_S2_FINAL_LABELS = [
+    "Q1  Current medications",
+    "Q2  Cancer stage",
+    "Q3  Distant metastasis",
+    *(new for _old, new in SUPPLEMENTARY_TABLE_S2_LABEL_REPLACEMENTS),
+]
+SUPPLEMENTARY_TABLE_S2_NOTE_OLD = "All 14 required fields are shown in their original order"
+SUPPLEMENTARY_TABLE_S2_NOTE_NEW = (
+    "The 13 breast cancer fields included in the analysis are shown in their original order"
+)
 
 NS = {
     "w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
@@ -351,6 +376,53 @@ def remove_supplementary_table_s1_regional_row(root: etree._Element) -> str:
     return "TABLE 6: removed " + " | ".join(SUPPLEMENTARY_TABLE_S1_REGIONAL_ROW)
 
 
+def supplementary_table_s2_rows(root: etree._Element) -> list[etree._Element]:
+    tables = root.xpath(".//w:tbl", namespaces=NS)
+    if len(tables) != 10:
+        raise ValueError(f"Expected 10 tables; found {len(tables)}")
+    rows: list[etree._Element] = []
+    for table_number in SUPPLEMENTARY_TABLE_S2_NUMBERS:
+        table_rows_xml = tables[table_number - 1].xpath("./w:tr", namespaces=NS)
+        if not table_rows_xml:
+            raise ValueError(f"Supplementary Table S2 part {table_number} has no rows")
+        header = [cell_text(cell) for cell in table_rows_xml[0].xpath("./w:tc", namespaces=NS)]
+        if header != ["Extraction field", "System A", "System B"]:
+            raise ValueError(f"Unexpected Supplementary Table S2 header in table {table_number}: {header!r}")
+        rows.extend(table_rows_xml[1:])
+    return rows
+
+
+def update_supplementary_table_s2_breast_interface(root: etree._Element) -> list[str]:
+    rows = supplementary_table_s2_rows(root)
+    by_label = {
+        cell_text(row.xpath("./w:tc", namespaces=NS)[0]): row
+        for row in rows
+    }
+    if len(by_label) != len(rows):
+        raise ValueError("Supplementary Table S2 contains duplicate extraction-field labels")
+
+    removed = by_label.get(SUPPLEMENTARY_TABLE_S2_REMOVED_LABEL)
+    if removed is None:
+        raise ValueError("Supplementary Table S2 regional-metastasis row was not found")
+    removed.getparent().remove(removed)
+
+    changes = [f"S2: removed {SUPPLEMENTARY_TABLE_S2_REMOVED_LABEL}"]
+    for old, new in SUPPLEMENTARY_TABLE_S2_LABEL_REPLACEMENTS:
+        row = by_label.get(old)
+        if row is None:
+            raise ValueError(f"Supplementary Table S2 row was not found: {old}")
+        field_cell = row.xpath("./w:tc", namespaces=NS)[0]
+        patch_visible_text(field_cell, old, new, 1)
+        changes.append(f"S2: {old} => {new}")
+
+    note = find_paragraph(root, SUPPLEMENTARY_TABLE_S2_NOTE_OLD)
+    patch_visible_text(note, SUPPLEMENTARY_TABLE_S2_NOTE_OLD, SUPPLEMENTARY_TABLE_S2_NOTE_NEW, 1)
+    changes.append(
+        f"S2 note: {SUPPLEMENTARY_TABLE_S2_NOTE_OLD} => {SUPPLEMENTARY_TABLE_S2_NOTE_NEW}"
+    )
+    return changes
+
+
 def apply_authorized_wording_updates(root: etree._Element) -> list[str]:
     changes: list[str] = []
     for needle, replacements in WORDING_PATCHES:
@@ -367,6 +439,7 @@ def patch_document_xml(
     *,
     remove_s1_regional_row: bool = True,
     apply_wording_updates: bool = True,
+    update_s2_breast_interface: bool = True,
 ) -> tuple[bytes, list[str]]:
     root = etree.fromstring(data)
     changes: list[str] = []
@@ -400,6 +473,9 @@ def patch_document_xml(
 
     if apply_wording_updates:
         changes.extend(apply_authorized_wording_updates(root))
+
+    if update_s2_breast_interface:
+        changes.extend(update_supplementary_table_s2_breast_interface(root))
 
     return (
         etree.tostring(root, xml_declaration=True, encoding="UTF-8", standalone=True),
@@ -529,15 +605,18 @@ def validate() -> list[tuple[str, str, str]]:
             source_document_xml,
             remove_s1_regional_row=False,
             apply_wording_updates=False,
+            update_s2_breast_interface=False,
         )
         numeric_root = etree.fromstring(numeric_document_xml)
-        previous_root = etree.fromstring(numeric_document_xml)
-        remove_supplementary_table_s1_regional_row(previous_root)
+        pre_wording_root = etree.fromstring(numeric_document_xml)
+        remove_supplementary_table_s1_regional_row(pre_wording_root)
+        previous_root = etree.fromstring(etree.tostring(pre_wording_root))
+        apply_authorized_wording_updates(previous_root)
         expected_output_root = etree.fromstring(etree.tostring(previous_root))
-        apply_authorized_wording_updates(expected_output_root)
+        update_supplementary_table_s2_breast_interface(expected_output_root)
         if etree.tostring(expected_output_root, method="c14n") != etree.tostring(output_root, method="c14n"):
             raise AssertionError(
-                "Output differs from the previous manuscript by more than the authorized wording updates"
+                "Output differs from the previous manuscript by more than the authorized Supplementary Table S2 update"
             )
 
         source_units = visible_units(source_root)
@@ -555,17 +634,63 @@ def validate() -> list[tuple[str, str, str]]:
             if nonnumeric_words(old) != nonnumeric_words(new):
                 raise AssertionError(f"Non-numeric word sequence changed in {name}: {old!r} => {new!r}")
 
+        pre_wording_units = visible_units(pre_wording_root)
         previous_units = visible_units(previous_root)
-        output_units = visible_units(output_root)
-        if [name for name, _ in previous_units] != [name for name, _ in output_units]:
+        if [name for name, _ in pre_wording_units] != [name for name, _ in previous_units]:
             raise AssertionError("Authorized wording update changed visible structure")
         wording_diffs = [
             (name, old, new)
-            for (name, old), (_, new) in zip(previous_units, output_units)
+            for (name, old), (_, new) in zip(pre_wording_units, previous_units)
             if old != new
         ]
         if len(wording_diffs) != 4:
             raise AssertionError(f"Expected four changed paragraphs; found {len(wording_diffs)}")
+
+        previous_s2_rows = {
+            cell_text(row.xpath("./w:tc", namespaces=NS)[0]): row
+            for row in supplementary_table_s2_rows(previous_root)
+        }
+        output_s2_rows = supplementary_table_s2_rows(output_root)
+        output_s2_labels = [
+            cell_text(row.xpath("./w:tc", namespaces=NS)[0])
+            for row in output_s2_rows
+        ]
+        if output_s2_labels != SUPPLEMENTARY_TABLE_S2_FINAL_LABELS:
+            raise AssertionError(f"Unexpected Supplementary Table S2 labels: {output_s2_labels!r}")
+        if SUPPLEMENTARY_TABLE_S2_REMOVED_LABEL in output_s2_labels:
+            raise AssertionError("Supplementary Table S2 regional-metastasis row remains")
+
+        retained_label_pairs = [
+            ("Q1  Current medications", "Q1  Current medications"),
+            ("Q2  Cancer stage", "Q2  Cancer stage"),
+            ("Q3  Distant metastasis", "Q3  Distant metastasis"),
+            *SUPPLEMENTARY_TABLE_S2_LABEL_REPLACEMENTS,
+        ]
+        output_s2_by_label = {
+            cell_text(row.xpath("./w:tc", namespaces=NS)[0]): row
+            for row in output_s2_rows
+        }
+        for old_label, new_label in retained_label_pairs:
+            previous_row = previous_s2_rows.get(old_label)
+            output_row = output_s2_by_label.get(new_label)
+            if previous_row is None or output_row is None:
+                raise AssertionError(f"Missing Supplementary Table S2 row mapping: {old_label} => {new_label}")
+            previous_cells = previous_row.xpath("./w:tc", namespaces=NS)
+            output_cells = output_row.xpath("./w:tc", namespaces=NS)
+            if len(previous_cells) != 3 or len(output_cells) != 3:
+                raise AssertionError(f"Unexpected S2 cell count for {old_label} => {new_label}")
+            for column in (1, 2):
+                if etree.tostring(previous_cells[column], method="c14n") != etree.tostring(
+                    output_cells[column], method="c14n"
+                ):
+                    raise AssertionError(
+                        f"System {'A' if column == 1 else 'B'} content changed for {old_label} => {new_label}"
+                    )
+
+        q3_previous = previous_s2_rows["Q3  Distant metastasis"]
+        q3_output = output_s2_by_label["Q3  Distant metastasis"]
+        if etree.tostring(q3_previous, method="c14n") != etree.tostring(q3_output, method="c14n"):
+            raise AssertionError("Supplementary Table S2 Q3 Distant metastasis changed")
 
         source_drawings = source_root.xpath(".//w:drawing", namespaces=NS)
         output_drawings = output_root.xpath(".//w:drawing", namespaces=NS)
@@ -584,16 +709,20 @@ def validate() -> list[tuple[str, str, str]]:
             if sha256_bytes(output_zip.read(name)) != expected_sha:
                 raise AssertionError(f"Replacement figure hash mismatch: {name}")
 
-        # The S1 regional row is removed; the historical S2 interface remains unchanged.
+        # S1 retains six analysis fields, and S2 is reduced to the same 13 analyzed breast fields.
         if text(source_root).count("Regional or overall metastasis") != text(output_root).count("Regional or overall metastasis") + 1:
             raise AssertionError("Supplementary Table S1 regional-metastasis row was not removed exactly once")
         if text(source_root).count("Cancer_Diagnosis.Metastasis") != text(output_root).count("Cancer_Diagnosis.Metastasis") + 1:
             raise AssertionError("Supplementary Table S1 regional-metastasis rating field was not removed exactly once")
-        for phrase in ("Q4  Metastasis (incl. regional)", "All 14 required fields"):
-            if text(source_root).count(phrase) != text(output_root).count(phrase):
-                raise AssertionError(f"Historical interface text changed: {phrase}")
 
         output_text = text(output_root)
+        if output_text.count(SUPPLEMENTARY_TABLE_S2_REMOVED_LABEL) != 0:
+            raise AssertionError("Removed Supplementary Table S2 question remains in visible text")
+        if output_text.count(SUPPLEMENTARY_TABLE_S2_NOTE_OLD) != 0:
+            raise AssertionError("Old Supplementary Table S2 note remains in visible text")
+        if output_text.count(SUPPLEMENTARY_TABLE_S2_NOTE_NEW) != 1:
+            raise AssertionError("Updated Supplementary Table S2 note is missing or duplicated")
+
         phrase_counts = {
             "31.3% of notes": 0,
             "31.3% of all judgments": 1,
@@ -619,6 +748,19 @@ def validate() -> list[tuple[str, str, str]]:
         if "Distant metastasis" not in retained_fields:
             raise AssertionError("Distant metastasis was not retained in Supplementary Table S1")
 
+        s2_diffs: list[tuple[str, str, str]] = [
+            ("S2 removed row", SUPPLEMENTARY_TABLE_S2_REMOVED_LABEL, "<REMOVED>"),
+            *(
+                ("S2 question label", old, new)
+                for old, new in SUPPLEMENTARY_TABLE_S2_LABEL_REPLACEMENTS
+            ),
+            (
+                "S2 note",
+                SUPPLEMENTARY_TABLE_S2_NOTE_OLD,
+                SUPPLEMENTARY_TABLE_S2_NOTE_NEW,
+            ),
+        ]
+
         source_insertions = len(source_root.xpath(".//w:ins", namespaces=NS))
         output_insertions = len(output_root.xpath(".//w:ins", namespaces=NS))
         source_deletions = len(source_root.xpath(".//w:del", namespaces=NS))
@@ -627,7 +769,7 @@ def validate() -> list[tuple[str, str, str]]:
             raise AssertionError("Tracked-change structure changed")
 
         validate_authoritative_data(output_root)
-        return wording_diffs
+        return s2_diffs
 
 
 def main() -> None:
