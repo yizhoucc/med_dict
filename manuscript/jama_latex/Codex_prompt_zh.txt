@@ -34,7 +34,8 @@
 
 5. 从同一份 TeX 直接生成新的 Word
    - 不要经过 PDF，也不要复制或修改原始 Word。
-   - macOS 或 Linux 先运行 `python3 tools/export_word.py --help` 核对参数，再运行 `short_commit=$(git rev-parse --short=8 HEAD)` 和 `python3 tools/export_word.py --output "JAMA_manuscript_${short_commit}.docx"`。Windows PowerShell 先运行 `py -3 tools/export_word.py --help`，再运行 `$shortCommit = git rev-parse --short=8 HEAD` 和 `py -3 tools/export_word.py --output "JAMA_manuscript_$shortCommit.docx"`；如果没有 Python Launcher，把 `py -3` 换成 `python`。
+   - 使用 Git 快照时，macOS 或 Linux 先运行 `python3 tools/export_word.py --help`，再运行 `short_commit=$(git rev-parse --short=8 HEAD)` 和 `python3 tools/export_word.py --output "JAMA_manuscript_${short_commit}.docx"`。Windows PowerShell 先运行 `py -3 tools/export_word.py --help`，再运行 `$shortCommit = git rev-parse --short=8 HEAD` 和 `py -3 tools/export_word.py --output "JAMA_manuscript_$shortCommit.docx"`；如果没有 Python Launcher，把 `py -3` 换成 `python`。
+   - 使用不含 `.git` 的交接 ZIP 时，不要运行 `git rev-parse`。读取包内 `PACKAGE_VERSION.txt` 的 `Source commit`，取前 8 位作为输出文件名；如果包内没有 commit，只能使用已经记录的 ZIP SHA-256 前 8 位作为版本标识，并在报告中说明。
    - 这个脚本必须在临时副本中调用同版 Tectonic 和 Pandoc，并在交付前完成自身结构校验。若脚本、依赖或校验失败，停止并报告。不要绕过校验手工拼接 Word。
    - 导出器的数量校验针对当前稿写定，并不会自动适配任意未来版本。若作者已在 TeX 中有意增删图、表、参考文献或引文，先核对改动，再同步更新导出器的预期数量和测试。不要为了让命令通过而关闭校验。
 

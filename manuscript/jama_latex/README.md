@@ -75,6 +75,8 @@ pandoc --version
 
 导出脚本要求 Pandoc 3.15。随后运行：
 
+使用 Git 快照时：
+
 ```sh
 python3 tools/export_word.py --help
 short_commit=$(git rev-parse --short=8 HEAD)
@@ -90,6 +92,8 @@ py -3 tools/export_word.py --output "JAMA_manuscript_$shortCommit.docx"
 ```
 
 如果 Windows 没有 Python Launcher，把 `py -3` 换成 `python`。脚本只依赖 Python 标准库，并拒绝覆盖现有输出文件。它会：
+
+交接 ZIP 不含 `.git` 时，不要运行 `git rev-parse`。请读取包内 `PACKAGE_VERSION.txt` 的 `Source commit`，取前 8 位替换文件名中的版本。若旧包没有 commit，只能用已经记录的 ZIP SHA-256 前 8 位作版本标识，并在交付报告中说明。
 
 1. 把当前 TeX、BibTeX 和图复制到隔离的临时目录。
 2. 用 Tectonic 0.17.0 解析交叉引用和参考文献顺序。
