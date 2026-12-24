@@ -1467,8 +1467,8 @@
     },
     {
       "path": "sections/manuscript.tex",
-      "sha256": "fc155f8e8f14790933d3c55988acd73f480c840b8a9978359e31383aee567928",
-      "bytes": 37491
+      "sha256": "8a6b2dac33aeb2838b43e1b1b8986df231d841fd87e29d121af7083cd75afe07",
+      "bytes": 37396
     },
     {
       "path": "sections/references.tex",
@@ -1477,8 +1477,8 @@
     },
     {
       "path": "sections/supplement.tex",
-      "sha256": "dfdb6b4790fc1cc71c2ea1cc6f54b6dbff3a09202498aa43cd6f14fdedbc1b1d",
-      "bytes": 16921
+      "sha256": "01f655930c052e600a007973a3dfb226f7a0e4bf7d43b8779d086e6cbd29eb68",
+      "bytes": 16625
     },
     {
       "path": "references.bib",

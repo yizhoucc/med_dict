@@ -249,6 +249,7 @@ def render_longtable(
     caption: str | None = None,
     label: str | None = None,
     continued_caption: str | None = None,
+    footer_note: str | None = None,
 ) -> str:
     if not matrix:
         raise ValueError("Empty table")
@@ -283,9 +284,22 @@ def render_longtable(
             r"\endlastfoot",
         ]
     )
-    for row in matrix[1:]:
-        lines.append(row_tex(row))
-        lines.append(r"\addlinespace[2pt]")
+    body_rows = matrix[1:]
+    for row_index, row in enumerate(body_rows):
+        rendered_row = row_tex(row)
+        if footer_note is not None and row_index == len(body_rows) - 1:
+            rendered_row += "*"
+        lines.append(rendered_row)
+        if row_index < len(body_rows) - 1 and physical_table_number not in {7, 8}:
+            lines.append(r"\addlinespace[2pt]")
+    if footer_note is not None:
+        lines.extend(
+            [
+                r"\addlinespace[2pt]",
+                rf"\multicolumn{{{len(matrix[0])}}}{{@{{}}L{{0.940\linewidth}}@{{}}}}{{{prose_tex(footer_note)}}}"
+                + " \\\\",
+            ]
+        )
     lines.extend([r"\end{longtable}", r"\end{singlespace}"])
     return "\n".join(lines)
 
@@ -557,12 +571,16 @@ def build(force: bool = False) -> None:
                     r"\begin{center}\footnotesize\textbf{Supplementary Table~\ref{stab:2}.} (continued)\end{center}",
                     r"\begingroup",
                     r"\renewcommand{\theHtable}{supp.s2part2}",
-                    render_longtable(tables[index + 1], table_number_by_block[index + 1]),
+                    render_longtable(
+                        tables[index + 1],
+                        table_number_by_block[index + 1],
+                        footer_note=paragraphs[index + 2],
+                    ),
                     r"\endgroup",
                     r"\addtocounter{table}{-1}",
                 ]
             )
-            index += 2
+            index += 3
             continue
         if style == "Caption" and index + 1 in tables:
             number, description = caption_parts(text, "Supplementary Table")
@@ -597,16 +615,6 @@ def build(force: bool = False) -> None:
             supplement.append(r"\endgroup")
             supplement.append(r"\addtocounter{table}{-1}")
             index += 2
-            continue
-        if index == 163:
-            supplement.extend(
-                [
-                    r"\begin{singlespace}\footnotesize",
-                    prose_tex(text) + r"\par",
-                    r"\end{singlespace}",
-                ]
-            )
-            index += 1
             continue
         supplement.append(prose_tex(text) + r"\par")
         index += 1

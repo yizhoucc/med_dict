@@ -154,6 +154,23 @@ def validate_generated_text(
                 require(conv.prose_tex(text) in supplement, f"Missing supplement prose at Word block {index}")
 
     all_table_tex = main + supplement
+    require(
+        r"\addlinespace[2pt]" + "\n" + r"\end{longtable}" not in all_table_tex,
+        "A trailing longtable spacer can create an orphan continuation header in a clean build",
+    )
+    s2_note = conv.prose_tex(paragraphs[163])
+    note_position = supplement.find(s2_note)
+    require(note_position >= 0, "Missing S2 note")
+    s2_table_start = supplement.rfind(r"\begin{longtable}", 0, note_position)
+    s2_table_end = supplement.find(r"\end{longtable}", note_position)
+    require(
+        s2_table_start >= 0 and s2_table_end > note_position,
+        "S2 note must remain inside its continued table",
+    )
+    require(
+        conv.row_tex(tables[162][-1]) + "*" in supplement[s2_table_start:s2_table_end],
+        "S2 final field must be kept with its note",
+    )
     for body_index, matrix in tables.items():
         for row in matrix:
             for cell in row:
