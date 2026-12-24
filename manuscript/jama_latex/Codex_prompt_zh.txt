@@ -1,32 +1,53 @@
-请把我提供的论文在本机生成一份排版好的 PDF 校样。如果同时有完整的 LaTeX 工程和 Word，以 LaTeX 工程为主，Word 只作对照。如果只有 Word，再从 Word 建立新的 LaTeX 工程。
+请帮我在本机取得这篇论文的最新 LaTeX 版本，并从同一套源码生成新的 PDF 和 Word。你可以使用我本人已经配置好的 GitHub 访问权限，但绝对不要索要、显示、记录或传递明文 token，也不要替我授予任何权限。
 
-这是一份未公开的医学论文。不要上传到在线编译或转换服务，不要自动投稿，不要推送仓库，也不要把文稿或数据发送给第三方。先保护原文件，再开始操作。不要虚构内容，不要改动数据、医学结论或引用事实。
+仓库：https://github.com/yizhoucc/med_dict.git
+分支：main
+论文工程：manuscript/jama_latex/
 
-所有情况都先做以下检查：
+这是一份未公开的医学论文。所有处理都必须在本机完成。不要把论文上传到在线编译、转换或 AI 服务；不要读取或输出仓库中与这个工程无关的临床数据；不要自动 push、发邮件、投稿或重写论文内容。
 
-1. 把收到的 ZIP、工程或 Word 复制到新的工作目录。保留原件，不在原件上直接修改。
-2. 优先查找 Codex 自带的本地 Tectonic 或电脑已有的 Tectonic。macOS 可用 `command -v tectonic`，Windows PowerShell 可用 `Get-Command tectonic`，也可用 `where.exe tectonic`。
-3. 运行 `tectonic --version`。本工程必须使用 Tectonic 0.17.0。
-4. 如果电脑上没有 0.17.0，只能从官方 release 查找与当前 Mac 或 Windows 匹配的版本：https://github.com/tectonic-typesetting/tectonic/releases/tag/tectonic%400.17.0 。优先把它放在工作目录内使用，不做全局安装。若需要安装系统软件、升级或降级，先停止并询问我。
-5. 新电脑首次编译可能需要联网，从 Tectonic 官方服务下载 default bundle v33 的 TeX 支持文件。这一步不得上传论文。
+请按以下顺序执行：
 
-如果我提供的是完整的 LaTeX 工程：
+1. 取得同一版本的工程
+   - 先检查当前目录是否已经是上述仓库，并运行 `git status --short`。核对 `origin` 的 host、owner 和 repo，但不要显示 URL 中可能包含的凭据。
+   - 不要把本地缓存的 `origin/main` 当作远端最新版本。无论现有仓库是否干净，都优先在新的临时目录中从远端 `main` 做全新 sparse clone，只取 `manuscript/jama_latex/`。不要 pull、reset、checkout 或覆盖现有目录。
+   - 使用我本人已经配置好的 GitHub 身份。如果凭据只能通过本人已授权的 GitHub connector 使用，可以由 connector 读取远端 `main` 的最新 commit，并按该 commit 导出论文工程目录。
+   - 记录实际使用的 commit SHA。后续 PDF 和 Word 必须来自这个完全相同的 commit 和同一份 TeX 源码。
+   - 如果 GitHub 身份未登录或无权访问，停止并请我在本机完成 GitHub 登录，或请我提供交接 ZIP。不要让我在对话里粘贴 token。ZIP 不含 Git 历史时，记录 ZIP 文件名、SHA-256 和包内版本标识，不能声称它是远端最新 commit。
 
-1. 进入 `main.tex` 所在目录。确认 `jama-manuscript.sty`、`jama-note.bst`、`sections`、`figures` 和 `references.bib` 都在工程中。
-2. 以这个工程为主继续工作。Word 只用于核对，不要用 Word 覆盖已经编辑的 TeX。
-3. 运行 `tectonic main.tex`。首次成功后，再运行 `tectonic -C main.tex` 做仅使用本地 cache 的复核。两次都要完成，第二次用于复核 longtable 分页和交叉引用。
+2. 保护原件并识别权威源
+   - 所有操作都在独立工作副本中完成，不修改下载文件、历史 Word 或现有脏工作区。
+   - 完整 LaTeX 工程存在时，以它为唯一正文源；不要用旧 Word 覆盖 TeX，也不要重新运行 Word-to-LaTeX 转换器。
+   - 先读工程中的 `README.md`、`main.tex`、`jama-manuscript.sty`、`references.bib`、`sections/`、`figures/` 和 `tools/export_word.py`。
 
-如果我只提供最新版 Word：
+3. 核对本地工具
+   - 使用 Tectonic 0.17.0。先运行 `tectonic --version`；优先使用 Codex 环境或本机已有版本。
+   - Word 导出使用 Pandoc 3.15。先运行 `pandoc --version`。
+   - 如果缺少指定版本，只能从 Tectonic 或 Pandoc 的官方 release 下载与当前系统匹配的便携版本，放在临时工作目录使用，不做全局安装。把便携版目录加入当前进程的 PATH，或用导出脚本支持的 `--tectonic` 和 `--pandoc` 参数指定绝对路径。若必须改系统设置，先停止并问我。
+   - 新电脑第一次运行 Tectonic 时，可能需要从其官方服务下载 default bundle v33。这一步不会上传论文。
 
-1. 保留原 Word，另建工作目录。
-2. 按 JAMA 主刊公开作者指南，建立完整、自包含、可编辑的非官方 JAMA LaTeX 工程。不要声称它是官方模板。
-3. 完整保留 Word 中的文字、表、图、图例、引用、Supplement 和示例。内容不清楚时标记问题，不自行补写或删改。
-4. 使用 11 或 12 pt 的 Times 系 TeX 字体、US letter、约 1 inch margins、主文 double spacing、ragged right 和连续页码。保留 structured abstract、Key Points、上标顺序引用和全部 Supplement。
-5. 用 \label、\ref 和 \cite 管理图号、表号、交叉引用和参考文献。保留原始图源，不手工写死可以自动生成的编号。
-6. 在 `main.tex` 所在目录运行 `tectonic main.tex`。首次成功后，再运行 `tectonic -C main.tex`。两次都要完成，第二次用于复核 longtable 分页和交叉引用。
+4. 从 TeX 生成 PDF
+   - 进入 `main.tex` 所在目录。
+   - 运行 `tectonic main.tex`。
+   - 再运行 `tectonic -C main.tex`，确认本地 cache、交叉引用和长表分页均可复现。
+   - 逐页检查新生成的 `main.pdf`，不要直接沿用仓库内旧 PDF 当作本次结果。
 
-编译完成后，逐页检查 `main.pdf`。核对标题、作者、Key Points、structured abstract、正文、全部表图、图例、交叉引用、参考文献、页码和 Supplement。确认没有缺字、丢表、丢图、错号、引用错位、文字遮挡或截断。交付 PDF 和一份简短的核对报告。
+5. 从同一份 TeX 直接生成新的 Word
+   - 不要经过 PDF，也不要复制或修改原始 Word。
+   - macOS 或 Linux 先运行 `python3 tools/export_word.py --help` 核对参数，再运行 `short_commit=$(git rev-parse --short=8 HEAD)` 和 `python3 tools/export_word.py --output "JAMA_manuscript_${short_commit}.docx"`。Windows PowerShell 先运行 `py -3 tools/export_word.py --help`，再运行 `$shortCommit = git rev-parse --short=8 HEAD` 和 `py -3 tools/export_word.py --output "JAMA_manuscript_$shortCommit.docx"`；如果没有 Python Launcher，把 `py -3` 换成 `python`。
+   - 这个脚本必须在临时副本中调用同版 Tectonic 和 Pandoc，并在交付前完成自身结构校验。若脚本、依赖或校验失败，停止并报告。不要绕过校验手工拼接 Word。
+   - 导出器的数量校验针对当前稿写定，并不会自动适配任意未来版本。若作者已在 TeX 中有意增删图、表、参考文献或引文，先核对改动，再同步更新导出器的预期数量和测试。不要为了让命令通过而关闭校验。
 
-JAMA 主刊最终要求 Word manuscript。LaTeX 用于协作和自动编号，PDF 只作校样。确需新的 DOCX 时，优先从 LaTeX 直接在本机导出，不走 PDF 中转，并保留原 Word。导出的编号和引用通常是静态文字，不保证成为 Word 的动态编号。任何 DOCX 都要重新核对后才能使用。
+6. 核对 PDF、Word 与 TeX
+   - 当前稿的基线是 6 张图、5 个主表、4 个补充表，其中 Supplementary Table S2 在页面上续排；另有 14 条参考文献、17 处上标引文，以及 14 个唯一的被引参考文献编号。这些是当前校验器的固定预期值，不代表导出器能自动适配任意版本。今后版本有意变化时，以该 commit 的 TeX 为准，同步维护校验器和测试，并说明数量变化。
+   - 检查标题、作者、Key Points、structured abstract、正文、全部表图、图注、交叉引用、参考文献、Supplement、页码和超链接。
+   - 确认没有 TODO、占位符、缺字、丢表、丢图、重复编号、错号、截断、遮挡或引用错配。
+   - 导出的 Word 编号和引文是静态文字。以后增删内容必须回到这同一套 TeX 修改，再重新生成 PDF 和 Word；不要只在 Word 中改编号。
+   - 不改医学结论、统计数值、作者信息、参考文献事实或原稿措辞。发现疑点时列出问题，不自行修文。
 
-开始前，先告诉我识别到的是哪一种输入、原件如何保护、实际找到的 Tectonic 路径和版本。遇到数据差异、临床内容冲突、缺失文件、不同引擎版本或需要系统级安装时，停止并清楚说明。
+7. 交付报告
+   - 新建一个不会随临时目录清理而消失的成果目录。复制一份可留存、可编辑的 LaTeX 工程到其中，不包含 `.git`、GitHub 凭据、本地 cache 或中间文件；同时放入由它生成的新 PDF 和新 Word。
+   - 给我成果目录、PDF、DOCX、实际 commit SHA、Tectonic 和 Pandoc 的路径与版本、两个文件的 SHA-256、页数，以及核对结果。
+   - 明确说明整个过程是否完全在本机完成、是否使用了 GitHub 的现有授权，以及是否存在任何未解决问题。
+
+只有在 GitHub 工程和交接 ZIP 都不可用、我明确只提供最新版 Word 时，才把 Word 复制到独立目录并建立新的非官方 JAMA LaTeX 工程。即使如此，也必须保留原 Word、标记来源版本，不得覆盖以后找到的已有 TeX 手工修改。
