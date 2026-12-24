@@ -1,0 +1,32 @@
+请把我提供的论文在本机生成一份排版好的 PDF 校样。如果同时有完整的 LaTeX 工程和 Word，以 LaTeX 工程为主，Word 只作对照。如果只有 Word，再从 Word 建立新的 LaTeX 工程。
+
+这是一份未公开的医学论文。不要上传到在线编译或转换服务，不要自动投稿，不要推送仓库，也不要把文稿或数据发送给第三方。先保护原文件，再开始操作。不要虚构内容，不要改动数据、医学结论或引用事实。
+
+所有情况都先做以下检查：
+
+1. 把收到的 ZIP、工程或 Word 复制到新的工作目录。保留原件，不在原件上直接修改。
+2. 优先查找 Codex 自带的本地 Tectonic 或电脑已有的 Tectonic。macOS 可用 `command -v tectonic`，Windows PowerShell 可用 `Get-Command tectonic`，也可用 `where.exe tectonic`。
+3. 运行 `tectonic --version`。本工程必须使用 Tectonic 0.17.0。
+4. 如果电脑上没有 0.17.0，只能从官方 release 查找与当前 Mac 或 Windows 匹配的版本：https://github.com/tectonic-typesetting/tectonic/releases/tag/tectonic%400.17.0 。优先把它放在工作目录内使用，不做全局安装。若需要安装系统软件、升级或降级，先停止并询问我。
+5. 新电脑首次编译可能需要联网，从 Tectonic 官方服务下载 default bundle v33 的 TeX 支持文件。这一步不得上传论文。
+
+如果我提供的是完整的 LaTeX 工程：
+
+1. 进入 `main.tex` 所在目录。确认 `jama-manuscript.sty`、`jama-note.bst`、`sections`、`figures` 和 `references.bib` 都在工程中。
+2. 以这个工程为主继续工作。Word 只用于核对，不要用 Word 覆盖已经编辑的 TeX。
+3. 运行 `tectonic main.tex`。首次成功后，再运行 `tectonic -C main.tex` 做仅使用本地 cache 的复核。两次都要完成，第二次用于复核 longtable 分页和交叉引用。
+
+如果我只提供最新版 Word：
+
+1. 保留原 Word，另建工作目录。
+2. 按 JAMA 主刊公开作者指南，建立完整、自包含、可编辑的非官方 JAMA LaTeX 工程。不要声称它是官方模板。
+3. 完整保留 Word 中的文字、表、图、图例、引用、Supplement 和示例。内容不清楚时标记问题，不自行补写或删改。
+4. 使用 11 或 12 pt 的 Times 系 TeX 字体、US letter、约 1 inch margins、主文 double spacing、ragged right 和连续页码。保留 structured abstract、Key Points、上标顺序引用和全部 Supplement。
+5. 用 \label、\ref 和 \cite 管理图号、表号、交叉引用和参考文献。保留原始图源，不手工写死可以自动生成的编号。
+6. 在 `main.tex` 所在目录运行 `tectonic main.tex`。首次成功后，再运行 `tectonic -C main.tex`。两次都要完成，第二次用于复核 longtable 分页和交叉引用。
+
+编译完成后，逐页检查 `main.pdf`。核对标题、作者、Key Points、structured abstract、正文、全部表图、图例、交叉引用、参考文献、页码和 Supplement。确认没有缺字、丢表、丢图、错号、引用错位、文字遮挡或截断。交付 PDF 和一份简短的核对报告。
+
+JAMA 主刊最终要求 Word manuscript。LaTeX 用于协作和自动编号，PDF 只作校样。确需新的 DOCX 时，优先从 LaTeX 直接在本机导出，不走 PDF 中转，并保留原 Word。导出的编号和引用通常是静态文字，不保证成为 Word 的动态编号。任何 DOCX 都要重新核对后才能使用。
+
+开始前，先告诉我识别到的是哪一种输入、原件如何保护、实际找到的 Tectonic 路径和版本。遇到数据差异、临床内容冲突、缺失文件、不同引擎版本或需要系统级安装时，停止并清楚说明。
