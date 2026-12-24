@@ -1,0 +1,1519 @@
+{
+  "source": "20261223_JAMA_manuscript_regional_metastasis_removed.docx",
+  "source_sha256": "a7669590f1b3414b306859514fcc61da28bcc2076a488758b12f38b7d6fc38ee",
+  "paragraph_count": 165,
+  "physical_table_count": 10,
+  "logical_table_count": 9,
+  "image_count": 6,
+  "images": [
+    {
+      "relationship_id": "rId8",
+      "source_target": "media/image1.png",
+      "output": "figures/figure1.png",
+      "sha256": "5d8ec15eb17b48509bc5e47354c95f10da39b98cafe7862f9e99851d4fd89b29",
+      "bytes": 173836
+    },
+    {
+      "relationship_id": "rId9",
+      "source_target": "media/image2.png",
+      "output": "figures/figure2.png",
+      "sha256": "fa6bc27472b490c67ac9dc1afe35bb420e98d4cc7dc39eaf639266141f3b6374",
+      "bytes": 239259
+    },
+    {
+      "relationship_id": "rId10",
+      "source_target": "media/image3.png",
+      "output": "figures/figure3.png",
+      "sha256": "c2961cdf8d1c5ba93c4c08b495b791d2d27794bf6f7ada2f63f59a8e45c0f18d",
+      "bytes": 109032
+    },
+    {
+      "relationship_id": "rId11",
+      "source_target": "media/image4.png",
+      "output": "figures/figure4.png",
+      "sha256": "a0edf106dffc1c40e85f33ab791f6d3a28c2203571bfe1e43b98d99898dbbad7",
+      "bytes": 95940
+    },
+    {
+      "relationship_id": "rId27",
+      "source_target": "media/image5.png",
+      "output": "figures/supplementary_figure_s1.png",
+      "sha256": "1a0bb7c2ee3b36d92f0e3a52b530ead7e6304b7d8bd3295c6fccf6d21f87a10e",
+      "bytes": 57778
+    },
+    {
+      "relationship_id": "rId28",
+      "source_target": "media/image6.png",
+      "output": "figures/supplementary_figure_s2.png",
+      "sha256": "eff28a2eee8ffab41a78b278ba620f28af059d1a5c0845d091ed051521b17e61",
+      "bytes": 142711
+    }
+  ],
+  "references": [
+    {
+      "key": "ref1",
+      "word_number": 1,
+      "text": "1. Kong HJ. Managing Unstructured Big Data in Healthcare System. Healthcare Informatics Research. 2019;25(1):1-2. doi: 10.4258/hir.2019.25.1.1"
+    },
+    {
+      "key": "ref2",
+      "word_number": 2,
+      "text": "2. Wiest IC, Ferber D, Zhu J, et al. Privacy-preserving large language models for structured medical information retrieval. npj Digital Medicine. 2024;7:257. doi: 10.1038/s41746-024-01233-2"
+    },
+    {
+      "key": "ref3",
+      "word_number": 3,
+      "text": "3. Rule A, Bedrick S, Chiang MF, Hribar MR. Length and Redundancy of Outpatient Progress Notes Across a Decade at an Academic Medical Center. JAMA Network Open. 2021;4(7):e2115334. doi: 10.1001/jamanetworkopen.2021.15334"
+    },
+    {
+      "key": "ref4",
+      "word_number": 4,
+      "text": "4. Sushil M, Kennedy VE, Mandair D, et al. CORAL: Expert-Curated Oncology Reports to Advance Language Model Inference. NEJM AI. 2024;1(4). doi: 10.1056/AIdbp2300110"
+    },
+    {
+      "key": "ref5",
+      "word_number": 5,
+      "text": "5. Huang J, Yang DM, Rong R, et al. A critical assessment of using ChatGPT for extracting structured data from clinical notes. npj Digital Medicine. 2024;7:106. doi: 10.1038/s41746-024-01079-8"
+    },
+    {
+      "key": "ref6",
+      "word_number": 6,
+      "text": "6. Hein D, Christie A, Holcomb M, et al. Iterative refinement and goal articulation to optimize large language models for clinical information extraction. npj Digital Medicine. 2025;8:301. doi: 10.1038/s41746-025-01686-z"
+    },
+    {
+      "key": "ref7",
+      "word_number": 7,
+      "text": "7. Sushil M, Kennedy VE, Mandair D, et al. CORAL: expert-Curated medical Oncology Reports to Advance Language model inference. PhysioNet. Version 1.0. 2024. doi: 10.13026/v69y-xa45"
+    },
+    {
+      "key": "ref8",
+      "word_number": 8,
+      "text": "8. Qwen, Yang A, Yang B, et al. Qwen2.5 Technical Report. arXiv:2412.15115. 2025. arXiv: 2412.15115"
+    },
+    {
+      "key": "ref9",
+      "word_number": 9,
+      "text": "9. Gershon R, Ben-Shlomo Y, Yitzhaki S, Sberro A, Tausky O, Golan N, Rabinovitch M, Hasidim AAA, Arianu I, Dagan M, Balicer R, Dagan N. Large language models as judges for clinical generative AI evaluation. npj Digital Medicine. Published online September 25, 2026. doi: 10.1038/s41746-026-03248-3"
+    },
+    {
+      "key": "ref10",
+      "word_number": 10,
+      "text": "10. Williams G, Rutunda S, Nzabakira F, Mateen BA. Human evaluators vs. LLM-as-a-Judge: toward scalable evaluation of GenAI in global health. npj Digital Medicine. 2026;9(1):878. doi: 10.1038/s41746-026-02992-w"
+    },
+    {
+      "key": "ref11",
+      "word_number": 11,
+      "text": "11. Kruse M, Hu S, Derby N, Wu Y, Stonbraker S, Yao B, Wang D, Goldberg EM, Gao Y. Large Language Models with Temporal Reasoning for Longitudinal Clinical Summarization and Prediction. In: Findings of the Association for Computational Linguistics: EMNLP 2025. Association for Computational Linguistics; 2025:20715-20735. doi: 10.18653/v1/2025.findings-emnlp.1128"
+    },
+    {
+      "key": "ref12",
+      "word_number": 12,
+      "text": "12. Kougia V, Sedova A, Stephan AJ, Zaporojets K, Roth B. Analysing zero-shot temporal relation extraction on clinical notes using temporal consistency. In: Proceedings of the 23rd Workshop on Biomedical Natural Language Processing. Association for Computational Linguistics; 2024:72-84. doi: 10.18653/v1/2024.bionlp-1.6"
+    },
+    {
+      "key": "ref13",
+      "word_number": 13,
+      "text": "13. Zhang L, Wölflein G, Ferber D, et al. On-premise medical AI agents for reliable clinical decision-making. Nat Med. 2026;32:3705-3716. doi: 10.1038/s41591-026-04609-x."
+    },
+    {
+      "key": "ref14",
+      "word_number": 14,
+      "text": "14. Liu Z, Zhao C, Iandola F, et al. MobileLLM: Optimizing sub-billion parameter language models for on-device use cases. Proceedings of the 41st International Conference on Machine Learning. 2024;235:32431-32454. Full article."
+    }
+  ],
+  "paragraphs": [
+    {
+      "body_index": 0,
+      "style": "Heading1",
+      "text": "Physician Evaluation of a Multistage Large Language Model Inference Harness for Oncology Information Extraction"
+    },
+    {
+      "body_index": 2,
+      "style": "",
+      "text": "Yuqing Wang¹˒², Yizhou Chen³, Inae Park¹, Simo Du⁴, Zhengrui Xiao⁵, Jiasen He⁶, Jiahao Peng¹, Kevin Han⁷, Lili Zhang⁸, Bolun Liu⁹, Balazs Halmos⁵, Sunit Jariwala¹⁰"
+    },
+    {
+      "body_index": 3,
+      "style": "NormalWeb",
+      "text": "1. Department of Medicine, Montefiore Medical Center, Albert Einstein College of Medicine, Bronx, NY 10466, USA."
+    },
+    {
+      "body_index": 4,
+      "style": "NormalWeb",
+      "text": "2. Division of Hematology and Oncology, Department of Medicine, Westchester Medical Center, New York Medical College, Valhalla, NY 10595, USA."
+    },
+    {
+      "body_index": 5,
+      "style": "NormalWeb",
+      "text": "3. Neuroscience Institute, Carnegie Mellon University, Pittsburgh, PA 15213, USA."
+    },
+    {
+      "body_index": 6,
+      "style": "NormalWeb",
+      "text": "4. Division of Hematology and Oncology, Department of Internal Medicine, University of Arkansas for Medical Sciences, Little Rock, AR 72205, USA."
+    },
+    {
+      "body_index": 7,
+      "style": "NormalWeb",
+      "text": "5. Department of Oncology, Montefiore Einstein Comprehensive Cancer Center, Albert Einstein College of Medicine, Bronx, NY 10461, USA."
+    },
+    {
+      "body_index": 8,
+      "style": "NormalWeb",
+      "text": "6. Department of Pediatrics, The University of Texas MD Anderson Cancer Center, Houston, TX 77030, USA."
+    },
+    {
+      "body_index": 9,
+      "style": "NormalWeb",
+      "text": "7. Division of Geriatrics, Gerontology, and Palliative Care, Department of Medicine, University of California San Diego, San Diego, CA 92103, USA."
+    },
+    {
+      "body_index": 10,
+      "style": "NormalWeb",
+      "text": "8. Division of Hematology and Oncology, John Theurer Cancer Center, Hackensack University Medical Center, Hackensack, NJ 07601, USA."
+    },
+    {
+      "body_index": 11,
+      "style": "NormalWeb",
+      "text": "9. Department of Hospital Internal Medicine, Mayo Clinic Health System, Mankato, MN 56001, USA."
+    },
+    {
+      "body_index": 12,
+      "style": "NormalWeb",
+      "text": "10. Division of Allergy and Immunology, Department of Medicine, Montefiore Medical Center, Albert Einstein College of Medicine, Bronx, NY 10461, USA."
+    },
+    {
+      "body_index": 13,
+      "style": "Heading1",
+      "text": "Key Points"
+    },
+    {
+      "body_index": 14,
+      "style": "",
+      "text": "Question Can a multistage inference harness improve information extraction from an oncology note compared to a single prompt with the same LLM? "
+    },
+    {
+      "body_index": 15,
+      "style": "",
+      "text": "Findings In this comparative study of 40 breast cancer and pancreatic cancer notes, 4 physicians preferred the harness in 31.3% of all judgments. Among directional judgments, physician significantly favored the harness with the adjusted probability of 80.69%."
+    },
+    {
+      "body_index": 16,
+      "style": "",
+      "text": "Meaning A workflow incorporating physician feedback and verification may improve the usefulness of extracted oncology information to physicians without additional model training."
+    },
+    {
+      "body_index": 17,
+      "style": "Heading1",
+      "text": "Abstract"
+    },
+    {
+      "body_index": 18,
+      "style": "",
+      "text": "Importance Large language models (LLMs) can extract structured information from oncology notes, but their outputs may contain inaccurate information. We evaluated whether an inference harness, a structured workflow that guides and checks model outputs, improves physician-assessed extraction quality compared with a single-prompt baseline using the same frozen LLM."
+    },
+    {
+      "body_index": 19,
+      "style": "",
+      "text": "Objective To compare physician preferences for information extracted using a multistage inference harness or a single prompt with the same LLM."
+    },
+    {
+      "body_index": 20,
+      "style": "",
+      "text": "Design, Setting, and Participants With physician input, we developed an inference harness for breast cancer notes using locally deployed Qwen2.5-32B-Instruct. The harness used separate prompts for individual fields, verification steps, clinical rules, and supporting text from the original note. The harness was adapted to pancreatic ductal adenocarcinoma (PDAC) through LLM review and regression testing without physician review of PDAC development outputs. Four physicians performed blinded comparisons on 40 held-out CORAL notes. "
+    },
+    {
+      "body_index": 21,
+      "style": "",
+      "text": "Main Outcomes and Measures The primary outcome was the adjusted probability of harness preference, excluding ties, estimated using logistic generalized estimating equations adjusted for physician and cancer type and clustered by note. An exploratory staged ablation was conducted using a blinded LLM evaluator."
+    },
+    {
+      "body_index": 22,
+      "style": "",
+      "text": "Results: Across 2000 physician judgments, the harness was preferred in 625 (31.3%), the baseline in 145 (7.3%), and 1230 (61.5%) were ties. Among 770 directional judgments, the adjusted probability of harness preference was 80.69% (95% CI, 76.07%-84.59%, P < 0.001), with estimates of 80.31% (95% CI, 73.70%-85.58%) for breast cancer and 81.05% (95% CI, 74.18%-86.43%) for PDAC. The largest difference in physician preference was observed for active anticancer medications (132 vs 3). In the ablation study, adding verification steps resulted in 24 preferences for verified extraction versus 2 for decomposed extraction, with 14 ties (P < .001)."
+    },
+    {
+      "body_index": 23,
+      "style": "",
+      "text": "Conclusions: An inference harness improved information extraction from oncology notes without additional model training. Incorporating clinical knowledge from physician feedback into the inference workflow has the potential to facilitate adaptation of the harness across cancer types. This approach may support the development of more reliable tools for oncology chart review, clinical information retrieval, and research data abstraction."
+    },
+    {
+      "body_index": 25,
+      "style": "Heading1",
+      "text": "INTRODUCTION"
+    },
+    {
+      "body_index": 26,
+      "style": "",
+      "text": "Large language models (LLMs) are increasingly used for clinical documentation, patient communication, and administrative tasks. Many of these applications depend on identifying relevant information in electronic health record (EHR) notes before those facts can be summarized, analyzed, or used in another task. Reliable extraction from those notes is therefore an important step for many uses of LLMs in oncology care and research. This study focuses on that extraction task."
+    },
+    {
+      "body_index": 27,
+      "style": "",
+      "text": "It is estimated that about 80% of healthcare data are unstructured [1], with a large proportion of clinically relevant information encoded in free-text narratives [2]. Oncology notes are particularly challenging because a patient can have a complex medical history that contains multiple diagnoses, prior and future treatments, and changes in disease status. Key information may be distributed across different sections, expressed with uncertainty, linked through complex timelines, or even documented incorrectly. As commonly seen in real-world practice, laboratory, imaging, and genomic results copied from earlier notes lengthen notes and further complicate the extraction task. A study of outpatient documentation across a decade found that notes became longer and more redundant, with much of the increase attributable to templates or copied and pasted text [3]. LLMs must therefore not only identify the relevant information, but also determine its relationship to the patient’s current diseases."
+    },
+    {
+      "body_index": 28,
+      "style": "",
+      "text": "LLMs can extract information from clinical notes, but their outputs can vary. They may omit details, confuse past findings with current findings, or add information that is not supported by the original note [4,5]. Commercial models perform better on some clinical extraction tasks, but sending protected health information (PHI) to externally hosted services raises privacy and governance concerns [4]. Local deployment can keep PHI within the institution, but it does not by itself ensure accurate extraction [2]. Although manual review can identify extraction errors, reviewing every output is impractical at scale. These challenges highlight the need for an LLM-based extraction workflow that improves reliability while preserving data privacy and minimizing the need for manual review."
+    },
+    {
+      "body_index": 29,
+      "style": "",
+      "text": "How an LLM is used may be as important as the model itself. Additional training can adapt model weights to a clinical task. When the weights are unchanged, prompt design, task decomposition, verification, and clinical rules can organize the extraction process. Huang et al. iteratively refined prompts on expert curated lung pathology data and later applied the same prompt engineering strategy to osteosarcoma reports. Hein et al. used a human in the loop process to refine prompts, output schemas, and an error ontology, then applied the resulting templates to breast and prostate pathology reports [5,6]. These studies focused on pathology reports and prompt or schema refinement. It remains unclear whether a broader multistep workflow developed from physician feedback can be used to improve note extraction."
+    },
+    {
+      "body_index": 30,
+      "style": "",
+      "text": "To address this gap, we built a locally deployable inference harness, a structured workflow that guides and checks the model’s output, around a frozen LLM for extracting information from real-world unstructured oncology notes. The harness divides extraction into smaller tasks and applies checks and clinical rules without changing the model weights. We developed the breast cancer harness with physician input. We then adapted it to PDAC notes using LLM-assisted review and regression tests without physician review of the PDAC development outputs. Four physicians compared the final harness with a single prompt baseline that used the same model. Our results showed that the output from the harness was favored over that from a single prompt baseline."
+    },
+    {
+      "body_index": 31,
+      "style": "Heading1",
+      "text": "METHODS"
+    },
+    {
+      "body_index": 32,
+      "style": "Heading2",
+      "text": "Study Design"
+    },
+    {
+      "body_index": 33,
+      "style": "",
+      "text": "The study comprised two development stages followed by an independent physician evaluation. In Stage 1, a physician and an investigator developed the breast cancer inference harness through review of selected outputs. In Stage 2, the investigator adapted the harness to pancreatic ductal adenocarcinoma (PDAC) using LLM review and regression tests, without physician review of the PDAC development outputs (Figure 1A-C). Four physicians then compared the final systems on an untouched holdout set."
+    },
+    {
+      "body_index": 34,
+      "style": "",
+      "text": "The final harness was compared with a single prompt baseline using the same frozen model and field schema on an untouched holdout set of 40 CORAL notes annotated by experts. The set included 20 breast cancer notes and 20 PDAC notes. Four physicians completed evaluations for each field across both cancer types. System identities were not disclosed."
+    },
+    {
+      "body_index": 35,
+      "style": "",
+      "text": "We separately conducted an ablation study of four cumulative harness configurations using an OpenAI LLM judge, a model that compared each pair of outputs against the source note (Figure 1D; Table 2)."
+    },
+    {
+      "body_index": 36,
+      "style": "Heading2",
+      "text": "Dataset"
+    },
+    {
+      "body_index": 37,
+      "style": "",
+      "text": "We used CORAL, a PhysioNet dataset of deidentified medical oncology notes obtained from the University of California, San Francisco [4,7]. The development process used 100 unannotated breast cancer notes and 100 unannotated pancreatic cancer notes. A separate untouched holdout set of 40 notes annotated by experts consisted of 20 breast cancer notes and 20 PDAC notes. The holdout note texts were not used for development. The annotations were not provided to the model or used during development, and they were not used to calculate the primary endpoint based on physician preference. They were not shown to the physicians in the evaluation interface."
+    },
+    {
+      "body_index": 38,
+      "style": "Heading2",
+      "text": "Baseline model and model development"
+    },
+    {
+      "body_index": 39,
+      "style": "",
+      "text": "We used Qwen2.5-32B-Instruct [8] with AWQ quantization, served locally through vLLM. The baseline used the complete note and all extraction questions in a single prompt and requested the full target schema in one response. Each note was processed in one chat completion request. This describes the application-level request and does not make a claim about internal server execution or forward passes. In the physician review, the baseline and harness used the same field definitions and output contract."
+    },
+    {
+      "body_index": 40,
+      "style": "Heading2",
+      "text": "Inference Harness"
+    },
+    {
+      "body_index": 41,
+      "style": "",
+      "text": "The harness extracted clinical information in multiple steps because different fields required different clinical context, reasoning, processing, and validation. It first used regular expressions to identify the Assessment and Plan section for fields related to the plan. If this step failed, the model made up to three attempts to locate and reproduce the relevant text, and each attempt was checked against the original note. If all attempts failed, the harness skipped only the plan branch and continued extraction from the complete note. Separate prompts for each field identified the visit context, cancer diagnosis, laboratory results, objective findings, active medications, and recent treatment changes. Information extracted in earlier steps then guided dependent assessments. For example, cancer stage and metastatic status provided context for treatment intent, while current therapy and clinical findings provided context for treatment response. The plan branch used text from the Assessment and Plan section that was supported by the source note. Prompts instructed the model to leave a field empty when the note did not provide sufficient evidence."
+    },
+    {
+      "body_index": 42,
+      "style": "",
+      "text": "Outputs passed through structural checks for JSON and schema validity, followed by checks for specificity, semantic alignment, accuracy and support from the original note, and temporal consistency. Deterministic clinical rules and processing across fields were then applied to repeated extraction errors. Source attribution was added when enabled. See Table 1. Operational definitions and order are provided in Supplementary Methods."
+    },
+    {
+      "body_index": 43,
+      "style": "",
+      "text": "We included clinical rules to address repeated extraction errors. For example, these rules helped the system distinguish regional lymph node involvement from distant metastases, suspected metastatic disease from confirmed metastatic disease, and active anticancer treatment from supportive or home medications. They also prevented disease changes documented before treatment initiation from being misclassified as a treatment response. The system returned supporting excerpts from the original clinical note when available."
+    },
+    {
+      "body_index": 44,
+      "style": "Caption",
+      "text": "Table 1. Inference harness components"
+    },
+    {
+      "body_index": 46,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 47,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 48,
+      "style": "Caption",
+      "text": "Figure 1. Development and adaptation workflow. Panel A shows the breast cancer development set, PDAC adaptation set, and locked holdout set. Pan el B shows physician informed breast cancer harness development. Panel C shows LLM assisted PDAC adaptation without physician review of PDAC outputs. Panel D shows the four cumulative configurations in the blinded LLM ablation."
+    },
+    {
+      "body_index": 49,
+      "style": "Heading2",
+      "text": "Breast cancer development with physician review"
+    },
+    {
+      "body_index": 50,
+      "style": "",
+      "text": "Breast cancer development used all 100 development notes. Early and targeted iterations used smaller subsets to shorten the feedback cycle, while major and final runs covered all 100 notes to detect less frequent errors and check for regression. A physician reviewed selected outputs, and the investigators compared flagged outputs with the complete source note, grouped repeated errors, and translated them into general changes to prompts, verification logic, or deterministic rules. These changes were retained only after testing on affected examples. The objective was to encode repeated clinical distinctions rather than corrections for individual cases. For example, an error in which axillary nodal disease was classified as distant metastasis motivated a general rule for regional nodes. An error in which a planned drug was listed as active therapy motivated a temporal medication rule. This process did not produce a conventional supervised training set, and the model weights were not updated."
+    },
+    {
+      "body_index": 51,
+      "style": "Heading2",
+      "text": "PDAC adaptation with feedback from language models"
+    },
+    {
+      "body_index": 52,
+      "style": "",
+      "text": "The harness developed from breast cancer notes was further adapted to pancreatic ductal adenocarcinoma using 100 additional pancreatic cancer notes. No physician reviewed pancreatic cancer outputs during this stage. ChatGPT organized the clinical error categories and clinical distinctions established during breast cancer development into a structured review rubric. The Qwen pipeline generated structured outputs, and a Qwen reviewer guided by the rubric compared them with the complete pancreatic source notes and flagged potential errors. Investigators assessed the flags, implemented selected revisions to prompts, clinical rules, or workflow logic, and retained changes only after regression testing."
+    },
+    {
+      "body_index": 53,
+      "style": "",
+      "text": "The adaptation retained the core framework while introducing modifications specific to pancreatic cancer, particularly for disease terminology, treatment regimens, and rules applied after extraction. The framework preserved its core approach to error detection and correction while accommodating differences between the two cancer types."
+    },
+    {
+      "body_index": 54,
+      "style": "Heading2",
+      "text": "Clinical evaluation data collection and scoring rubric"
+    },
+    {
+      "body_index": 55,
+      "style": "",
+      "text": "The clinical evaluation presented the source note and two structured outputs through an A/B test interface. Four physicians selected A better, B better, or tie for each field. The physician who participated in Stage 1 development was not one of the four physicians. System identities were not disclosed. Source attribution was available only with the harness output when present, so physicians compared the full output packages rather than source attribution alone. Before evaluating the holdout set, the authors designated six core fields as clinically important for understanding disease status and current management, see Supplementary Table S1. Examples of the evaluation questions are shown in Supplementary Table S2. "
+    },
+    {
+      "body_index": 56,
+      "style": "Heading2",
+      "text": "Ablation study"
+    },
+    {
+      "body_index": 57,
+      "style": "",
+      "text": "We conducted an ablation study on the same 20 breast cancer and 20 pancreatic cancer holdout notes to examine how output quality changed across successive harness configurations. All four conditions used Qwen2.5-32B-Instruct-AWQ, greedy decoding, and the same output contract with 31 fields. Attribution, tool calling, and letter generation were disabled. See Table 2 for the 4 conditions."
+    },
+    {
+      "body_index": 58,
+      "style": "Caption",
+      "text": "Table 2. Ablation study conditions"
+    },
+    {
+      "body_index": 60,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 61,
+      "style": "",
+      "text": "We compared adjacent configurations (A vs B, B vs C, and C vs D), yielding 120 paired comparisons across 40 notes. A single OpenAI LLM judge received only the source note and the two outputs for each adjacent configuration pair. The judge had no access to the project code, development history, prior evaluations, or configuration identities. It was instructed to prioritize accuracy and support from the original note, then completeness, and to use TIE when differences were minor or offsetting. We compared adjacent configurations using two-sided exact sign tests, excluding ties. Details of the judge model and settings are provided in Supplementary Methods."
+    },
+    {
+      "body_index": 62,
+      "style": "Heading2",
+      "text": "Statistical analysis"
+    },
+    {
+      "body_index": 63,
+      "style": "",
+      "text": "For the physician evaluation, interrater agreement was assessed pairwise using exact agreement and Cohen’s κ for each physician pair. Results from the 8 completed physician-by-cancer evaluations were summarized separately. Pooled counts were reported descriptively and were not treated as independent field-level observations."
+    },
+    {
+      "body_index": 64,
+      "style": "",
+      "text": "For the primary inferential analysis, tied comparisons were excluded, and each remaining directional judgment was coded according to whether it favored the harness or the baseline. We fit a population-averaged logistic generalized estimating equation (GEE) with an exchangeable working correlation structure at the note level to account for clustering of repeated field-level judgments within the same note. Evaluator was included as a fixed effect, and cancer type was additionally included in the overall model. Cancer-specific models adjusted for evaluator."
+    },
+    {
+      "body_index": 65,
+      "style": "",
+      "text": "The primary outcome was the adjusted probability of harness preference among directional judgments. Predicted probabilities were standardized over the observed covariate distribution, and 95% confidence intervals (CIs) were calculated using the delta method on the logit scale. Adjusted odds ratios (ORs) were reported as secondary measures."
+    },
+    {
+      "body_index": 66,
+      "style": "",
+      "text": "For sensitivity analyses, we refitted the overall model four times after excluding one physician at a time. We also retained tied judgments by coding harness, tie, and baseline preferences as 1, 0, and −1, respectively, and calculated the mean net preference margin with 95% CIs using sandwich standard errors clustered by note. Finally, we aggregated preferences for each field within each note and performed an exact two-sided sign test comparing positive and negative margins by note."
+    },
+    {
+      "body_index": 67,
+      "style": "",
+      "text": "Exploratory analysis of core fields used one joint population averaged logistic GEE on 395 directional judgments. Field, physician, and cancer type were fixed effects. Repeated judgments were clustered by note with an exchangeable working correlation. Probabilities for each field were standardized over the physician and cancer distribution observed for that field. Breast type and receptor status applied only to breast cancer notes. Ties were excluded. These estimates describe preference rather than accuracy, and no pairwise field tests or multiplicity claims were made."
+    },
+    {
+      "body_index": 68,
+      "style": "Heading1",
+      "text": "RESULTS"
+    },
+    {
+      "body_index": 69,
+      "style": "",
+      "text": "All four physicians evaluated both cancer types. Across 2,000 required judgments for each note and field, the harness was preferred 625 times, 1,230 comparisons were ties, and the baseline was preferred 145 times. See Table 3, Table 4, and Figure 2. These correspond to 31.25%, 61.50%, and 7.25% of all judgments. Among the 770 directional judgments, the crude harness share was 81.17% (note cluster robust 95% CI 76.75% to 84.91%). The unadjusted harness share among directional judgments ranged from 71.7% to 89.2% across the eight physician-by-cancer groups (Figure 2B)."
+    },
+    {
+      "body_index": 70,
+      "style": "Caption",
+      "text": "Table 3. Physician preferences for breast cancer extraction"
+    },
+    {
+      "body_index": 72,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 73,
+      "style": "Caption",
+      "text": "Table 4. Physician preferences for PDAC extraction"
+    },
+    {
+      "body_index": 75,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 76,
+      "style": "",
+      "text": "For breast cancer notes, all four physicians independently favored the harness on the breast cancer set. Their pooled breast result was 314 harness preferences, 75 baseline preferences, and 651 ties. The first physician's result by note was 18 harness wins, two baseline win, and zero tie. The second and third physicians each recorded a harness win in 19 of 20 notes. The fourth recorded 13 harness wins, two baseline wins, and five ties. When the four breast evaluations were combined within each note, 19 of 20 notes had a positive difference between harness and baseline preferences (Supplementary Figure S1)."
+    },
+    {
+      "body_index": 77,
+      "style": "",
+      "text": "For pancreatic cancer notes, the evaluations produced 311 harness preferences, 70 baseline preferences, and 579 ties. The harness had a positive pooled margin in 19 pancreatic notes and a negative margin in one."
+    },
+    {
+      "body_index": 78,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 79,
+      "style": "Caption",
+      "text": "Figure 2. Physician preferences across all judgments. Panel A shows harness preferred, tied, and baseline preferred judgments overall and by cancer type. Panel B shows pooled harness preference in blue text and individual physician values as circles among judgments without ties. Panel B values are unadjusted."
+    },
+    {
+      "body_index": 80,
+      "style": "",
+      "text": "The adjusted probability of a harness preference among directional judgments was 80.69% (95% CI 76.07% to 84.59%). The breast cancer estimate was 80.31% (95% CI, 73.70% to 85.58%). The pancreatic cancer estimate was 81.05% (95% CI, 74.18% to 86.43%). The same standardized estimates on the odds scale were 4.178 overall (95% CI, 3.18 to 5.49; p < 0.05), 4.08 for breast cancer (95% CI, 2.80 to 5.94; p < 0.05), and 4.278 for pancreatic cancer (95% CI, 2.87 to 6.37; p < 0.05). See Table 5."
+    },
+    {
+      "body_index": 81,
+      "style": "Caption",
+      "text": "Table 5. Adjusted probability of inference harness preference among directional judgments"
+    },
+    {
+      "body_index": 83,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 84,
+      "style": "Heading2",
+      "text": "Sensitivity and physician agreement"
+    },
+    {
+      "body_index": 85,
+      "style": "",
+      "text": "Sensitivity analyses supported the primary findings. When ties were included, the net preference margin favored the harness (+24.0 percentage points; 95% CI, +19.9 to +28.1). At the note level, the harness was preferred in 38 of 40 cases (95.0%). When each physician was excluded individually, adjusted probabilities of harness preference ranged from 78.49% to 83.73% (Supplementary Table S4)."
+    },
+    {
+      "body_index": 86,
+      "style": "",
+      "text": "Pairwise exact agreement ranged from 74.2% to 83.5%, with Cohen's kappa ranging from 0.509 to 0.686 (Figure 3 and Supplementary Table S3)."
+    },
+    {
+      "body_index": 87,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 88,
+      "style": "Caption",
+      "text": "Figure 3. Pairwise exact agreement and Cohen's kappa among four physicians in breast cancer and PDAC. Each breast cancer pair shared 260 judgments, and each PDAC pair shared 240 judgments. The blue scale encodes kappa, and each populated cell reports exact agreement."
+    },
+    {
+      "body_index": 89,
+      "style": "Heading2",
+      "text": "Performance across Clinical Extraction Fields"
+    },
+    {
+      "body_index": 90,
+      "style": "",
+      "text": "We examined physician preferences across the six prespecified clinical extraction fields. Across all 880 evaluations, physicians preferred the harness in 344 comparisons (39.1%), the baseline in 51 (5.8%), and 485 (55.1%) were ties. When ties were excluded, 87.1% favored the harness. The harness was preferred more often than the baseline across all 6 fields, with the largest difference seen in identifying active anticancer medications (132 vs 3). Differences were smaller for distant metastasis and breast cancer type and receptor status, where ties were more common (Figure 4). The adjusted point estimate exceeded 50% for each field; the 95% CI for breast cancer type and receptor status included 50% (59.0%; 95% CI, 35.5% to 79.0%) (Figure 4C)."
+    },
+    {
+      "body_index": 91,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 92,
+      "style": "Caption",
+      "text": "Figure 4. Physician preference by core oncology field. Panel A reports the raw harness, tie, and baseline counts overall and for six fields. Panel B shows the complete preference distribution for each field. Panel C shows adjusted probabilities of harness preference with 95% confidence intervals from one joint exploratory GEE fitted to 395 directional judgments. The model included field, physician, and cancer fixed effects, clustered repeated judgments by note with an exchangeable working correlation, and standardized each field over its observed physician and cancer distribution. Breast cancer type and receptor status applied only to breast cancer notes. Ties were excluded from Panel C. The estimates report preference, not accuracy. The analysis did not perform pairwise field tests or make multiplicity adjusted claims."
+    },
+    {
+      "body_index": 93,
+      "style": "",
+      "text": "We also analyzed physician preferences for each individual note to determine whether the overall advantage was consistent across cases. After combining physician ratings for each note, the harness was preferred in 19 of 20 breast cancer notes and 19 of 20 pancreatic cancer notes. The overall ratings also favored the harness in each physician-by-cancer group. These findings were consistent with the primary analysis and suggest that the observed advantage was not driven by a small number of clinical notes (Supplementary Figure S1)."
+    },
+    {
+      "body_index": 94,
+      "style": "Heading2",
+      "text": "Technical ablation"
+    },
+    {
+      "body_index": 95,
+      "style": "",
+      "text": "A separate technical ablation comprised 120 adjacent comparisons across the same 40 notes. A single nonphysician LLM judge, blinded to configuration identity, evaluated the comparisons. The four configurations are defined in Table 2. The A to B comparison yielded 17 preferences for each configuration and 6 ties (P = 1.000). The B to C comparison yielded 24 preferences for verified extraction and 2 for decomposed extraction, with 14 ties (P = 1.05 × 10⁻⁵). The C to D comparison yielded 19 preferences for verified extraction and 16 for the full harness, with 5 ties (P = .736). The three unadjusted two-sided exact sign tests excluded ties. See Supplementary Figure S2 for the full roadmap."
+    },
+    {
+      "body_index": 96,
+      "style": "Heading1",
+      "text": "DISCUSSION"
+    },
+    {
+      "body_index": 97,
+      "style": "",
+      "text": "In this study, the inference harness was preferred over a single prompt baseline using the same underlying LLM. This advantage was observed in both breast and pancreatic cancer and remained consistent in sensitivity analyses. These findings suggest that a structured inference harness can improve the clinical quality of extracted information, as reflected in physician preferences, without additional model training. The note level results also indicate that the observed preference was not driven by a small number of clinical notes."
+    },
+    {
+      "body_index": 98,
+      "style": "",
+      "text": "Structured extraction can convert long, complex, free-text notes into a compact set of fields that can be checked, searched, and reused downstream. In oncology, this is useful as clinical notes can be complex and contain multiple diagnoses, prior and future treatments, and changes in disease status. Huang et al. [5] demonstrated that iterative prompt engineering with ChatGPT using an API could improve extraction of free-text pathology notes. Similarly, Hein et al. [6] showed that iterative refinement guided by physicians and systematic error analysis could improve structured extraction and could be adapted to other cancer types. Our study built on these studies by using physician feedback to identify recurring errors and develop clinical rules during breast cancer note development. Rather than producing a large, supervised training set, we used the feedback to develop prompts for each field, verification steps, and clinical rules. This approach incorporated physician knowledge into the inference harness for reuse in subsequent extraction tasks. Instead of asking physicians to perform iterative evaluation, we used ChatGPT to organize the established criteria from breast cancer development, and used Qwen2.5-32B as a judge. Prior studies have shown high concordance between LLM-as-judge evaluations and human assessments on text-comparison criteria such as faithfulness and completeness [9,10]. The final harness was preferred over the baseline by independent physicians in pancreatic cancer. This finding suggests that criteria established through physician feedback may be transferable to other cancer types and may reduce the need for repeated physician review during development. "
+    },
+    {
+      "body_index": 99,
+      "style": "",
+      "text": "One recurring challenge we identified was the interpretation of temporal relationships in oncology notes, as reported by prior studies [11,12]. Although the LLM could identify treatment responses documented in the clinical history, it sometimes failed to associate them with the correct disease status. For example, a response to a previous treatment could be incorrectly attributed to the current regimen. This was particularly important for patients who had received multiple lines of therapy, where each treatment response must be associated with treatment history. To reduce this risk, we first revised the prompt to instruct the model to distinguish evidence recorded before and after a regimen change. Beyond the prompt, the response extraction step used the complete note together with structured context on current medications and recent treatment changes. The extracted response then underwent semantic and source support checks. These temporal controls were embedded across the prompt, structured context, and downstream checks, which made their independent contribution difficult to isolate. The physician ratings therefore support the complete workflow but do not determine how much of the observed preference came from the temporal controls alone."
+    },
+    {
+      "body_index": 100,
+      "style": "",
+      "text": "Our ablation analysis suggested that verification was an important component of the inference harness (Supplementary Figure S2). Adding decomposed extraction alone did not produce an overall improvement while adding layers of verification gates resulted in significantly more favorable evaluations. Additionally, the C versus D comparison did not show significant improvement from adding deterministic post processing rules. This suggests that restrictive rules that performed well in one cancer type may not improve performance in another. More restrictive rules may introduce tradeoffs, especially when the terminology or treatment differs between cancer types. For example, some rules developed for breast cancer were specific to hormone status, which is used to classify breast cancer subtypes but is not applicable to PDAC."
+    },
+    {
+      "body_index": 101,
+      "style": "",
+      "text": "Clinically, one potential direction for AI in medicine is the development of personalized AI agents that can run locally and adapt to individual physicians' clinical workflows [13]. As smaller open-weight models become more capable, such agents may eventually be deployed on personal computers or mobile devices [14]. Rather than repeatedly training the underlying model, physicians' feedback could be incorporated into an inference harness that evolves with clinical use [6]. Our study focused on the first step toward this goal: information extraction. The improvement in physician-assessed extraction quality without changing model weights suggests that improving how a model is used, rather than the model itself, may offer an alternative approach to developing personalized clinical AI systems."
+    },
+    {
+      "body_index": 102,
+      "style": "",
+      "text": "This study has several limitations. First, our primary outcome was physician preference rather than absolute extraction accuracy. A tie could indicate that both systems produced acceptable outputs or that both contained errors. Although physician ratings consistently favored the harness, the evaluation included only four physicians and 40 clinical notes from two cancer types within a dataset from a single source. It is worth noting that these notes were real clinical notes rather than synthetic cases or narratives generated by models. They contain repeated information copied from earlier notes, uncertain findings, treatment plans, or even typographical errors that make the extraction task challenging. Nevertheless, further studies are needed to investigate whether the results can be generalized to other cancer types or language models. The observed preference consistently favored the complete harness output as presented in both cancer types and sensitivity analyses. The current design cannot separate the effects of extraction quality, the surrounding workflow, source attribution, and display position. Second, the exploratory ablation was evaluated by a single LLM judge that was not a physician and compared cumulative stages rather than individual components. Therefore, it could not determine the independent contribution of each verification step or clinical rule. Future studies should evaluate extraction accuracy against expert reference standards, include larger and more diverse clinical datasets, and assess the generalizability of the harness across different open-weight models."
+    },
+    {
+      "body_index": 103,
+      "style": "Heading1",
+      "text": "REFERENCES"
+    },
+    {
+      "body_index": 104,
+      "style": "",
+      "text": "1. Kong HJ. Managing Unstructured Big Data in Healthcare System. Healthcare Informatics Research. 2019;25(1):1-2. doi: 10.4258/hir.2019.25.1.1"
+    },
+    {
+      "body_index": 105,
+      "style": "",
+      "text": "2. Wiest IC, Ferber D, Zhu J, et al. Privacy-preserving large language models for structured medical information retrieval. npj Digital Medicine. 2024;7:257. doi: 10.1038/s41746-024-01233-2"
+    },
+    {
+      "body_index": 106,
+      "style": "",
+      "text": "3. Rule A, Bedrick S, Chiang MF, Hribar MR. Length and Redundancy of Outpatient Progress Notes Across a Decade at an Academic Medical Center. JAMA Network Open. 2021;4(7):e2115334. doi: 10.1001/jamanetworkopen.2021.15334"
+    },
+    {
+      "body_index": 107,
+      "style": "",
+      "text": "4. Sushil M, Kennedy VE, Mandair D, et al. CORAL: Expert-Curated Oncology Reports to Advance Language Model Inference. NEJM AI. 2024;1(4). doi: 10.1056/AIdbp2300110"
+    },
+    {
+      "body_index": 108,
+      "style": "",
+      "text": "5. Huang J, Yang DM, Rong R, et al. A critical assessment of using ChatGPT for extracting structured data from clinical notes. npj Digital Medicine. 2024;7:106. doi: 10.1038/s41746-024-01079-8"
+    },
+    {
+      "body_index": 109,
+      "style": "",
+      "text": "6. Hein D, Christie A, Holcomb M, et al. Iterative refinement and goal articulation to optimize large language models for clinical information extraction. npj Digital Medicine. 2025;8:301. doi: 10.1038/s41746-025-01686-z"
+    },
+    {
+      "body_index": 110,
+      "style": "",
+      "text": "7. Sushil M, Kennedy VE, Mandair D, et al. CORAL: expert-Curated medical Oncology Reports to Advance Language model inference. PhysioNet. Version 1.0. 2024. doi: 10.13026/v69y-xa45"
+    },
+    {
+      "body_index": 111,
+      "style": "",
+      "text": "8. Qwen, Yang A, Yang B, et al. Qwen2.5 Technical Report. arXiv:2412.15115. 2025. arXiv: 2412.15115"
+    },
+    {
+      "body_index": 112,
+      "style": "",
+      "text": "9. Gershon R, Ben-Shlomo Y, Yitzhaki S, Sberro A, Tausky O, Golan N, Rabinovitch M, Hasidim AAA, Arianu I, Dagan M, Balicer R, Dagan N. Large language models as judges for clinical generative AI evaluation. npj Digital Medicine. Published online September 25, 2026. doi: 10.1038/s41746-026-03248-3"
+    },
+    {
+      "body_index": 113,
+      "style": "",
+      "text": "10. Williams G, Rutunda S, Nzabakira F, Mateen BA. Human evaluators vs. LLM-as-a-Judge: toward scalable evaluation of GenAI in global health. npj Digital Medicine. 2026;9(1):878. doi: 10.1038/s41746-026-02992-w"
+    },
+    {
+      "body_index": 114,
+      "style": "",
+      "text": "11. Kruse M, Hu S, Derby N, Wu Y, Stonbraker S, Yao B, Wang D, Goldberg EM, Gao Y. Large Language Models with Temporal Reasoning for Longitudinal Clinical Summarization and Prediction. In: Findings of the Association for Computational Linguistics: EMNLP 2025. Association for Computational Linguistics; 2025:20715-20735. doi: 10.18653/v1/2025.findings-emnlp.1128"
+    },
+    {
+      "body_index": 115,
+      "style": "",
+      "text": "12. Kougia V, Sedova A, Stephan AJ, Zaporojets K, Roth B. Analysing zero-shot temporal relation extraction on clinical notes using temporal consistency. In: Proceedings of the 23rd Workshop on Biomedical Natural Language Processing. Association for Computational Linguistics; 2024:72-84. doi: 10.18653/v1/2024.bionlp-1.6"
+    },
+    {
+      "body_index": 116,
+      "style": "",
+      "text": "13. Zhang L, Wölflein G, Ferber D, et al. On-premise medical AI agents for reliable clinical decision-making. Nat Med. 2026;32:3705-3716. doi: 10.1038/s41591-026-04609-x."
+    },
+    {
+      "body_index": 117,
+      "style": "",
+      "text": "14. Liu Z, Zhao C, Iandola F, et al. MobileLLM: Optimizing sub-billion parameter language models for on-device use cases. Proceedings of the 41st International Conference on Machine Learning. 2024;235:32431-32454. Full article."
+    },
+    {
+      "body_index": 118,
+      "style": "",
+      "text": "\n"
+    },
+    {
+      "body_index": 119,
+      "style": "Heading1",
+      "text": "SUPPLEMENTARY MATERIAL"
+    },
+    {
+      "body_index": 120,
+      "style": "Heading2",
+      "text": "Supplementary Methods"
+    },
+    {
+      "body_index": 121,
+      "style": "Heading2",
+      "text": "Data access and holdout definition"
+    },
+    {
+      "body_index": 122,
+      "style": "",
+      "text": "CORAL access is governed by the PhysioNet credentialing and data use process specified by the dataset authors [7]. The 40 holdout note texts and their existing expert annotations were excluded from development, error analysis, and regression testing before the final harness was frozen. Neither the models nor the evaluating physician saw the expert annotations. (eMethods in the Supplement)"
+    },
+    {
+      "body_index": 123,
+      "style": "Heading2",
+      "text": "Assessment and Plan identification"
+    },
+    {
+      "body_index": 124,
+      "style": "",
+      "text": "The harness first used regular expressions to locate the Assessment and Plan section. If no section was found, the model made up to three attempts to reproduce the relevant source text. Each candidate was checked against the original note. If all attempts failed, the harness skipped only the plan branch and continued extraction from the complete note."
+    },
+    {
+      "body_index": 125,
+      "style": "Heading2",
+      "text": "Verification and post processing order"
+    },
+    {
+      "body_index": 126,
+      "style": "",
+      "text": "Each model output for a field passed through the following gates in order."
+    },
+    {
+      "body_index": 127,
+      "style": "",
+      "text": "1. Gate 1 repaired JSON formatting only when parsing failed."
+    },
+    {
+      "body_index": 128,
+      "style": "",
+      "text": "2. Gate 2 checked the output schema and repaired incorrect or leaked keys."
+    },
+    {
+      "body_index": 129,
+      "style": "",
+      "text": "3. Gate 3 checked specificity and semantic alignment for vague answers or answers that did not address the task."
+    },
+    {
+      "body_index": 130,
+      "style": "",
+      "text": "4. Gate 4 trimmed clearly unsupported or contradictory content while retaining supported information."
+    },
+    {
+      "body_index": 131,
+      "style": "",
+      "text": "5. Gate 5 removed completed or historical events from fields for future plans."
+    },
+    {
+      "body_index": 132,
+      "style": "",
+      "text": "After the gates, deterministic filters for each field and clinical hooks across fields addressed repeated errors. Source attribution followed processing after extraction when enabled."
+    },
+    {
+      "body_index": 133,
+      "style": "Heading2",
+      "text": "Insufficient source information"
+    },
+    {
+      "body_index": 134,
+      "style": "",
+      "text": "A hypothetical note may contain imaging findings or other clinical details associated with advanced disease but still lack enough confirmed information supported by the source to assign a formal cancer stage under the extraction rules. In that case, the system returns not stated or leaves the stage field empty. This example does not describe a CORAL patient."
+    },
+    {
+      "body_index": 135,
+      "style": "Heading2",
+      "text": "Model roles during PDAC adaptation"
+    },
+    {
+      "body_index": 136,
+      "style": "",
+      "text": "ChatGPT organized the error categories and clinical distinctions from breast cancer development into a structured review rubric. A local Qwen reviewer used that rubric to compare pipeline outputs with complete pancreatic source notes and flag potential errors. Investigators decided which changes to implement and retained them only after regression testing. Neither ChatGPT nor the Qwen reviewer served as the ablation judge."
+    },
+    {
+      "body_index": 137,
+      "style": "Heading2",
+      "text": "Physician evaluation interface"
+    },
+    {
+      "body_index": 138,
+      "style": "",
+      "text": "Physicians were blinded to system identities. Source attribution was available only with the harness output when present. Physicians reviewed the complete output packages."
+    },
+    {
+      "body_index": 139,
+      "style": "Heading2",
+      "text": "Ablation study judge"
+    },
+    {
+      "body_index": 140,
+      "style": "",
+      "text": "The ablation judge was Codex using model gpt-5.6-sol, reasoning effort xhigh, and service tier default. It reviewed adjacent configuration pairs and received only the source note and two outputs. ChatGPT was used only for the PDAC review rubric role described above."
+    },
+    {
+      "body_index": 141,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 142,
+      "style": "Caption",
+      "text": "Supplementary Table S1. Prespecified core fields used in the exploratory field analysis"
+    },
+    {
+      "body_index": 144,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 145,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 146,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 147,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 148,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 149,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 150,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 151,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 152,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 153,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 154,
+      "style": "",
+      "text": "Supplementary Table S2. Example of blinded physician evaluation of oncology information extraction"
+    },
+    {
+      "body_index": 155,
+      "style": "",
+      "text": "Breast cancer note example."
+    },
+    {
+      "body_index": 156,
+      "style": "",
+      "text": "Selected source-note excerpts"
+    },
+    {
+      "body_index": 157,
+      "style": "",
+      "text": "“newly diagnosed metastatic breast cancer to liver and nodes. She started pembrolizumab and abraxane on 03/11/19 and presents today for cycle 1 day 8.” … “Continue abraxane every week (continuous) and Pembrolizumab every 3 weeks. Monitor TSH”  “Imaging guided by symptoms or every 3-4 months, longer intervals if stable.” "
+    },
+    {
+      "body_index": 158,
+      "style": "",
+      "text": "Evaluators could access the full note and choose A better, Tie, or B better for each field."
+    },
+    {
+      "body_index": 160,
+      "style": "",
+      "text": "\n"
+    },
+    {
+      "body_index": 161,
+      "style": "",
+      "text": "Supplementary Table S2. (continued)"
+    },
+    {
+      "body_index": 163,
+      "style": "",
+      "text": "Note: The 13 breast cancer fields included in the analysis are shown in their original order. Model-cited source text is displayed as generated. System identities are kept blinded as in the evaluation interface."
+    },
+    {
+      "body_index": 164,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 165,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 166,
+      "style": "Caption",
+      "text": "Supplementary Table S3. Pairwise exact agreement and Cohen's kappa"
+    },
+    {
+      "body_index": 168,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 169,
+      "style": "Caption",
+      "text": "Supplementary Table S4. Sensitivity analysis of the overall directional GEE after excluding each physician"
+    },
+    {
+      "body_index": 171,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 172,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 173,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 174,
+      "style": "Caption",
+      "text": "Supplementary Figure S1. Note level preference margins after pooling all four physicians within each cancer type. The margin is the difference between harness and baseline preferences divided by completed judgments for that note. 19 of 20 breast cancer notes and 19 of 20 PDAC notes had positive margins. One PDAC note had a negative margin. This is a preference sensitivity analysis, not an accuracy estimate."
+    },
+    {
+      "body_index": 175,
+      "style": "",
+      "text": ""
+    },
+    {
+      "body_index": 176,
+      "style": "Caption",
+      "text": "Supplementary Figure S2. Panel A shows four cumulative configurations. A was the single prompt baseline with one inference request per note. B added field decomposition. C added semantic refinement, faithfulness review, and temporal verification. D added deterministic inline processing and the complete POST hook layer. Panel B reports three adjacent comparisons across 120 judgments. One blinded nonphysician OpenAI LLM judge evaluated all comparisons. Ties were excluded from two sided exact sign tests. The three unadjusted P values were 1.000, 1.05 × 10⁻⁵, and .736."
+    }
+  ],
+  "tables": [
+    {
+      "body_index": 45,
+      "physical_table_number": 1,
+      "cells": [
+        [
+          "Harness component",
+          "Failure mode addressed",
+          "Example"
+        ],
+        [
+          "Extraction with separate prompts for each field",
+          "Extracting multiple fields in a single prompt may lead to missing or mixed information",
+          "Separate current medication from previous and future treatment plans."
+        ],
+        [
+          "Context that accounts for dependencies",
+          "Related fields contradict one another",
+          "Use metastatic status when interpreting stage and response"
+        ],
+        [
+          "Semantic verification",
+          "The model returns medically related answers that do not address the target question",
+          "Remove a future treatment plan from current response"
+        ],
+        [
+          "Faithfulness trimming",
+          "The model infers a conclusion that is not supported by the note",
+          "Keep a lesion classified as suspected rather than label it as confirmed when a biopsy is pending"
+        ],
+        [
+          "Temporal filtering",
+          "Confusion among past, current, and future information.",
+          "Remove a completed scan from the imaging plan"
+        ],
+        [
+          "Drug and context rules",
+          "A medication may be misclassified when its clinical role is unclear from the drug name alone",
+          "Separate anticancer drugs from home and supportive medications"
+        ],
+        [
+          "Clinical rules across fields",
+          "Stage, nodes, and distant disease become inconsistent",
+          "Keep axillary nodes regional rather than distant"
+        ],
+        [
+          "Source attribution",
+          "A reviewer cannot trace an extracted value",
+          "Return the supporting sentence from the note"
+        ]
+      ]
+    },
+    {
+      "body_index": 59,
+      "physical_table_number": 2,
+      "cells": [
+        [
+          "Configuration",
+          "Description"
+        ],
+        [
+          "A",
+          "A single prompt baseline with one inference request per note."
+        ],
+        [
+          "B",
+          "Decomposed extraction with separate prompts for each field, routing across fields, bounded Assessment and Plan retry, and the shared format and schema safeguards."
+        ],
+        [
+          "C",
+          "Condition B plus the semantic, faithfulness, and temporal verification gates."
+        ],
+        [
+          "D",
+          "Condition C plus deterministic inline processing and the complete POST hook layer used by the full inference harness."
+        ]
+      ]
+    },
+    {
+      "body_index": 71,
+      "physical_table_number": 3,
+      "cells": [
+        [
+          "Physician",
+          "Required judgments",
+          "Harness",
+          "Baseline",
+          "Tie",
+          "Harness share among directional judgments"
+        ],
+        [
+          "01",
+          "260",
+          "75",
+          "21",
+          "164",
+          "78.1%"
+        ],
+        [
+          "02",
+          "260",
+          "65",
+          "8",
+          "187",
+          "89.0%"
+        ],
+        [
+          "03",
+          "260",
+          "103",
+          "22",
+          "135",
+          "82.4%"
+        ],
+        [
+          "04",
+          "260",
+          "71",
+          "24",
+          "165",
+          "74.7%"
+        ],
+        [
+          "All",
+          "1,040",
+          "314",
+          "75",
+          "651",
+          "80.7%"
+        ]
+      ]
+    },
+    {
+      "body_index": 74,
+      "physical_table_number": 4,
+      "cells": [
+        [
+          "Physician",
+          "Required judgments",
+          "Harness",
+          "Baseline",
+          "Tie",
+          "Harness share among directional judgments"
+        ],
+        [
+          "01",
+          "240",
+          "66",
+          "12",
+          "162",
+          "84.6%"
+        ],
+        [
+          "02",
+          "240",
+          "74",
+          "9",
+          "157",
+          "89.2%"
+        ],
+        [
+          "03",
+          "240",
+          "100",
+          "21",
+          "119",
+          "82.6%"
+        ],
+        [
+          "04",
+          "240",
+          "71",
+          "28",
+          "141",
+          "71.7%"
+        ],
+        [
+          "All",
+          "960",
+          "311",
+          "70",
+          "579",
+          "81.6%"
+        ]
+      ]
+    },
+    {
+      "body_index": 82,
+      "physical_table_number": 5,
+      "cells": [
+        [
+          "Scope",
+          "Directional judgments",
+          "Harness",
+          "Baseline",
+          "Note clusters",
+          "Adjusted probability (95% CI)",
+          "Adjusted odds ratio (95% CI)",
+          "P value"
+        ],
+        [
+          "Overall",
+          "770",
+          "625",
+          "145",
+          "40",
+          "80.69% (76.07%-84.59%)",
+          "4.178 (3.179-5.491)",
+          "1.1e-24"
+        ],
+        [
+          "Breast cancer",
+          "389",
+          "314",
+          "75",
+          "20",
+          "80.31% (73.70%-85.58%)",
+          "4.079 (2.803-5.935)",
+          "2.09e-13"
+        ],
+        [
+          "PDAC",
+          "381",
+          "311",
+          "70",
+          "20",
+          "81.05% (74.18%-86.43%)",
+          "4.278 (2.873-6.369)",
+          "8.18e-13"
+        ]
+      ]
+    },
+    {
+      "body_index": 143,
+      "physical_table_number": 6,
+      "cells": [
+        [
+          "Core field",
+          "Applicability",
+          "Rating field",
+          "Evaluation definition"
+        ],
+        [
+          "Active anticancer medications",
+          "Breast cancer and PDAC",
+          "Current_Medications.current_meds",
+          "Anticancer drugs currently being taken or administered. Supportive or home medications, completed or stopped drugs, and drugs that are only planned are excluded."
+        ],
+        [
+          "Stage",
+          "Breast cancer and PDAC",
+          "Cancer_Diagnosis.Stage_of_Cancer",
+          "Cancer stage, TNM, or resectability status, retaining original and current time context when both are documented."
+        ],
+        [
+          "Distant metastasis",
+          "Breast cancer and PDAC",
+          "Cancer_Diagnosis.Distant Metastasis",
+          "Presence, absence, sites, and certainty of distant spread; regional nodes are not counted as distant metastasis."
+        ],
+        [
+          "Treatment response",
+          "Breast cancer and PDAC",
+          "Response_Assessment.response_assessment",
+          "Response to the current or most recently completed anticancer treatment, linked to the applicable regimen and supporting evidence."
+        ],
+        [
+          "Breast cancer type and receptors",
+          "Breast cancer only",
+          "Cancer_Diagnosis.Type_of_Cancer",
+          "Breast histology and the individual ER, PR, and HER2 results when documented."
+        ],
+        [
+          "Completed molecular or genetic results",
+          "Breast cancer and PDAC",
+          "Genetic_Testing_Results.genetic_testing_results",
+          "Completed germline, somatic, or other molecular results; pending or merely ordered tests are excluded."
+        ]
+      ]
+    },
+    {
+      "body_index": 159,
+      "physical_table_number": 7,
+      "cells": [
+        [
+          "Extraction field",
+          "System A",
+          "System B"
+        ],
+        [
+          "Q1  Current medications",
+          "pembrolizumab, abraxane\n\nModel-cited source: [\"Metastatic breast cancer - axillary pain improved which is hopeful for early treatment response - Continue abraxane every week (continuous) and Pembrolizumab every 3 weeks.\"]",
+          "Albuterol, Ambien CR, Brimonidine, Cyclobenzaprine, Lorazepam, Morphine, OxyCodone, Tramadol, Esomeprazole, Prochlorperazine, Rivaroxaban, Simethicone, Naloxone"
+        ],
+        [
+          "Q2  Cancer stage",
+          "Stage IV (metastatic)\n\nModel-cited source: [\"newly diagnosed metastatic breast cancer to liver and nodes.\"]",
+          "Not specified"
+        ],
+        [
+          "Q3  Distant metastasis",
+          "Yes, to liver and nodes\n\nModel-cited source: [\"newly diagnosed metastatic breast cancer to liver and nodes.\"]",
+          "Yes (liver and nodes)"
+        ],
+        [
+          "Q4  Treatment response",
+          "Imaging studies reviewed today show clinical or radiological evidence of progression of metastatic ER negative, HER2 negative breast cancer. Specifically, the hypermetabolic caudate lobe lesion has increased in size when compared to prior CT abdomen/pelvis from 09/29/2018.\n\nModel-cited source: [\"newly diagnosed metastatic breast cancer to liver and nodes.\"]",
+          "Evidence of progression"
+        ],
+        [
+          "Q5  Type / receptors (ER/PR/HER2)",
+          "ER-/PR-/HER2- triple negative invasive ductal carcinoma (TNBC)",
+          "Metastatic ER negative, HER2 negative breast cancer"
+        ],
+        [
+          "Q6  Molecular / genetic results",
+          "Germline mutation testing positive for MSH2 c.1906G>C (p.Ala636Pro). Genetic testing 05/19/18: Negative for BRCA 1/2, ATM, CDH1, CHEK2, PALB2, PTEN, STK11, TP53. Lynch syndrome panel (blood): 5 genes were analyzed: EPCAM, MLH1, MSH2, MSH6, and PMS2. Positive for: MSH2 c.1906G>C (p.Ala636Pro). Loss of MSH2, MSH6 in tumor samples.\n\nModel-cited source: [\"Genetic testing 05/19/18: Negative for BRCA 1/2, ATM, CDH1, CHEK2, PALB2, PTEN, S\"]",
+          "Positive for MSH2 mutation"
+        ]
+      ]
+    },
+    {
+      "body_index": 162,
+      "physical_table_number": 8,
+      "cells": [
+        [
+          "Extraction field",
+          "System A",
+          "System B"
+        ],
+        [
+          "Q7  Genetic testing plan",
+          "None planned.",
+          "None"
+        ],
+        [
+          "Q8  Supportive medications",
+          "tramadol 50 mg tablet, morphine (MS CONTIN) 15 mg 12 hr ER tablet, oxyCODONE (ROXICODONE) 5 mg tablet, Xarelto\n\nModel-cited source: [\"Continue MS Contin 15mg BID, oxycodone prn, flexeril, and ativan - continue stool softener to prevent opioid induced constipation F/u 2 weeks then every 3 weeks\"]",
+          "Ativan, Compazine, Prilosec, Mag Oxide, Stool Softener"
+        ],
+        [
+          "Q9  Procedure plan",
+          "Due to poor peripheral access, she will need a port, hopefully she can get it next week\n\nModel-cited source: [\"Due to poor peripheral access she will need a port, hopefully she can get it next week\"]",
+          "Port placement"
+        ],
+        [
+          "Q10  Imaging plan",
+          "No imaging planned.",
+          "Guided by symptoms or every 3-4 months"
+        ],
+        [
+          "Q11  Lab plan",
+          "Monitor TSH\n\nModel-cited source: [\"Monitor TSH\"]",
+          "Monitor TSH"
+        ],
+        [
+          "Q12  Medication plan",
+          "Continue abraxane every week (continuous) and Pembrolizumab every 3 weeks. Continue ativan and compazine prn. Rx prilosec 40mg qd. Rx mag oxide 400mg qhs. Continue MS Contin 15mg BID, oxycodone prn, flexeril, and ativan. Continue stool softener to prevent opioid-induced constipation.\n\nModel-cited source: [\"Continue abraxane every week (continuous) and Pembrolizumab every 3 weeks. Continue ativan and compazine prn. Rx prilosec 40mg qd. Rx mag oxide 400mg\"]",
+          "Continue current medications, add magnesium oxide for neuropathy"
+        ],
+        [
+          "Q13  Recent treatment changes",
+          "Restart xarelto, stop for port placement per IR; Rx prilosec 40mg qd; Rx mag oxide 400mg qhs\n\nModel-cited source: [\"Jugular clot - restart xarelto, stop for port placement per IR ... - Rx prilosec 40mg qd ... - Rx mag oxide 400mg qhs\"]",
+          "None"
+        ]
+      ]
+    },
+    {
+      "body_index": 167,
+      "physical_table_number": 9,
+      "cells": [
+        [
+          "Cancer",
+          "Physician pair",
+          "Shared judgments",
+          "Exact agreement",
+          "Cohen's kappa"
+        ],
+        [
+          "Breast cancer",
+          "Physician 1 vs Physician 2",
+          "260",
+          "83.5%",
+          "0.649"
+        ],
+        [
+          "Breast cancer",
+          "Physician 1 vs Physician 3",
+          "260",
+          "82.7%",
+          "0.686"
+        ],
+        [
+          "Breast cancer",
+          "Physician 1 vs Physician 4",
+          "260",
+          "81.5%",
+          "0.640"
+        ],
+        [
+          "Breast cancer",
+          "Physician 2 vs Physician 3",
+          "260",
+          "74.2%",
+          "0.509"
+        ],
+        [
+          "Breast cancer",
+          "Physician 2 vs Physician 4",
+          "260",
+          "77.3%",
+          "0.520"
+        ],
+        [
+          "Breast cancer",
+          "Physician 3 vs Physician 4",
+          "260",
+          "75.0%",
+          "0.549"
+        ],
+        [
+          "PDAC",
+          "Physician 1 vs Physician 2",
+          "240",
+          "79.6%",
+          "0.567"
+        ],
+        [
+          "PDAC",
+          "Physician 1 vs Physician 3",
+          "240",
+          "78.3%",
+          "0.603"
+        ],
+        [
+          "PDAC",
+          "Physician 1 vs Physician 4",
+          "240",
+          "77.1%",
+          "0.556"
+        ],
+        [
+          "PDAC",
+          "Physician 2 vs Physician 3",
+          "240",
+          "77.9%",
+          "0.594"
+        ],
+        [
+          "PDAC",
+          "Physician 2 vs Physician 4",
+          "240",
+          "76.7%",
+          "0.551"
+        ],
+        [
+          "PDAC",
+          "Physician 3 vs Physician 4",
+          "240",
+          "75.8%",
+          "0.580"
+        ]
+      ]
+    },
+    {
+      "body_index": 170,
+      "physical_table_number": 10,
+      "cells": [
+        [
+          "Excluded physician",
+          "Directional judgments",
+          "Notes",
+          "Adjusted probability (95% CI)",
+          "Adjusted odds ratio (95% CI)",
+          "P value"
+        ],
+        [
+          "Physician 01",
+          "596",
+          "40",
+          "80.86% (76.44%-84.61%)",
+          "4.224 (3.244-5.500)",
+          "1.06e-26"
+        ],
+        [
+          "Physician 02",
+          "614",
+          "40",
+          "78.49% (73.30%-82.91%)",
+          "3.650 (2.745-4.852)",
+          "5.03e-19"
+        ],
+        [
+          "Physician 03",
+          "524",
+          "40",
+          "80.10% (75.27%-84.19%)",
+          "4.025 (3.044-5.324)",
+          "1.6e-22"
+        ],
+        [
+          "Physician 04",
+          "576",
+          "40",
+          "83.73% (79.18%-87.45%)",
+          "5.147 (3.803-6.966)",
+          "2.55e-26"
+        ]
+      ]
+    }
+  ],
+  "generated_files": [
+    {
+      "path": "sections/frontmatter.tex",
+      "sha256": "7fd54a05f5a764e6184cdeafdd829204f23b2c69fef33fcf0da68faf8e53f413",
+      "bytes": 5328
+    },
+    {
+      "path": "sections/manuscript.tex",
+      "sha256": "b2387f33be17d6278e47247e9b5013ace6c94c49a48be4c650256c7a6f943fe2",
+      "bytes": 37507
+    },
+    {
+      "path": "sections/references.tex",
+      "sha256": "40d64e7e7c7c8323f39ad5137cd8eab8c924e57b6d9c98d9d65cd9068569cc7f",
+      "bytes": 184
+    },
+    {
+      "path": "sections/supplement.tex",
+      "sha256": "f5ec1963ef33d5e0efc62244dfdbbadacbb878b0a6d9194b1701fa2ef88fb7da",
+      "bytes": 16922
+    },
+    {
+      "path": "references.bib",
+      "sha256": "f577ca22f315677546360b39721a9a82b64acabfd504bc75b54e28c69cd097f3",
+      "bytes": 4067
+    },
+    {
+      "path": "figures/figure1.png",
+      "sha256": "5d8ec15eb17b48509bc5e47354c95f10da39b98cafe7862f9e99851d4fd89b29",
+      "bytes": 173836
+    },
+    {
+      "path": "figures/figure2.png",
+      "sha256": "fa6bc27472b490c67ac9dc1afe35bb420e98d4cc7dc39eaf639266141f3b6374",
+      "bytes": 239259
+    },
+    {
+      "path": "figures/figure3.png",
+      "sha256": "c2961cdf8d1c5ba93c4c08b495b791d2d27794bf6f7ada2f63f59a8e45c0f18d",
+      "bytes": 109032
+    },
+    {
+      "path": "figures/figure4.png",
+      "sha256": "a0edf106dffc1c40e85f33ab791f6d3a28c2203571bfe1e43b98d99898dbbad7",
+      "bytes": 95940
+    },
+    {
+      "path": "figures/supplementary_figure_s1.png",
+      "sha256": "1a0bb7c2ee3b36d92f0e3a52b530ead7e6304b7d8bd3295c6fccf6d21f87a10e",
+      "bytes": 57778
+    },
+    {
+      "path": "figures/supplementary_figure_s2.png",
+      "sha256": "eff28a2eee8ffab41a78b278ba620f28af059d1a5c0845d091ed051521b17e61",
+      "bytes": 142711
+    }
+  ]
+}

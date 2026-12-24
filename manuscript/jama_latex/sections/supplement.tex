@@ -1,0 +1,318 @@
+\clearpage
+
+\supplementnumbering
+
+\section*{SUPPLEMENTARY MATERIAL}
+
+\addcontentsline{toc}{section}{SUPPLEMENTARY MATERIAL}
+
+\subsection*{Supplementary Methods}
+
+\addcontentsline{toc}{subsection}{Supplementary Methods}
+
+\subsection*{Data access and holdout definition}
+
+\addcontentsline{toc}{subsection}{Data access and holdout definition}
+
+CORAL access is governed by the PhysioNet credentialing and data use process specified by the dataset authors \cite{ref7}. The 40 holdout note texts and their existing expert annotations were excluded from development, error analysis, and regression testing before the final harness was frozen. Neither the models nor the evaluating physician saw the expert annotations. (eMethods in the Supplement)\par
+
+\subsection*{Assessment and Plan identification}
+
+\addcontentsline{toc}{subsection}{Assessment and Plan identification}
+
+The harness first used regular expressions to locate the Assessment and Plan section. If no section was found, the model made up to three attempts to reproduce the relevant source text. Each candidate was checked against the original note. If all attempts failed, the harness skipped only the plan branch and continued extraction from the complete note.\par
+
+\subsection*{Verification and post processing order}
+
+\addcontentsline{toc}{subsection}{Verification and post processing order}
+
+Each model output for a field passed through the following gates in order.\par
+
+1. Gate 1 repaired JSON formatting only when parsing failed.\par
+
+2. Gate 2 checked the output schema and repaired incorrect or leaked keys.\par
+
+3. Gate 3 checked specificity and semantic alignment for vague answers or answers that did not address the task.\par
+
+4. Gate 4 trimmed clearly unsupported or contradictory content while retaining supported information.\par
+
+5. Gate 5 removed completed or historical events from fields for future plans.\par
+
+After the gates, deterministic filters for each field and clinical hooks across fields addressed repeated errors. Source attribution followed processing after extraction when enabled.\par
+
+\subsection*{Insufficient source information}
+
+\addcontentsline{toc}{subsection}{Insufficient source information}
+
+A hypothetical note may contain imaging findings or other clinical details associated with advanced disease but still lack enough confirmed information supported by the source to assign a formal cancer stage under the extraction rules. In that case, the system returns not stated or leaves the stage field empty. This example does not describe a CORAL patient.\par
+
+\subsection*{Model roles during PDAC adaptation}
+
+\addcontentsline{toc}{subsection}{Model roles during PDAC adaptation}
+
+ChatGPT organized the error categories and clinical distinctions from breast cancer development into a structured review rubric. A local Qwen reviewer used that rubric to compare pipeline outputs with complete pancreatic source notes and flag potential errors. Investigators decided which changes to implement and retained them only after regression testing. Neither ChatGPT nor the Qwen reviewer served as the ablation judge.\par
+
+\subsection*{Physician evaluation interface}
+
+\addcontentsline{toc}{subsection}{Physician evaluation interface}
+
+Physicians were blinded to system identities. Source attribution was available only with the harness output when present. Physicians reviewed the complete output packages.\par
+
+\subsection*{Ablation study judge}
+
+\addcontentsline{toc}{subsection}{Ablation study judge}
+
+The ablation judge was Codex using model gpt-5.6-sol, reasoning effort xhigh, and service tier default. It reviewed adjacent configuration pairs and received only the source note and two outputs. ChatGPT was used only for the PDAC review rubric role described above.\par
+
+\clearpage
+
+\begin{singlespace}
+\footnotesize
+\begin{longtable}{@{}L{0.180\linewidth} L{0.130\linewidth} L{0.300\linewidth} L{0.330\linewidth}@{}}
+\caption{Prespecified core fields used in the exploratory field analysis}\label{stab:1} \\
+\toprule
+\rowcolor{TableHeader}\textbf{Core field} & \textbf{Applicability} & \textbf{Rating field} & \textbf{Evaluation definition} \\
+\midrule
+\endfirsthead
+\multicolumn{4}{l}{\textbf{\tablename~\thetable.} Prespecified core fields used in the exploratory field analysis (continued)} \\
+\toprule
+\rowcolor{TableHeader}\textbf{Core field} & \textbf{Applicability} & \textbf{Rating field} & \textbf{Evaluation definition} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\footnotesize Continued on next page} \\
+\endfoot
+\bottomrule
+\endlastfoot
+Active anticancer medications & Breast cancer and PDAC & Current\_\allowbreak{}Medications.current\_\allowbreak{}meds & Anticancer drugs currently being taken or administered. Supportive or home medications, completed or stopped drugs, and drugs that are only planned are excluded. \\
+\addlinespace[2pt]
+Stage & Breast cancer and PDAC & Cancer\_\allowbreak{}Diagnosis.Stage\_\allowbreak{}of\_\allowbreak{}Cancer & Cancer stage, TNM, or resectability status, retaining original and current time context when both are documented. \\
+\addlinespace[2pt]
+Distant metastasis & Breast cancer and PDAC & Cancer\_\allowbreak{}Diagnosis.Distant Metastasis & Presence, absence, sites, and certainty of distant spread; regional nodes are not counted as distant metastasis. \\
+\addlinespace[2pt]
+Treatment response & Breast cancer and PDAC & Response\_\allowbreak{}Assessment.response\_\allowbreak{}assessment & Response to the current or most recently completed anticancer treatment, linked to the applicable regimen and supporting evidence. \\
+\addlinespace[2pt]
+Breast cancer type and receptors & Breast cancer only & Cancer\_\allowbreak{}Diagnosis.Type\_\allowbreak{}of\_\allowbreak{}Cancer & Breast histology and the individual ER, PR, and HER2 results when documented. \\
+\addlinespace[2pt]
+Completed molecular or genetic results & Breast cancer and PDAC & Genetic\_\allowbreak{}Testing\_\allowbreak{}Results.genetic\_\allowbreak{}testing\_\allowbreak{}results & Completed germline, somatic, or other molecular results; pending or merely ordered tests are excluded. \\
+\addlinespace[2pt]
+\end{longtable}
+\end{singlespace}
+
+\clearpage
+
+\clearpage
+
+\begin{landscape}
+
+\begin{singlespace}
+
+\captionof{table}{Example of blinded physician evaluation of oncology information extraction}\label{stab:2}
+
+\end{singlespace}
+
+Breast cancer note example.\par
+
+Selected source-note excerpts\par
+
+“newly diagnosed metastatic breast cancer to liver and nodes. She started pembrolizumab and abraxane on 03/11/19 and presents today for cycle 1 day 8.” … “Continue abraxane every week (continuous) and Pembrolizumab every 3 weeks. Monitor TSH”  “Imaging guided by symptoms or every 3-4 months, longer intervals if stable.” \par
+
+Evaluators could access the full note and choose A better, Tie, or B better for each field.\par
+
+\begingroup
+
+\renewcommand{\theHtable}{supp.s2part1}
+
+\begin{singlespace}
+\footnotesize
+\begin{longtable}{@{}L{0.170\linewidth} L{0.385\linewidth} L{0.385\linewidth}@{}}
+\toprule
+\rowcolor{TableHeader}\textbf{Extraction field} & \textbf{System A} & \textbf{System B} \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{TableHeader}\textbf{Extraction field} & \textbf{System A} & \textbf{System B} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize Continued on next page} \\
+\endfoot
+\bottomrule
+\endlastfoot
+Q1  Current medications & pembrolizumab, abraxane\par Model-cited source: ["Metastatic breast cancer - axillary pain improved which is hopeful for early treatment response - Continue abraxane every week (continuous) and Pembrolizumab every 3 weeks."] & Albuterol, Ambien CR, Brimonidine, Cyclobenzaprine, Lorazepam, Morphine, OxyCodone, Tramadol, Esomeprazole, Prochlorperazine, Rivaroxaban, Simethicone, Naloxone \\
+\addlinespace[2pt]
+Q2  Cancer stage & Stage IV (metastatic)\par Model-cited source: ["newly diagnosed metastatic breast cancer to liver and nodes."] & Not specified \\
+\addlinespace[2pt]
+Q3  Distant metastasis & Yes, to liver and nodes\par Model-cited source: ["newly diagnosed metastatic breast cancer to liver and nodes."] & Yes (liver and nodes) \\
+\addlinespace[2pt]
+Q4  Treatment response & Imaging studies reviewed today show clinical or radiological evidence of progression of metastatic ER negative, HER2 negative breast cancer. Specifically, the hypermetabolic caudate lobe lesion has increased in size when compared to prior CT abdomen/pelvis from 09/29/2018.\par Model-cited source: ["newly diagnosed metastatic breast cancer to liver and nodes."] & Evidence of progression \\
+\addlinespace[2pt]
+Q5  Type / receptors (ER/PR/HER2) & ER-/PR-/HER2- triple negative invasive ductal carcinoma (TNBC) & Metastatic ER negative, HER2 negative breast cancer \\
+\addlinespace[2pt]
+Q6  Molecular / genetic results & Germline mutation testing positive for MSH2 c.1906G>C (p.Ala636Pro). Genetic testing 05/19/18: Negative for BRCA 1/2, ATM, CDH1, CHEK2, PALB2, PTEN, STK11, TP53. Lynch syndrome panel (blood): 5 genes were analyzed: EPCAM, MLH1, MSH2, MSH6, and PMS2. Positive for: MSH2 c.1906G>C (p.Ala636Pro). Loss of MSH2, MSH6 in tumor samples.\par Model-cited source: ["Genetic testing 05/19/18: Negative for BRCA 1/2, ATM, CDH1, CHEK2, PALB2, PTEN, S"] & Positive for MSH2 mutation \\
+\addlinespace[2pt]
+\end{longtable}
+\end{singlespace}
+
+\endgroup
+
+\addtocounter{table}{-1}
+
+\clearpage
+
+\begin{center}\footnotesize\textbf{Supplementary Table~\ref{stab:2}.} (continued)\end{center}
+
+\begingroup
+
+\renewcommand{\theHtable}{supp.s2part2}
+
+\begin{singlespace}
+\footnotesize
+\begin{longtable}{@{}L{0.170\linewidth} L{0.385\linewidth} L{0.385\linewidth}@{}}
+\toprule
+\rowcolor{TableHeader}\textbf{Extraction field} & \textbf{System A} & \textbf{System B} \\
+\midrule
+\endfirsthead
+\toprule
+\rowcolor{TableHeader}\textbf{Extraction field} & \textbf{System A} & \textbf{System B} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize Continued on next page} \\
+\endfoot
+\bottomrule
+\endlastfoot
+Q7  Genetic testing plan & None planned. & None \\
+\addlinespace[2pt]
+Q8  Supportive medications & tramadol 50 mg tablet, morphine (MS CONTIN) 15 mg 12 hr ER tablet, oxyCODONE (ROXICODONE) 5 mg tablet, Xarelto\par Model-cited source: ["Continue MS Contin 15mg BID, oxycodone prn, flexeril, and ativan - continue stool softener to prevent opioid induced constipation F/u 2 weeks then every 3 weeks"] & Ativan, Compazine, Prilosec, Mag Oxide, Stool Softener \\
+\addlinespace[2pt]
+Q9  Procedure plan & Due to poor peripheral access, she will need a port, hopefully she can get it next week\par Model-cited source: ["Due to poor peripheral access she will need a port, hopefully she can get it next week"] & Port placement \\
+\addlinespace[2pt]
+Q10  Imaging plan & No imaging planned. & Guided by symptoms or every 3-4 months \\
+\addlinespace[2pt]
+Q11  Lab plan & Monitor TSH\par Model-cited source: ["Monitor TSH"] & Monitor TSH \\
+\addlinespace[2pt]
+Q12  Medication plan & Continue abraxane every week (continuous) and Pembrolizumab every 3 weeks. Continue ativan and compazine prn. Rx prilosec 40mg qd. Rx mag oxide 400mg qhs. Continue MS Contin 15mg BID, oxycodone prn, flexeril, and ativan. Continue stool softener to prevent opioid-induced constipation.\par Model-cited source: ["Continue abraxane every week (continuous) and Pembrolizumab every 3 weeks. Continue ativan and compazine prn. Rx prilosec 40mg qd. Rx mag oxide 400mg"] & Continue current medications, add magnesium oxide for neuropathy \\
+\addlinespace[2pt]
+Q13  Recent treatment changes & Restart xarelto, stop for port placement per IR; Rx prilosec 40mg qd; Rx mag oxide 400mg qhs\par Model-cited source: ["Jugular clot - restart xarelto, stop for port placement per IR ... - Rx prilosec 40mg qd ... - Rx mag oxide 400mg qhs"] & None \\
+\addlinespace[2pt]
+\end{longtable}
+\end{singlespace}
+
+\endgroup
+
+\addtocounter{table}{-1}
+
+\begin{singlespace}\footnotesize
+
+Note: The 13 breast cancer fields included in the analysis are shown in their original order. Model-cited source text is displayed as generated. System identities are kept blinded as in the evaluation interface.\par
+
+\end{singlespace}
+
+\end{landscape}
+
+\clearpage
+
+\clearpage
+
+\begin{singlespace}
+\footnotesize
+\begin{longtable}{@{}L{0.130\linewidth} L{0.210\linewidth} C{0.160\linewidth} C{0.180\linewidth} C{0.200\linewidth}@{}}
+\caption{Pairwise exact agreement and Cohen's kappa}\label{stab:3} \\
+\toprule
+\rowcolor{TableHeader}\textbf{Cancer} & \textbf{Physician pair} & \textbf{Shared judgments} & \textbf{Exact agreement} & \textbf{Cohen's kappa} \\
+\midrule
+\endfirsthead
+\multicolumn{5}{l}{\textbf{\tablename~\thetable.} Pairwise exact agreement and Cohen's kappa (continued)} \\
+\toprule
+\rowcolor{TableHeader}\textbf{Cancer} & \textbf{Physician pair} & \textbf{Shared judgments} & \textbf{Exact agreement} & \textbf{Cohen's kappa} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\footnotesize Continued on next page} \\
+\endfoot
+\bottomrule
+\endlastfoot
+Breast cancer & Physician 1 vs Physician 2 & 260 & 83.5\% & 0.649 \\
+\addlinespace[2pt]
+Breast cancer & Physician 1 vs Physician 3 & 260 & 82.7\% & 0.686 \\
+\addlinespace[2pt]
+Breast cancer & Physician 1 vs Physician 4 & 260 & 81.5\% & 0.640 \\
+\addlinespace[2pt]
+Breast cancer & Physician 2 vs Physician 3 & 260 & 74.2\% & 0.509 \\
+\addlinespace[2pt]
+Breast cancer & Physician 2 vs Physician 4 & 260 & 77.3\% & 0.520 \\
+\addlinespace[2pt]
+Breast cancer & Physician 3 vs Physician 4 & 260 & 75.0\% & 0.549 \\
+\addlinespace[2pt]
+PDAC & Physician 1 vs Physician 2 & 240 & 79.6\% & 0.567 \\
+\addlinespace[2pt]
+PDAC & Physician 1 vs Physician 3 & 240 & 78.3\% & 0.603 \\
+\addlinespace[2pt]
+PDAC & Physician 1 vs Physician 4 & 240 & 77.1\% & 0.556 \\
+\addlinespace[2pt]
+PDAC & Physician 2 vs Physician 3 & 240 & 77.9\% & 0.594 \\
+\addlinespace[2pt]
+PDAC & Physician 2 vs Physician 4 & 240 & 76.7\% & 0.551 \\
+\addlinespace[2pt]
+PDAC & Physician 3 vs Physician 4 & 240 & 75.8\% & 0.580 \\
+\addlinespace[2pt]
+\end{longtable}
+\end{singlespace}
+
+\clearpage
+
+\clearpage
+
+\begin{landscape}
+
+\begin{singlespace}
+\footnotesize
+\begin{longtable}{@{}L{0.150\linewidth} C{0.130\linewidth} C{0.090\linewidth} C{0.210\linewidth} C{0.210\linewidth} C{0.130\linewidth}@{}}
+\caption{Sensitivity analysis of the overall directional GEE after excluding each physician}\label{stab:4} \\
+\toprule
+\rowcolor{TableHeader}\textbf{Excluded physician} & \textbf{Directional judgments} & \textbf{Notes} & \textbf{Adjusted probability (95\% CI)} & \textbf{Adjusted odds ratio (95\% CI)} & \textbf{P value} \\
+\midrule
+\endfirsthead
+\multicolumn{6}{l}{\textbf{\tablename~\thetable.} Sensitivity analysis of the overall directional GEE after excluding each physician (continued)} \\
+\toprule
+\rowcolor{TableHeader}\textbf{Excluded physician} & \textbf{Directional judgments} & \textbf{Notes} & \textbf{Adjusted probability (95\% CI)} & \textbf{Adjusted odds ratio (95\% CI)} & \textbf{P value} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\footnotesize Continued on next page} \\
+\endfoot
+\bottomrule
+\endlastfoot
+Physician 01 & 596 & 40 & 80.86\% (76.44\%-84.61\%) & 4.224 (3.244-5.500) & 1.06e-26 \\
+\addlinespace[2pt]
+Physician 02 & 614 & 40 & 78.49\% (73.30\%-82.91\%) & 3.650 (2.745-4.852) & 5.03e-19 \\
+\addlinespace[2pt]
+Physician 03 & 524 & 40 & 80.10\% (75.27\%-84.19\%) & 4.025 (3.044-5.324) & 1.6e-22 \\
+\addlinespace[2pt]
+Physician 04 & 576 & 40 & 83.73\% (79.18\%-87.45\%) & 5.147 (3.803-6.966) & 2.55e-26 \\
+\addlinespace[2pt]
+\end{longtable}
+\end{singlespace}
+
+\end{landscape}
+
+\clearpage
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth,height=0.73\textheight,keepaspectratio]{figures/supplementary_figure_s1.png}
+\caption{Note level preference margins after pooling all four physicians within each cancer type. The margin is the difference between harness and baseline preferences divided by completed judgments for that note. 19 of 20 breast cancer notes and 19 of 20 PDAC notes had positive margins. One PDAC note had a negative margin. This is a preference sensitivity analysis, not an accuracy estimate.}
+\label{sfig:1}
+\end{figure}
+\clearpage
+
+\clearpage
+\begin{figure}[p]
+\centering
+\includegraphics[width=\textwidth,height=0.73\textheight,keepaspectratio]{figures/supplementary_figure_s2.png}
+\caption{Panel A shows four cumulative configurations. A was the single prompt baseline with one inference request per note. B added field decomposition. C added semantic refinement, faithfulness review, and temporal verification. D added deterministic inline processing and the complete POST hook layer. Panel B reports three adjacent comparisons across 120 judgments. One blinded nonphysician OpenAI LLM judge evaluated all comparisons. Ties were excluded from two sided exact sign tests. The three unadjusted P values were 1.000, 1.05 × 10\textsuperscript{-5}, and .736.}
+\label{sfig:2}
+\end{figure}
+\clearpage

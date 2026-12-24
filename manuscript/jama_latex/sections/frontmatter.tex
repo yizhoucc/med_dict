@@ -1,0 +1,73 @@
+\begingroup
+
+\thispagestyle{plain}
+
+\begin{singlespace}
+
+\begin{center}
+
+{\Large\bfseries Physician Evaluation of a Multistage Large Language Model Inference Harness for Oncology Information Extraction\par}
+
+\vspace{2\baselineskip}
+
+{\large Yuqing Wang\textsuperscript{1,2}, Yizhou Chen\textsuperscript{3}, Inae Park\textsuperscript{1}, Simo Du\textsuperscript{4}, Zhengrui Xiao\textsuperscript{5}, Jiasen He\textsuperscript{6}, Jiahao Peng\textsuperscript{1}, Kevin Han\textsuperscript{7}, Lili Zhang\textsuperscript{8}, Bolun Liu\textsuperscript{9}, Balazs Halmos\textsuperscript{5}, Sunit Jariwala\textsuperscript{10}\par}
+
+\end{center}
+
+\vspace{2\baselineskip}
+
+1. Department of Medicine, Montefiore Medical Center, Albert Einstein College of Medicine, Bronx, NY 10466, USA.\par
+
+2. Division of Hematology and Oncology, Department of Medicine, Westchester Medical Center, New York Medical College, Valhalla, NY 10595, USA.\par
+
+3. Neuroscience Institute, Carnegie Mellon University, Pittsburgh, PA 15213, USA.\par
+
+4. Division of Hematology and Oncology, Department of Internal Medicine, University of Arkansas for Medical Sciences, Little Rock, AR 72205, USA.\par
+
+5. Department of Oncology, Montefiore Einstein Comprehensive Cancer Center, Albert Einstein College of Medicine, Bronx, NY 10461, USA.\par
+
+6. Department of Pediatrics, The University of Texas MD Anderson Cancer Center, Houston, TX 77030, USA.\par
+
+7. Division of Geriatrics, Gerontology, and Palliative Care, Department of Medicine, University of California San Diego, San Diego, CA 92103, USA.\par
+
+8. Division of Hematology and Oncology, John Theurer Cancer Center, Hackensack University Medical Center, Hackensack, NJ 07601, USA.\par
+
+9. Department of Hospital Internal Medicine, Mayo Clinic Health System, Mankato, MN 56001, USA.\par
+
+10. Division of Allergy and Immunology, Department of Medicine, Montefiore Medical Center, Albert Einstein College of Medicine, Bronx, NY 10461, USA.\par
+
+\par\vfill
+
+\end{singlespace}
+
+\endgroup
+
+\clearpage
+
+\section*{Key Points}
+
+\addcontentsline{toc}{section}{Key Points}
+
+\textbf{Question} Can a multistage inference harness improve information extraction from an oncology note compared to a single prompt with the same LLM? \par
+
+\textbf{Findings} In this comparative study of 40 breast cancer and pancreatic cancer notes, 4 physicians preferred the harness in 31.3\% of all judgments. Among directional judgments, physician significantly favored the harness with the adjusted probability of 80.69\%.\par
+
+\textbf{Meaning} A workflow incorporating physician feedback and verification may improve the usefulness of extracted oncology information to physicians without additional model training.\par
+
+\clearpage
+
+\section*{Abstract}
+
+\addcontentsline{toc}{section}{Abstract}
+
+\textbf{Importance} Large language models (LLMs) can extract structured information from oncology notes, but their outputs may contain inaccurate information. We evaluated whether an inference harness, a structured workflow that guides and checks model outputs, improves physician-assessed extraction quality compared with a single-prompt baseline using the same frozen LLM.\par
+
+\textbf{Objective} To compare physician preferences for information extracted using a multistage inference harness or a single prompt with the same LLM.\par
+
+\textbf{Design, Setting, and Participants} With physician input, we developed an inference harness for breast cancer notes using locally deployed Qwen2.5-32B-Instruct. The harness used separate prompts for individual fields, verification steps, clinical rules, and supporting text from the original note. The harness was adapted to pancreatic ductal adenocarcinoma (PDAC) through LLM review and regression testing without physician review of PDAC development outputs. Four physicians performed blinded comparisons on 40 held-out CORAL notes. \par
+
+\textbf{Main Outcomes and Measures} The primary outcome was the adjusted probability of harness preference, excluding ties, estimated using logistic generalized estimating equations adjusted for physician and cancer type and clustered by note. An exploratory staged ablation was conducted using a blinded LLM evaluator.\par
+
+\textbf{Results:} Across 2000 physician judgments, the harness was preferred in 625 (31.3\%), the baseline in 145 (7.3\%), and 1230 (61.5\%) were ties. Among 770 directional judgments, the adjusted probability of harness preference was 80.69\% (95\% CI, 76.07\%-84.59\%, P < 0.001), with estimates of 80.31\% (95\% CI, 73.70\%-85.58\%) for breast cancer and 81.05\% (95\% CI, 74.18\%-86.43\%) for PDAC. The largest difference in physician preference was observed for active anticancer medications (132 vs 3). In the ablation study, adding verification steps resulted in 24 preferences for verified extraction versus 2 for decomposed extraction, with 14 ties (P < .001).\par
+
+\textbf{Conclusions:} An inference harness improved information extraction from oncology notes without additional model training. Incorporating clinical knowledge from physician feedback into the inference workflow has the potential to facilitate adaptation of the harness across cancer types. This approach may support the development of more reliable tools for oncology chart review, clinical information retrieval, and research data abstraction.\par
