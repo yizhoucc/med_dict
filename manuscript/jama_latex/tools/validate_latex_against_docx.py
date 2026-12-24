@@ -175,6 +175,7 @@ def validate_numbering_and_citations(paragraphs: dict[int, str]) -> None:
     for group in re.findall(r"\\cite\{([^}]+)\}", sections):
         cited.extend(group.split(","))
     require(set(cited) == set(bib_keys), "Every and only the 14 Word references must be cited")
+    first_citation_order = list(dict.fromkeys(cited))
     source_cited = set()
     for index, text in paragraphs.items():
         if index >= 104:
@@ -182,7 +183,18 @@ def validate_numbering_and_citations(paragraphs: dict[int, str]) -> None:
         for group in re.findall(r"\[(\d+(?:,\d+)*)\]", text):
             source_cited.update(f"ref{number}" for number in group.split(","))
     require(set(cited) == source_cited, "LaTeX citation keys differ from Word citations")
-    require(re.findall(r"\\bibitem\{(ref\d+)\}", bbl) == bib_keys, "BibTeX output order/mapping changed")
+    require(
+        re.findall(r"\\bibitem\{(ref\d+)\}", bbl) == first_citation_order,
+        "BibTeX output is not ordered by first citation",
+    )
+
+    style = read(PROJECT_DIR / "jama-manuscript.sty")
+    require(
+        r"\renewcommand{\@cite}[2]{\textsuperscript{" in style,
+        "Citation formatter is not JAMA-style superscript",
+    )
+    require(not re.search(r"\\cite\{[^}]+\}[.,]", sections), "Citation precedes a period or comma")
+    require(not re.search(r"\s+\\cite\{[^}]+\}", sections), "Whitespace remains before a superscript citation")
 
     expected_labels = {
         **{f"fig:{i}": str(i) for i in range(1, 5)},
@@ -244,6 +256,11 @@ def validate_pdf_and_log() -> None:
     require("Supplementary Table S5." not in pdf_text, "Supplementary table counter advanced past S4")
     require("Supplementary Table S6." not in pdf_text, "Supplementary table counter advanced past S4")
     require("??" not in pdf_text, "PDF contains an unresolved cross-reference")
+    main_body_text = pdf_text.split("REFERENCES", 1)[0]
+    require(
+        not re.search(r"\[\d+(?:,\s*\d+)*\]", main_body_text),
+        "Main-text PDF still contains bracketed numeric citations",
+    )
     publication_text = "\n".join(
         read(path)
         for path in [

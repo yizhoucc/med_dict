@@ -21,6 +21,13 @@
 \RequirePackage{microtype}
 \RequirePackage[unicode,colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
 
+% JAMA uses unbracketed superscript reference numbers. Hyperref patches the
+% standard citation internals before this formatter is applied, so each number
+% remains linked to its BibTeX entry.
+\makeatletter
+\renewcommand{\@cite}[2]{\textsuperscript{#1\if@tempswa , #2\fi}}
+\makeatother
+
 \definecolor{TableHeader}{HTML}{EAF1F7}
 \definecolor{HeadingBlack}{HTML}{000000}
 

@@ -144,7 +144,10 @@ def tex_escape(text: str) -> str:
 def prose_tex(text: str) -> str:
     """Escape prose while replacing citations and cross-references dynamically."""
     patterns = [
-        re.compile(r"\[(\d+(?:,\d+)*)\]"),
+        # Consume the source space before a numeric citation. For periods and
+        # commas, move the punctuation before the superscript as required by
+        # JAMA style while keeping the citation key dynamic.
+        re.compile(r"\s*\[(\d+(?:,\d+)*)\]([.,])?"),
         re.compile(r"Supplementary Figure S(\d+)([A-Z](?:-[A-Z])?)?"),
         re.compile(r"Supplementary Table S(\d+)"),
         re.compile(r"Figure (\d+)([A-Z](?:-[A-Z])?)?"),
@@ -162,7 +165,8 @@ def prose_tex(text: str) -> str:
 
     def citation(match: re.Match[str]) -> str:
         keys = ",".join(f"ref{number}" for number in match.group(1).split(","))
-        return reserve(rf"\cite{{{keys}}}")
+        punctuation = match.group(2) or ""
+        return punctuation + reserve(rf"\cite{{{keys}}}")
 
     text = patterns[0].sub(citation, text)
     text = patterns[1].sub(
